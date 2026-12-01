@@ -79,6 +79,9 @@ zabbix_export:
         - uuid: 57e678d23a544b129abee6f0ea609314
           name: teste
           key: teste.teste
+        - uuid: ddeee301cad64d59839ee4149550c496
+          name: teste123
+          key: teste123
       discovery_rules:
         - uuid: d2c30d84c5f44734bc2f0ef38e99a959
           name: 'Acronis CPC: MSP Discovery'

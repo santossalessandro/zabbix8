@@ -1,0 +1,69 @@
+# ============================================================
+# Inventário Sanitizado de Módulos — Zabbix 8.0 (Instância Local)
+# ============================================================
+# Nota: Este arquivo cataloga apenas os identificadores e status dos
+# módulos registrados na tabela `module` do Zabbix 8.0, sem incluir
+# código-fonte proprietário, credenciais ou URLs internas.
+
+zabbix_version: "8.0"
+mount_path: "/usr/share/zabbix/modules"
+mount_mode: "ro"
+
+custom_modules:
+  enabled:
+    - id: "ai.assistant"
+      relative_path: "modules/AiAssistant"
+      category: "AI / Assistente Operacional"
+    - id: "admin.tools"
+      relative_path: "modules/AdminTools"
+      category: "Administração"
+    - id: "admin.tools.audit"
+      relative_path: "modules/AdminToolsAudit"
+      category: "Auditoria"
+    - id: "admin.tools.discovery"
+      relative_path: "modules/AdminToolsDiscovery"
+      category: "Descoberta"
+    - id: "admin.tools.homologacao"
+      relative_path: "modules/AdminToolsHomologacao"
+      category: "Homologação"
+    - id: "admin.tools.hosts"
+      relative_path: "modules/AdminToolsHosts"
+      category: "Gestão de Hosts"
+    - id: "admin.tools.maps"
+      relative_path: "modules/AdminToolsMaps"
+      category: "Mapas"
+    - id: "admin.tools.notifications"
+      relative_path: "modules/AdminToolsNotifications"
+      category: "Notificações"
+    - id: "admin.tools.server.admin"
+      relative_path: "modules/AdminToolsServerAdmin"
+      category: "Administração de Servidor"
+    - id: "admin.tools.ssh.terminal"
+      relative_path: "modules/AdminToolsSshTerminal"
+      category: "Terminal Operacional"
+
+  disabled:
+    - id: "admin.tools.requests"
+      relative_path: "modules/AdminToolsRequests"
+    - id: "admin.tools.templates"
+      relative_path: "modules/AdminToolsTemplates"
+    - id: "admin.tools.trigger.review"
+      relative_path: "modules/AdminToolsTriggerReview"
+    - id: "admin.tools.user.control"
+      relative_path: "modules/AdminToolsUserControl"
+    - id: "auditplus"
+      relative_path: "modules/AuditPlus"
+    - id: "centrooperacoes"
+      relative_path: "modules/CentroOperacoes"
+    - id: "explorer"
+      relative_path: "modules/Explorer"
+    - id: "geomap2"
+      relative_path: "modules/GeoMap2"
+    - id: "multiitemvalues"
+      relative_path: "modules/MultiItemValues"
+    - id: "sla"
+      relative_path: "modules/SLA"
+    - id: "salacontrole"
+      relative_path: "modules/SalaControle"
+
+native_widgets_enabled_count: 33

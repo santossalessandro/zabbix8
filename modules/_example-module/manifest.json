@@ -1,0 +1,10 @@
+{
+    "manifest_version": 2.0,
+    "id": "example.hello.module",
+    "name": "Example Hello Module (Template)",
+    "version": "1.0.0",
+    "namespace": "ExampleHelloModule",
+    "author": "Zabbix 8.0 GitOps",
+    "description": "Esqueleto de referência para criação de módulos customizados no Zabbix 8.0.",
+    "actions": {}
+}

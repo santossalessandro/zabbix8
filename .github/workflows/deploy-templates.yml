@@ -1,0 +1,88 @@
+name: Validar e Propagar Templates Zabbix 8.0
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "templates/**/*.yaml"
+  push:
+    branches: [main]
+    paths:
+      - "templates/**/*.yaml"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Modo de execução"
+        type: choice
+        options:
+          - dry-run
+          - apply
+        default: dry-run
+
+jobs:
+  gitops-templates:
+    # Para instâncias Zabbix em rede privada, utilize um runner self-hosted
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout com histórico completo para git diff
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verificar configuração de instância alvo
+        id: check
+        env:
+          ZABBIX_TARGET_URL: ${{ secrets.ZABBIX_TARGET_URL }}
+          ZABBIX_TARGET_TOKEN: ${{ secrets.ZABBIX_TARGET_TOKEN }}
+        run: |
+          if [ -z "$ZABBIX_TARGET_URL" ] || [ -z "$ZABBIX_TARGET_TOKEN" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "Secrets ZABBIX_TARGET_URL / ZABBIX_TARGET_TOKEN ainda não configurados. Pulando deploy remoto."
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Dry-Run (Pull Request ou Dispatch dry-run)
+        if: steps.check.outputs.configured == 'true' && (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'dry-run'))
+        env:
+          ZABBIX_TARGET_URL: ${{ secrets.ZABBIX_TARGET_URL }}
+          ZABBIX_TARGET_TOKEN: ${{ secrets.ZABBIX_TARGET_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 scripts/deploy_to_instances.py \
+              --url "$ZABBIX_TARGET_URL" \
+              --token-env ZABBIX_TARGET_TOKEN \
+              --dry-run \
+              --changed-from-git "origin/${{ github.base_ref }}"
+          else
+            python3 scripts/deploy_to_instances.py \
+              --url "$ZABBIX_TARGET_URL" \
+              --token-env ZABBIX_TARGET_TOKEN \
+              --dry-run \
+              --all
+          fi
+
+      - name: Aplicar Templates (Push em main ou Dispatch apply)
+        if: steps.check.outputs.configured == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'apply'))
+        env:
+          ZABBIX_TARGET_URL: ${{ secrets.ZABBIX_TARGET_URL }}
+          ZABBIX_TARGET_TOKEN: ${{ secrets.ZABBIX_TARGET_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python3 scripts/deploy_to_instances.py \
+              --url "$ZABBIX_TARGET_URL" \
+              --token-env ZABBIX_TARGET_TOKEN \
+              --apply \
+              --changed-from-git "${{ github.event.before }}"
+          else
+            python3 scripts/deploy_to_instances.py \
+              --url "$ZABBIX_TARGET_URL" \
+              --token-env ZABBIX_TARGET_TOKEN \
+              --apply \
+              --all
+          fi

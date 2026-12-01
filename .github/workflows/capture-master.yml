@@ -1,0 +1,58 @@
+name: Capturar Templates do Zabbix Master
+
+on:
+  workflow_dispatch:
+    inputs:
+      clean_obsolete:
+        description: "Remover arquivos .yaml de templates excluídos no Master"
+        type: boolean
+        default: false
+  schedule:
+    # Sincronização automática a cada 6 horas (ajuste ou desative conforme necessidade)
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  capture:
+    # Para Zabbix Master em rede interna/on-premises, troque para: runs-on: self-hosted
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Exportar templates do Zabbix 8.0 Master
+        env:
+          ZABBIX_MASTER_URL: ${{ secrets.ZABBIX_MASTER_URL }}
+          ZABBIX_MASTER_TOKEN: ${{ secrets.ZABBIX_MASTER_TOKEN }}
+        run: |
+          if [ -z "$ZABBIX_MASTER_URL" ] || [ -z "$ZABBIX_MASTER_TOKEN" ]; then
+            echo "Secrets ZABBIX_MASTER_URL e/ou ZABBIX_MASTER_TOKEN não configurados. Configure em Settings -> Secrets and variables -> Actions."
+            exit 0
+          fi
+          CLEAN_FLAG=""
+          if [ "${{ inputs.clean_obsolete }}" = "true" ]; then
+            CLEAN_FLAG="--clean"
+          fi
+          python3 scripts/export_from_master.py $CLEAN_FLAG --show-audit
+
+      - name: Abrir Pull Request se houver alterações reais
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: sync/zabbix-master-templates
+          commit-message: "chore(templates): sincronizar templates do Zabbix 8.0 Master"
+          title: "Sync: Atualização de Templates do Zabbix 8.0 Master"
+          body: |
+            Pull Request gerado automaticamente por `scripts/export_from_master.py`.
+
+            - Revise o `git diff` dos templates YAML alterados.
+            - O workflow `Deploy Templates` executará validação **Dry-Run (`configuration.importcompare`)** automaticamente neste PR.
+            - Após aprovação e merge em `main`, o deploy propagará as alterações para as instâncias configuradas.
+          delete-branch: true

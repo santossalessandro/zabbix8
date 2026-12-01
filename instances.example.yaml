@@ -1,0 +1,25 @@
+# ============================================================
+# Instâncias Zabbix Alvo para Deploy GitOps de Templates
+# ============================================================
+# Copie para `instances.yaml` (ignorado no .gitignore) e defina
+# os tokens reais via variáveis de ambiente ou GitHub Secrets.
+# NUNCA coloque tokens reais diretamente neste arquivo!
+
+instances:
+  - name: "zabbix8-local"
+    url: "http://127.0.0.1:8080/api_jsonrpc.php"
+    token_env: "ZABBIX_MASTER_TOKEN"
+    verify_ssl: false
+    enabled: true
+
+  - name: "zabbix-hml"
+    url: "https://zabbix-hml.exemplo.local/api_jsonrpc.php"
+    token_env: "ZABBIX_HML_TOKEN"
+    verify_ssl: true
+    enabled: false
+
+  - name: "zabbix-prd-01"
+    url: "https://zabbix-prd-01.exemplo.local/api_jsonrpc.php"
+    token_env: "ZABBIX_PRD01_TOKEN"
+    verify_ssl: true
+    enabled: false

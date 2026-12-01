@@ -1,0 +1,3 @@
+# Os scripts em scripts/ funcionam apenas com a biblioteca padrão do Python 3.8+.
+# PyYAML é opcional (usado automaticamente se instalado para parse de instances.yaml).
+PyYAML>=6.0

@@ -1,0 +1,40 @@
+# Segredos e variáveis locais (NUNCA versionar)
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+instances.yaml
+*.key
+*.pem
+*.crt
+*.p12
+
+# Dados runtime, logs e backups
+logs/
+*.log
+*.bak
+*.bak[0-9]*
+*.sql.gz
+*.tar.gz
+*.zip
+data/
+_backup/
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Diretórios de módulos privados clonados localmente (exceto docs, inventário e exemplo)
+modules/*
+!modules/README.md
+!modules/modules-inventory.yaml
+!modules/_example-module/
+!modules/_example-module/**

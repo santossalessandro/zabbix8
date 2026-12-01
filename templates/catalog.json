@@ -1,0 +1,5094 @@
+{
+  "zabbix_version": "8.0.0",
+  "total_templates": 390,
+  "groups": {
+    "applications": 115,
+    "cloud": 50,
+    "databases": 33,
+    "network-devices": 128,
+    "operating-systems": 13,
+    "power": 11,
+    "san": 9,
+    "server-hardware": 29,
+    "telephony": 1,
+    "video-surveillance": 1
+  },
+  "templates": [
+    {
+      "templateid": "10599",
+      "uuid": "d0571c5f2c204b7ab244843040288a35",
+      "name": "Acronis Cyber Protect Cloud by HTTP",
+      "host": "Acronis Cyber Protect Cloud by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/acronis-cyber-protect-cloud-by-http.yaml",
+      "sha256": "45f51a1935b69f3fe7d715bfc07417588a10d79fa59581f4f2b5ccb92aeb51f7"
+    },
+    {
+      "templateid": "10600",
+      "uuid": "bf3107deff3a4aabab1e1c0ee71a3281",
+      "name": "Acronis Cyber Protect Cloud MSP by HTTP",
+      "host": "Acronis Cyber Protect Cloud MSP by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/acronis-cyber-protect-cloud-msp-by-http.yaml",
+      "sha256": "0114b9d72638d70e3d9512546c3ae02a05c4113321747aa92b8340833a1d7025"
+    },
+    {
+      "templateid": "10358",
+      "uuid": "c87e0a2e0683483ab7c6f3c380e9f840",
+      "name": "Apache ActiveMQ by JMX",
+      "host": "Apache ActiveMQ by JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/apache-activemq-by-jmx.yaml",
+      "sha256": "864de566c9c1444ce340ae4de25427224b2a512a2d73739c6f6d9e0c65dc58c7"
+    },
+    {
+      "templateid": "10265",
+      "uuid": "86702e8bc514434e8c914d50c206cb94",
+      "name": "Apache by HTTP",
+      "host": "Apache by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/apache-by-http.yaml",
+      "sha256": "eaf87ed77949e3831b4da6e142d42c6227bce8b7f517059a556f91e24314a7f2"
+    },
+    {
+      "templateid": "10637",
+      "uuid": "aa3286a824464020863ead141e8f0afc",
+      "name": "Apache by Zabbix agent active",
+      "host": "Apache by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/apache-by-zabbix-agent-active.yaml",
+      "sha256": "adfd7178c5585903bec8aa56a0aeaf8615692a23b9cb338ef85e3a2e9cb97177"
+    },
+    {
+      "templateid": "10264",
+      "uuid": "a8d91e4f36794e32b73090d5edf3d7ae",
+      "name": "Apache by Zabbix agent",
+      "host": "Apache by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/apache-by-zabbix-agent.yaml",
+      "sha256": "10a0840253ee3b406fab1e0d84918155d5ee2dd82c96b168201589616b36b613"
+    },
+    {
+      "templateid": "10364",
+      "uuid": "2eb43a3c9666467683b9ce09d2bd26d7",
+      "name": "Apache Kafka by JMX",
+      "host": "Apache Kafka by JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/apache-kafka-by-jmx.yaml",
+      "sha256": "274af8589786b0ec7cc1edcf11788f29dae3d35d87d2945f1978f550229dc3aa"
+    },
+    {
+      "templateid": "10260",
+      "uuid": "3cc8c9ae7055458c9a803597007f70bd",
+      "name": "Apache Tomcat by JMX",
+      "host": "Apache Tomcat by JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/apache-tomcat-by-jmx.yaml",
+      "sha256": "3c410e11b1ff11d9bad6766adc0aa61ccaadf4647b17ea65a5aa1c805b560963"
+    },
+    {
+      "templateid": "10359",
+      "uuid": "af21edc47557400583e537904ea632aa",
+      "name": "Aranet Cloud",
+      "host": "Aranet Cloud",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/aranet-cloud.yaml",
+      "sha256": "e0c1b2332d23c20ac908f516641e6a3aa5f8d128bad42e083127be9e8afe98f2"
+    },
+    {
+      "templateid": "10353",
+      "uuid": "09fb25d089f7467f860895f6e71d3fa2",
+      "name": "Ceph by Zabbix agent 2",
+      "host": "Ceph by Zabbix agent 2",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/ceph-by-zabbix-agent-2.yaml",
+      "sha256": "71505616bf6cdda200168583d356c77f4e91d2b3835da834d323dd7ac712ff99"
+    },
+    {
+      "templateid": "10546",
+      "uuid": "2fca6b60914b4fa98132b1a7885ab014",
+      "name": "Cisco Meraki dashboard by HTTP",
+      "host": "Cisco Meraki dashboard by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications",
+        "Templates/Network devices"
+      ],
+      "path": "templates/applications/cisco-meraki-dashboard-by-http.yaml",
+      "sha256": "4b4784d48c62b2bd0c86aa117d175a6d655b69056fa5d779cb012def41305c50"
+    },
+    {
+      "templateid": "10547",
+      "uuid": "2cae7d2eeca04e6fa7419759ac9ad814",
+      "name": "Cisco Meraki device by HTTP",
+      "host": "Cisco Meraki device by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications",
+        "Templates/Network devices"
+      ],
+      "path": "templates/applications/cisco-meraki-device-by-http.yaml",
+      "sha256": "394fe005539df1a354149c7f2bb9715a752f8126fc5f6d19a88ccbf38788727b"
+    },
+    {
+      "templateid": "10548",
+      "uuid": "39e2f742d0b24ea489b7f61d27a5df1c",
+      "name": "Cisco Meraki organization by HTTP",
+      "host": "Cisco Meraki organization by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications",
+        "Templates/Network devices"
+      ],
+      "path": "templates/applications/cisco-meraki-organization-by-http.yaml",
+      "sha256": "ef6f592faaedf1d1297eebed5119338871d56cb1656263a2219d81c1d611a093"
+    },
+    {
+      "templateid": "10590",
+      "uuid": "e5cf4e7ac41a470b99e4262d1c5ee104",
+      "name": "Cisco SD-WAN by HTTP",
+      "host": "Cisco SD-WAN by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications",
+        "Templates/Network devices"
+      ],
+      "path": "templates/applications/cisco-sd-wan-by-http.yaml",
+      "sha256": "3d32b4c82b530cdeebb18993c0fd60b4805b7c904fe417908b1c37180613e0c7"
+    },
+    {
+      "templateid": "10591",
+      "uuid": "e1e25df663204b099f2597caf89a0678",
+      "name": "Cisco SD-WAN device by HTTP",
+      "host": "Cisco SD-WAN device by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications",
+        "Templates/Network devices"
+      ],
+      "path": "templates/applications/cisco-sd-wan-device-by-http.yaml",
+      "sha256": "3524617aa22c88817af5cd1e74a14648f50dd35a06fa8226e3d749c3a1ca64fa"
+    },
+    {
+      "templateid": "10805",
+      "uuid": "6e1ffce8d86d432dbda6bff116b99b1a",
+      "name": "Claude API by HTTP",
+      "host": "Claude API by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/claude-api-by-http.yaml",
+      "sha256": "182debad4d96a1a526b88cb2c6a387f4d99183e887b46c359b2c5c7c13a71695"
+    },
+    {
+      "templateid": "10414",
+      "uuid": "08ef3d687d754b0aba17e1dcbd77d4bd",
+      "name": "Cloudflare by HTTP",
+      "host": "Cloudflare by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/cloudflare-by-http.yaml",
+      "sha256": "4ae55313ad30a31de844d34e76e374215f76d064756c0738ac80c0dd8e10ab8c"
+    },
+    {
+      "templateid": "10552",
+      "uuid": "24b64f6d22b446dabecc86ee3f199004",
+      "name": "Control-M enterprise manager by HTTP",
+      "host": "Control-M enterprise manager by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/control-m-enterprise-manager-by-http.yaml",
+      "sha256": "a103aaac56b461ae3397682db5ec80f1d670c953fdfd19999505892c63274149"
+    },
+    {
+      "templateid": "10553",
+      "uuid": "c077d6c381904e94a4df88136588b551",
+      "name": "Control-M server by HTTP",
+      "host": "Control-M server by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/control-m-server-by-http.yaml",
+      "sha256": "3fbbf62a9bc6258ea0beca7fae326b361cc617eb72ab8b7f33154f595f40f585"
+    },
+    {
+      "templateid": "10318",
+      "uuid": "c5fd214cdd0d4b3b8272e73b022ba5c2",
+      "name": "Docker by Zabbix agent 2",
+      "host": "Docker by Zabbix agent 2",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/docker-by-zabbix-agent-2.yaml",
+      "sha256": "7daf68490390ce24e0484395cc192eecbb6dc29a3aa9e77b1e182ae42782c3d4"
+    },
+    {
+      "templateid": "10773",
+      "uuid": "a525b86c57da4d34853ff249b8b1f099",
+      "name": "Domain RDAP by HTTP",
+      "host": "Domain RDAP by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/domain-rdap-by-http.yaml",
+      "sha256": "96697cdcf34f883bc7bd85847f33ce752457ff43b5ee698a209040c3148f6ade"
+    },
+    {
+      "templateid": "10322",
+      "uuid": "52b2664578884d9eba62e47375c99f8e",
+      "name": "Elasticsearch Cluster by HTTP",
+      "host": "Elasticsearch Cluster by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/elasticsearch-cluster-by-http.yaml",
+      "sha256": "1d3d055043573fa95e1d3b27e774b6a7c43293fc7fb794d65648aecc9007035c"
+    },
+    {
+      "templateid": "10520",
+      "uuid": "0368ca599bbb49729587b9c43ac83084",
+      "name": "Envoy Proxy by HTTP",
+      "host": "Envoy Proxy by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/envoy-proxy-by-http.yaml",
+      "sha256": "eb076eadc148beec823615f6549781a5ea8de74fbbf50bbe8b73a47993d5dbb2"
+    },
+    {
+      "templateid": "10808",
+      "uuid": "b1de7c3450834a4db51e654ece3142d4",
+      "name": "Envoy Proxy by OTLP",
+      "host": "Envoy Proxy by OTLP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/envoy-proxy-by-otlp.yaml",
+      "sha256": "6eba9cd8df3e6c88c83d5eab8a36a9f07e1bf83c971de809d16dd47c112575e4"
+    },
+    {
+      "templateid": "10324",
+      "uuid": "b25b8b517a4743c48037bfa10af3dc3c",
+      "name": "Etcd by HTTP",
+      "host": "Etcd by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/etcd-by-http.yaml",
+      "sha256": "2b5b70d3518ef39c8399c4977d97ebc7f1b72f40835fb7906fe4604e3dacd68b"
+    },
+    {
+      "templateid": "10169",
+      "uuid": "72aab08f7f27406a8f2c291648e5ba95",
+      "name": "Generic Java JMX",
+      "host": "Generic Java JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/generic-java-jmx.yaml",
+      "sha256": "1c16a95c68aade7097f78a7a217a95f992a10a56da6aecb2d8e9c0dcfba4edf4"
+    },
+    {
+      "templateid": "10810",
+      "uuid": "8180057720eb426aa7ddfc6e755a51a3",
+      "name": "Generic OpenTelemetry by OTLP",
+      "host": "Generic OpenTelemetry by OTLP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/generic-opentelemetry-by-otlp.yaml",
+      "sha256": "208d930c74116429aa9dffcaa45e69a552acac64f9423ce322e9a477d5ba4026"
+    },
+    {
+      "templateid": "10771",
+      "uuid": "60a07fefce4f424692fee42bf1f63bd0",
+      "name": "GitHub organization by HTTP",
+      "host": "GitHub organization by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/github-organization-by-http.yaml",
+      "sha256": "03453766b1810ef94c049b3a8cbbcf3b97397e0ed7799755780ec63f4247b5a7"
+    },
+    {
+      "templateid": "10629",
+      "uuid": "11144543d1144a3693aa0b97a1c20dac",
+      "name": "GitHub repository by HTTP",
+      "host": "GitHub repository by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/github-repository-by-http.yaml",
+      "sha256": "2ab31a703dd2b32841ee8c7855a0bacb20fa427cd798fe55bd82d5a013e98ab6"
+    },
+    {
+      "templateid": "10362",
+      "uuid": "f445dac89ff74deabaae9dcb84815998",
+      "name": "GitLab by HTTP",
+      "host": "GitLab by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/gitlab-by-http.yaml",
+      "sha256": "28a0ffc3e6b58a1e863f32e8cd2ed89261308620a4adda24fa2a032d3253bfe1"
+    },
+    {
+      "templateid": "10785",
+      "uuid": "8bbd867ffbbd41268e069129abf4207d",
+      "name": "GLPI by HTTP",
+      "host": "GLPI by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/glpi-by-http.yaml",
+      "sha256": "6a9a8b3182e939909a7b56c3678ef52b8b2c61620196aee46c6961402b765272"
+    },
+    {
+      "templateid": "10363",
+      "uuid": "e129aeba7c814bf189772cf5919b4bbb",
+      "name": "Hadoop by HTTP",
+      "host": "Hadoop by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hadoop-by-http.yaml",
+      "sha256": "a3652c771a0100c26d12a478a02b2349800a47e26ed2495cd1b0cf3aec0148ea"
+    },
+    {
+      "templateid": "10309",
+      "uuid": "948d046cb2894e5c8d07767a518cc1a9",
+      "name": "HAProxy by HTTP",
+      "host": "HAProxy by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/haproxy-by-http.yaml",
+      "sha256": "70b200aecff516f3d3c63ccdee134c1debd4b71cc10764e5742771b49b370274"
+    },
+    {
+      "templateid": "10308",
+      "uuid": "812073bf8df143bcae2a84b32c3965e5",
+      "name": "HAProxy by Zabbix agent",
+      "host": "HAProxy by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/haproxy-by-zabbix-agent.yaml",
+      "sha256": "67ea1c4b457eda6e92a10ae49141d979dc4e5ee45c04cd11d2593d52be37f901"
+    },
+    {
+      "templateid": "10522",
+      "uuid": "3db29bb6b2b14fa289ba7915264efcdf",
+      "name": "HashiCorp Consul Cluster by HTTP",
+      "host": "HashiCorp Consul Cluster by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hashicorp-consul-cluster-by-http.yaml",
+      "sha256": "bc564af441a8b2e97eedb24889ac68059af43d1769fc5aca868c425f57a8c2fc"
+    },
+    {
+      "templateid": "10521",
+      "uuid": "884bdbeea93c4be0a11a2c92a5f8adce",
+      "name": "HashiCorp Consul Node by HTTP",
+      "host": "HashiCorp Consul Node by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hashicorp-consul-node-by-http.yaml",
+      "sha256": "3d3d51c7110ad692779c5072c3cc61c34ef046e9ac56d9c4995760560cfe6865"
+    },
+    {
+      "templateid": "10594",
+      "uuid": "f74adf26d9ab44ada318002d31fd2881",
+      "name": "HashiCorp Nomad by HTTP",
+      "host": "HashiCorp Nomad by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hashicorp-nomad-by-http.yaml",
+      "sha256": "60c3d5eecd8d752e2f70ac6b5975210ea6051c36f6fa210ab5672f3c5b173181"
+    },
+    {
+      "templateid": "10595",
+      "uuid": "44eac6a1abe34999b85ad6d0e40073fd",
+      "name": "HashiCorp Nomad Client by HTTP",
+      "host": "HashiCorp Nomad Client by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hashicorp-nomad-client-by-http.yaml",
+      "sha256": "8e91c3010a1e6ef26235194eaf493090d824d655294831703fc6ae87b93b9508"
+    },
+    {
+      "templateid": "10596",
+      "uuid": "8598d0e2bd6f4903832ec91b7b300062",
+      "name": "HashiCorp Nomad Server by HTTP",
+      "host": "HashiCorp Nomad Server by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hashicorp-nomad-server-by-http.yaml",
+      "sha256": "1ac82b1e59fc760e84f5caca89478714bb8d987fe6811d73b0d50db7c1670200"
+    },
+    {
+      "templateid": "10365",
+      "uuid": "2f82248e411340429d390e8389850401",
+      "name": "HashiCorp Vault by HTTP",
+      "host": "HashiCorp Vault by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/hashicorp-vault-by-http.yaml",
+      "sha256": "c9c41c20e924e544d7c7fe97b7a8080ff137a31316118d84287169561eee87e6"
+    },
+    {
+      "templateid": "10326",
+      "uuid": "4677be3e07bf4f3285496f2f4230b928",
+      "name": "IIS by Zabbix agent active",
+      "host": "IIS by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/iis-by-zabbix-agent-active.yaml",
+      "sha256": "cdad867ce3a7ee88864b7fd7f740e42903b7f1f0ba94853a023ef904a61e6c63"
+    },
+    {
+      "templateid": "10325",
+      "uuid": "c7c7e5dc319b4801982e719beb1c5191",
+      "name": "IIS by Zabbix agent",
+      "host": "IIS by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/iis-by-zabbix-agent.yaml",
+      "sha256": "66a4ac0a44165b0cc82b6619b0b2f59ee6c979baa1ac6d903fa17d79d6a2c3ce"
+    },
+    {
+      "templateid": "10448",
+      "uuid": "a6fe3640b23544e7ae15d438b38ce1cd",
+      "name": "InfluxDB by HTTP",
+      "host": "InfluxDB by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/influxdb-by-http.yaml",
+      "sha256": "3661cd65be70ca315bbfa17c707aba933ed457575f1c04327ea86a8af682bfc0"
+    },
+    {
+      "templateid": "10379",
+      "uuid": "2ef2f2eb75ee4a0bae839e22aa76e5fc",
+      "name": "Jenkins by HTTP",
+      "host": "Jenkins by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/jenkins-by-http.yaml",
+      "sha256": "92a6a45f06bdb5a25fb02feee1480fc18e9aae1edf78252a68d38bc4cf108182"
+    },
+    {
+      "templateid": "10630",
+      "uuid": "a7f0c853c6634b1dacaaf43c2a0d9375",
+      "name": "Jira Data Center by JMX",
+      "host": "Jira Data Center by JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/jira-data-center-by-jmx.yaml",
+      "sha256": "01ed4fbace8def52b74b0cd7b01ff824b3c6f7796cbaaf19ade15a57984062b9"
+    },
+    {
+      "templateid": "10504",
+      "uuid": "85ce114c802e4e28a5f3597e07d07032",
+      "name": "Kubernetes API server by HTTP",
+      "host": "Kubernetes API server by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-api-server-by-http.yaml",
+      "sha256": "407d44afa5c506eadf1bcffcd73b8734b5d17cd63c24c1cb55beb6416b682ce7"
+    },
+    {
+      "templateid": "10788",
+      "uuid": "906b1e6459d74743919742c33a860e05",
+      "name": "Kubernetes Cluster by HTTP",
+      "host": "Kubernetes Cluster by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-cluster-by-http.yaml",
+      "sha256": "06d9a8da5a11887a9b52849e9f5be3de1967ad638bef5b654a3709eafa68b557"
+    },
+    {
+      "templateid": "10510",
+      "uuid": "07695028a2ba4b66a5414797bec791df",
+      "name": "Kubernetes cluster state by HTTP",
+      "host": "Kubernetes cluster state by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-cluster-state-by-http.yaml",
+      "sha256": "6a46c2da5c858c30aa4a5e747e167007c1acc03033d68a6b50f3910ff27ec7cd"
+    },
+    {
+      "templateid": "10505",
+      "uuid": "2420a8a4fda74fbc81743aed69fafa3b",
+      "name": "Kubernetes Controller manager by HTTP",
+      "host": "Kubernetes Controller manager by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-controller-manager-by-http.yaml",
+      "sha256": "0226a07ea3ee3310b3b57988b867bcb53d9ed8c3436dabdd496505e394210baa"
+    },
+    {
+      "templateid": "10506",
+      "uuid": "e785916967c14544b59c3644c3edda3a",
+      "name": "Kubernetes Kubelet by HTTP",
+      "host": "Kubernetes Kubelet by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-kubelet-by-http.yaml",
+      "sha256": "9a0c0fcb3efc30dfcd981ba70d5a47ab8a7c95376da25d886887b987b086ebc3"
+    },
+    {
+      "templateid": "10789",
+      "uuid": "0da843843128486486456573f0c84509",
+      "name": "Kubernetes Node by HTTP",
+      "host": "Kubernetes Node by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-node-by-http.yaml",
+      "sha256": "c51e583c919703c15bf690aeea293c279c58df0d61003c4bc1990b8b764e1f52"
+    },
+    {
+      "templateid": "10507",
+      "uuid": "f397be2340734d24bc666102fbe184a5",
+      "name": "Kubernetes nodes by HTTP",
+      "host": "Kubernetes nodes by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-nodes-by-http.yaml",
+      "sha256": "1f2d427d39ecd9e8ff8d98fd73d19b6ba77d540f313b6da28447692dcd45d52a"
+    },
+    {
+      "templateid": "10509",
+      "uuid": "ece96efdf0a045b99ede7978fa9366d6",
+      "name": "Kubernetes Scheduler by HTTP",
+      "host": "Kubernetes Scheduler by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/kubernetes-scheduler-by-http.yaml",
+      "sha256": "f9a5576453c318c7cccdb765631da386a9d7eff31e62a3b8439edb7fe5e1ad61"
+    },
+    {
+      "templateid": "10593",
+      "uuid": "2c96393f8f2945c1a9f03f86adf5eb57",
+      "name": "Mantis BT by HTTP",
+      "host": "Mantis BT by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/mantis-bt-by-http.yaml",
+      "sha256": "ad4b78a49a75a8370bc4ae7fe3b7c5ff790790a5d8fb7d566e6aa9d7887e45ed"
+    },
+    {
+      "templateid": "10319",
+      "uuid": "05894ba2c9184d33992bf1bd21c347f6",
+      "name": "Memcached by Zabbix agent 2",
+      "host": "Memcached by Zabbix agent 2",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/memcached-by-zabbix-agent-2.yaml",
+      "sha256": "d11442c2e76022e427127a28efbc4bf9f67ca51046a3150cff63ae98a85cd763"
+    },
+    {
+      "templateid": "10631",
+      "uuid": "03e93dc9a8194a17958544a056d02316",
+      "name": "Microsoft 365 reports by HTTP",
+      "host": "Microsoft 365 reports by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/microsoft-365-reports-by-http.yaml",
+      "sha256": "f2abb792d047dfb4091afd586811122059734e3adb949f171c37727d6455852e"
+    },
+    {
+      "templateid": "10361",
+      "uuid": "a0e05ca631034676821b7e0e1ce25488",
+      "name": "Microsoft Exchange Server 2016 by Zabbix agent active",
+      "host": "Microsoft Exchange Server 2016 by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/microsoft-exchange-server-2016-by-zabbix-agent-active.yaml",
+      "sha256": "85ec954f5ff0379255813828a74ee30264ea7c07132b4e310bdd317bd8f6d15f"
+    },
+    {
+      "templateid": "10360",
+      "uuid": "cbf70ed444394566bcf213dd63d4d352",
+      "name": "Microsoft Exchange Server 2016 by Zabbix agent",
+      "host": "Microsoft Exchange Server 2016 by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/microsoft-exchange-server-2016-by-zabbix-agent.yaml",
+      "sha256": "a210ccc99b5ef39eb520cdbdc20bff64d6e7a00aef99e32ee38f0febf74ec84d"
+    },
+    {
+      "templateid": "10786",
+      "uuid": "f205ad378b37409f9e2bded33fdd6571",
+      "name": "Microsoft Hyper-V Failover Cluster by SSH",
+      "host": "Microsoft Hyper-V Failover Cluster by SSH",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/microsoft-hyper-v-failover-cluster-by-ssh.yaml",
+      "sha256": "965106428066f2a00bc638662436632784f84cad56da2b0181793e33f64be230"
+    },
+    {
+      "templateid": "10787",
+      "uuid": "070df8fe673b439bb8ec96030cb358e6",
+      "name": "Microsoft Hyper-V Standalone by SSH",
+      "host": "Microsoft Hyper-V Standalone by SSH",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/microsoft-hyper-v-standalone-by-ssh.yaml",
+      "sha256": "1c43b41c4d78a4dd775ec44eb52fc6fd20a692a07dae06592f3aaae85ec63da0"
+    },
+    {
+      "templateid": "10382",
+      "uuid": "8d5fe5b4ebb64255a2429b34c7dd3681",
+      "name": "Microsoft SharePoint by HTTP",
+      "host": "Microsoft SharePoint by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/microsoft-sharepoint-by-http.yaml",
+      "sha256": "dc49dc76467162cafc48869d9febc6ec718bde95aabb0aeaae769a5a86a2ae6d"
+    },
+    {
+      "templateid": "10602",
+      "uuid": "34f386276a094e8e9a6e46653fdf05b1",
+      "name": "Nextcloud by HTTP",
+      "host": "Nextcloud by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nextcloud-by-http.yaml",
+      "sha256": "dbf45be0dbb47596ed5e205cded7f757c17a24b7324a6aba04afebd2f4cfe5fd"
+    },
+    {
+      "templateid": "10267",
+      "uuid": "13d5bb0a4ae84228bff408aab5be338e",
+      "name": "Nginx by HTTP",
+      "host": "Nginx by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nginx-by-http.yaml",
+      "sha256": "7da0fa61ba1c9310c43b6dfefa13e0a970aad6f6ecd83e4fcd3be58e29f3cc36"
+    },
+    {
+      "templateid": "10639",
+      "uuid": "d2cebb67b4d94a12a072db85e7be6a33",
+      "name": "Nginx by Zabbix agent active",
+      "host": "Nginx by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nginx-by-zabbix-agent-active.yaml",
+      "sha256": "d9d9a6b051633947872e18fc705264998064775fa30b57a5bb0f51654b786edb"
+    },
+    {
+      "templateid": "10266",
+      "uuid": "27f6424905884dbb96ab9210d987a56c",
+      "name": "Nginx by Zabbix agent",
+      "host": "Nginx by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nginx-by-zabbix-agent.yaml",
+      "sha256": "df07d43f7e4afb95f4e896e4897fffe4ce6cf12c5b72d691425e410703f8919a"
+    },
+    {
+      "templateid": "10415",
+      "uuid": "8cad0f2564694416b60bd8a414948641",
+      "name": "NGINX Plus by HTTP",
+      "host": "NGINX Plus by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nginx-plus-by-http.yaml",
+      "sha256": "9354341d406fa37ed8095442600abe73837561c90bcad45760571cba59931a04"
+    },
+    {
+      "templateid": "10640",
+      "uuid": "b6027e374e424481951ca2256099515c",
+      "name": "Nutanix Cluster Prism Element by HTTP",
+      "host": "Nutanix Cluster Prism Element by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nutanix-cluster-prism-element-by-http.yaml",
+      "sha256": "5c08b7fdbb13df0e25e5e50b38cc2528ff37270ecaad8011bbec2e3ebd1a9e97"
+    },
+    {
+      "templateid": "10641",
+      "uuid": "8ab5387c8887435587cce8383b2fc6c5",
+      "name": "Nutanix Host Prism Element by HTTP",
+      "host": "Nutanix Host Prism Element by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nutanix-host-prism-element-by-http.yaml",
+      "sha256": "4c9dd39c3838f6544d354c7fb0c067232e8143eb68704110d569ce5d8ad91940"
+    },
+    {
+      "templateid": "10642",
+      "uuid": "0bb43a48a33f48ad910441384486edb4",
+      "name": "Nutanix Prism Element by HTTP",
+      "host": "Nutanix Prism Element by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nutanix-prism-element-by-http.yaml",
+      "sha256": "ccfcd7a964a05ee8bba151a100602262d8ec9d34ef933872889498f9c0c0bac0"
+    },
+    {
+      "templateid": "10650",
+      "uuid": "7297d66e419543c6b83dd8cfe5eb4fb7",
+      "name": "Nvidia by Zabbix agent 2 active",
+      "host": "Nvidia by Zabbix agent 2 active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nvidia-by-zabbix-agent-2-active.yaml",
+      "sha256": "50f049556dbe83d8a9225217bbd51251abda3d5fa196c4522bcfe676b8861c6d"
+    },
+    {
+      "templateid": "10651",
+      "uuid": "32a39c8aca9445df862e9f3e1369c19a",
+      "name": "Nvidia by Zabbix agent 2",
+      "host": "Nvidia by Zabbix agent 2",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/nvidia-by-zabbix-agent-2.yaml",
+      "sha256": "ee5d5b9959ffe372d0a1f4ed91b3f7a78d2ee14ebc31ab3258519ac7c7f7dc9e"
+    },
+    {
+      "templateid": "10763",
+      "uuid": "9d672bd570be46fca3756beee93889a3",
+      "name": "OpenAI Platform by HTTP",
+      "host": "OpenAI Platform by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/openai-platform-by-http.yaml",
+      "sha256": "07362ff8b0785756c176abe1ee13a8685034f5ab81de9c3ba4c5a71c6d9c4ffc"
+    },
+    {
+      "templateid": "10809",
+      "uuid": "b3fb25ec57b6424cbf0821bbb7e39a54",
+      "name": "OpenRouter traces by OTLP",
+      "host": "OpenRouter traces by OTLP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/openrouter-traces-by-otlp.yaml",
+      "sha256": "ae648d77e2657ba85641e16c9d39f8b451286382749f2a084e0b11464eecf97a"
+    },
+    {
+      "templateid": "10516",
+      "uuid": "8098b3c157ab456abd55d3840eef79c1",
+      "name": "OpenWeatherMap by HTTP",
+      "host": "OpenWeatherMap by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/openweathermap-by-http.yaml",
+      "sha256": "979fc19a44c0d50daf8e11ca670a8944ed5e5448adcb00c37ec42c3f2eb9b844"
+    },
+    {
+      "templateid": "10528",
+      "uuid": "0c94915edb4c41bf8c627dddb4f68f5a",
+      "name": "OPNsense by SNMP",
+      "host": "OPNsense by SNMP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/opnsense-by-snmp.yaml",
+      "sha256": "a58ed6a3737cdf63e94e022c11ae98d9b1e0b577ebf564baa480437cb6a2b251"
+    },
+    {
+      "templateid": "10560",
+      "uuid": "0f6889282f6048e2b1370e569e578985",
+      "name": "OS processes by Zabbix agent",
+      "host": "OS processes by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/os-processes-by-zabbix-agent.yaml",
+      "sha256": "c3e95996e26f867632ebd705a6496858f709aa295b8de052133d2ce6aca9a15e"
+    },
+    {
+      "templateid": "10515",
+      "uuid": "16f281aeb8904d3db8b66dda94611fcc",
+      "name": "PFSense by SNMP",
+      "host": "PFSense by SNMP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/pfsense-by-snmp.yaml",
+      "sha256": "385b2c33a06184a5d689f76f7dfd3442b4a411bf046801812c016adea7d04c61"
+    },
+    {
+      "templateid": "10331",
+      "uuid": "49c77ce207f8478da53e761526d6eca5",
+      "name": "PHP-FPM by HTTP",
+      "host": "PHP-FPM by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/php-fpm-by-http.yaml",
+      "sha256": "ff47950535a6d6b7d39ed4cc1c4a4421c930013b09148527f8271d503c34ac6d"
+    },
+    {
+      "templateid": "10645",
+      "uuid": "a9e83f950e9f41a78474d523c8376338",
+      "name": "PHP-FPM by Zabbix agent active",
+      "host": "PHP-FPM by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/php-fpm-by-zabbix-agent-active.yaml",
+      "sha256": "a094cedb79fba5eb1179f9cfafba4a8951fa4e31841573094317e0193e43bb8f"
+    },
+    {
+      "templateid": "10330",
+      "uuid": "1cbda0970410435684135884d0cb7090",
+      "name": "PHP-FPM by Zabbix agent",
+      "host": "PHP-FPM by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/php-fpm-by-zabbix-agent.yaml",
+      "sha256": "dad2f5d9653ab64d1d4b73c4074bf044e15077382f3dbc8fecb249276cb5ce94"
+    },
+    {
+      "templateid": "10793",
+      "uuid": "c957b9e5317843b78bb55d87abb7da5f",
+      "name": "Podman by HTTP",
+      "host": "Podman by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/podman-by-http.yaml",
+      "sha256": "c34adfa4d90d26fdfc6cfd6183290ecf003981041c0868d447be1fef91f737b9"
+    },
+    {
+      "templateid": "10792",
+      "uuid": "815aa0b32cad4e4bb5838029f382b02c",
+      "name": "Podman by Zabbix agent active",
+      "host": "Podman by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/podman-by-zabbix-agent-active.yaml",
+      "sha256": "5d86f5e5c3de99738d450afa989bc460e33cb9a4ed1970e40343348b5913f67b"
+    },
+    {
+      "templateid": "10791",
+      "uuid": "4a703b9453f344cabe6f6f5b479ea3f1",
+      "name": "Podman by Zabbix agent",
+      "host": "Podman by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/podman-by-zabbix-agent.yaml",
+      "sha256": "5144b8d2f88eabf4471e592f5ab8dd4f1f4c26331e7ed95046a1b8c5ca81090e"
+    },
+    {
+      "templateid": "10517",
+      "uuid": "4958b76448d74ff1b6d7d6280449beee",
+      "name": "Proxmox VE by HTTP",
+      "host": "Proxmox VE by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/proxmox-ve-by-http.yaml",
+      "sha256": "6584780c7e660bb5620842295ade7b5b66d4fe6411e78dcd9ae2cca682573d7d"
+    },
+    {
+      "templateid": "10811",
+      "uuid": "866dc6d0116844298052ae62af0b99f3",
+      "name": "Proxmox VE by OTLP",
+      "host": "Proxmox VE by OTLP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/proxmox-ve-by-otlp.yaml",
+      "sha256": "7e808a78b7ef0b4f3eccfcdd4ebccc0f83e17e3d633cc4ad3d564906e5e408c8"
+    },
+    {
+      "templateid": "10302",
+      "uuid": "8c8474148c2a4eaeabe5a9331ea99d77",
+      "name": "RabbitMQ cluster by HTTP",
+      "host": "RabbitMQ cluster by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/rabbitmq-cluster-by-http.yaml",
+      "sha256": "120fb9718d1e54a50f04f5ea71bcd0d37e97e91d55d3bf6e2f83cbfa814c9768"
+    },
+    {
+      "templateid": "10300",
+      "uuid": "5fa761bc51e4432a90c6c9eece930c4a",
+      "name": "RabbitMQ cluster by Zabbix agent",
+      "host": "RabbitMQ cluster by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/rabbitmq-cluster-by-zabbix-agent.yaml",
+      "sha256": "f648eb33ff7211505d0fc1565aed801a08ea53533fe1e2dfb75f921153988001"
+    },
+    {
+      "templateid": "10303",
+      "uuid": "b9514029d03b44de9adf24251778dbf3",
+      "name": "RabbitMQ node by HTTP",
+      "host": "RabbitMQ node by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/rabbitmq-node-by-http.yaml",
+      "sha256": "1bae7474dd33adbb7cd61d3631326c70cb772b9399f7373c6e8966018253d5a4"
+    },
+    {
+      "templateid": "10301",
+      "uuid": "d5dc11ae9ab143a89c4be534bbb35188",
+      "name": "RabbitMQ node by Zabbix agent",
+      "host": "RabbitMQ node by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/rabbitmq-node-by-zabbix-agent.yaml",
+      "sha256": "1fb26d9330e8b3fac919199fd7a6b12a912d7ae36597d15e9de39c00a845e345"
+    },
+    {
+      "templateid": "10262",
+      "uuid": "970c2342146549768e6b91a26089bcdf",
+      "name": "Remote Zabbix proxy health",
+      "host": "Remote Zabbix proxy health",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/remote-zabbix-proxy-health.yaml",
+      "sha256": "1fab90c278c21d330e543f48225af1a6940d260d477666e3d09360a4ba3d54a2"
+    },
+    {
+      "templateid": "10261",
+      "uuid": "79b16cbbe593444eae3de66de0cb566b",
+      "name": "Remote Zabbix server health",
+      "host": "Remote Zabbix server health",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/remote-zabbix-server-health.yaml",
+      "sha256": "bc65a1a9e350f377f69ce1544a1352409075a932b1aa0ca65bd27357d8c906d9"
+    },
+    {
+      "templateid": "10355",
+      "uuid": "8e5236f799b347a8ae90a979198be85e",
+      "name": "Squid by SNMP",
+      "host": "Squid by SNMP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/squid-by-snmp.yaml",
+      "sha256": "63b1b68ae2821c31463906677cf0d1520f2224ee6f36b0fb3f737329fcecf1d4"
+    },
+    {
+      "templateid": "10416",
+      "uuid": "90ac276995294a6aa88462c032d2ddaf",
+      "name": "Systemd by Zabbix agent 2",
+      "host": "Systemd by Zabbix agent 2",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/systemd-by-zabbix-agent-2.yaml",
+      "sha256": "bce40c8c726b4575a8bf3291a0baf4d128ac2d773fbca3271854777fb9980f61"
+    },
+    {
+      "templateid": "10447",
+      "uuid": "8cdbe00a2a3046ee962d28d32567968a",
+      "name": "Travis CI by HTTP",
+      "host": "Travis CI by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/travis-ci-by-http.yaml",
+      "sha256": "65a75ac7866d0c8f307d2ebecc936290fa56ba47e8c28189a3b607e434abeb13"
+    },
+    {
+      "templateid": "10518",
+      "uuid": "28e31ef9402d4c1ba2fbc730a288d2d8",
+      "name": "TrueNAS CORE by SNMP",
+      "host": "TrueNAS CORE by SNMP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/truenas-core-by-snmp.yaml",
+      "sha256": "926836ee44437b477e3c528af8215d450d7b7e7dcee64d6f13ae4390b35972e1"
+    },
+    {
+      "templateid": "10556",
+      "uuid": "2ce384bafd524db5b910d7f55bca1fbb",
+      "name": "Veeam Backup Enterprise Manager by HTTP",
+      "host": "Veeam Backup Enterprise Manager by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/veeam-backup-enterprise-manager-by-http.yaml",
+      "sha256": "b748ce26c3c940091e05e605ea5cb3b08bbe802ee159a8cc3b3e92b2f72f8e01"
+    },
+    {
+      "templateid": "10555",
+      "uuid": "738085dde4e749d49199e5e6fd4d56ab",
+      "name": "Veeam Backup & Replication by HTTP",
+      "host": "Veeam Backup and Replication by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/veeam-backup-replication-by-http.yaml",
+      "sha256": "7150fa225d632d917feecaa730f41f9440a0308f83f5f66c5b4119b01be176bb"
+    },
+    {
+      "templateid": "10366",
+      "uuid": "ca02e82e6c414d0aa7aedc8d78468a49",
+      "name": "VMware FQDN",
+      "host": "VMware FQDN",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/vmware-fqdn.yaml",
+      "sha256": "be9450f2674cc60c8dfe2463efcde7ea74d753eafe2e2a28647740edc0fa9ef9"
+    },
+    {
+      "templateid": "10174",
+      "uuid": "7942fb93ae3b47cf9ca0ea4beb0675ce",
+      "name": "VMware Guest",
+      "host": "VMware Guest",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/vmware-guest.yaml",
+      "sha256": "a3004d7d560a8a31f50c037963dfc6d577c722b35638ef9325381482694046d0"
+    },
+    {
+      "templateid": "10175",
+      "uuid": "5899b2f0aced4085b5ac25d0461b3425",
+      "name": "VMware Hypervisor",
+      "host": "VMware Hypervisor",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/vmware-hypervisor.yaml",
+      "sha256": "6a46f1d948e8572c4eb749fd1db90645572a17d37b3bc17b6f7c4842efcd7566"
+    },
+    {
+      "templateid": "10173",
+      "uuid": "56079badd056419383cc26e6a4fcc7e0",
+      "name": "VMware",
+      "host": "VMware",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/vmware.yaml",
+      "sha256": "1ab0d1759b5fd7838329380f654d1dc29fa682f56686d169b2f12e819263fc2b"
+    },
+    {
+      "templateid": "10628",
+      "uuid": "2526dce71d714e31bd545e96370c67b2",
+      "name": "Website by Browser",
+      "host": "Website by Browser",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/website-by-browser.yaml",
+      "sha256": "03e8f56b16a5b467ed40818cb7f0408d249c32dfeee5a1a4571ac08dc58bec50"
+    },
+    {
+      "templateid": "10638",
+      "uuid": "de38542cf4f24fafab33520677f392c4",
+      "name": "Website certificate by Zabbix agent 2 active",
+      "host": "Website certificate by Zabbix agent 2 active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/website-certificate-by-zabbix-agent-2-active.yaml",
+      "sha256": "40aad85f634c9f00e9a2be2de2efa0c85c04b9968f2c71c20dfe143bfe6ee7bb"
+    },
+    {
+      "templateid": "10413",
+      "uuid": "5630ec1b1baf449abe1bc5521f85fe6c",
+      "name": "Website certificate by Zabbix agent 2",
+      "host": "Website certificate by Zabbix agent 2",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/website-certificate-by-zabbix-agent-2.yaml",
+      "sha256": "b7aeed4e97a56a52be3f85962edb0930462c673131295ac825dfb43485716fa2"
+    },
+    {
+      "templateid": "10410",
+      "uuid": "4b27e636b6ad4ce68511d344d5604999",
+      "name": "WildFly Domain by JMX",
+      "host": "WildFly Domain by JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/wildfly-domain-by-jmx.yaml",
+      "sha256": "fe5479ef15e75c222b0c1c4f957ae0540ba98de45ea0af167c864ddfa77c991d"
+    },
+    {
+      "templateid": "10411",
+      "uuid": "2bf5827343f0420792ad953f290baa05",
+      "name": "WildFly Server by JMX",
+      "host": "WildFly Server by JMX",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/wildfly-server-by-jmx.yaml",
+      "sha256": "0966d42008bf408ee7a108a56ae47f82caf5afb18c86c950cbd6666ee362505e"
+    },
+    {
+      "templateid": "10562",
+      "uuid": "650bec3f2f364a478b82317396949459",
+      "name": "Zabbix agent active",
+      "host": "Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-agent-active.yaml",
+      "sha256": "316c14405b550582c249395921c4d945156169999393a5d27165c84a8cd01d43"
+    },
+    {
+      "templateid": "10561",
+      "uuid": "8aa4557f6c3f4aadbc03447fca3af9f6",
+      "name": "Zabbix agent",
+      "host": "Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-agent.yaml",
+      "sha256": "b0005a9948800941d4ffad2b110d29bd97e907629a4acddbdb99b1a5540b226d"
+    },
+    {
+      "templateid": "10661",
+      "uuid": "02aac022a62c48bba810d07bbaa712cc",
+      "name": "Zabbix proxy health by Zabbix agent active",
+      "host": "Zabbix proxy health by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-proxy-health-by-zabbix-agent-active.yaml",
+      "sha256": "4065eeb3d0d80c9e354810cc5696906230c0412756fd6d2c03ac726dd8f75d79"
+    },
+    {
+      "templateid": "10660",
+      "uuid": "8cd15d3b39654eb7b7423e6b109037b2",
+      "name": "Zabbix proxy health by Zabbix agent",
+      "host": "Zabbix proxy health by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-proxy-health-by-zabbix-agent.yaml",
+      "sha256": "e15ae68985bc6da5ca97be211fe6ecae3aa0ece93201e776001cb4fde67d8b86"
+    },
+    {
+      "templateid": "10048",
+      "uuid": "dd114bf0fb2f46bc84840f1bb24e2b23",
+      "name": "Zabbix proxy health",
+      "host": "Zabbix proxy health",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-proxy-health.yaml",
+      "sha256": "c74718a58a6f0ef7821c381f56ee3964857d966d225b39adecec1f1c31695efb"
+    },
+    {
+      "templateid": "10663",
+      "uuid": "6d6c147c87de4af1b09cf0f55bac50a0",
+      "name": "Zabbix server health by Zabbix agent active",
+      "host": "Zabbix server health by Zabbix agent active",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-server-health-by-zabbix-agent-active.yaml",
+      "sha256": "89974edc6774a6beef5795ffa8689a884a1a49f5e05ebcd935a3f380f2a5cafa"
+    },
+    {
+      "templateid": "10662",
+      "uuid": "d31c888d12aa4bf68f280bc242501743",
+      "name": "Zabbix server health by Zabbix agent",
+      "host": "Zabbix server health by Zabbix agent",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-server-health-by-zabbix-agent.yaml",
+      "sha256": "4c65b34c9d25568a83957bacfb2129b2d8e2a7cb7602a1e05e442bc6dd4b9749"
+    },
+    {
+      "templateid": "10047",
+      "uuid": "e2d2b4e4ac28483996cc11fe42823d57",
+      "name": "Zabbix server health",
+      "host": "Zabbix server health",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zabbix-server-health.yaml",
+      "sha256": "21bec2f8fa05074c76b10d5dd7bd0cbddc0e4a5e1c189cb875f60fdd6c8ef9d1"
+    },
+    {
+      "templateid": "10369",
+      "uuid": "b606eda347ea4663a33ad4d12a482750",
+      "name": "Zookeeper by HTTP",
+      "host": "Zookeeper by HTTP",
+      "primary_group": "Templates/Applications",
+      "folder": "applications",
+      "groups": [
+        "Templates/Applications"
+      ],
+      "path": "templates/applications/zookeeper-by-http.yaml",
+      "sha256": "21b722a8d3d260bc1c2e26497b3317aa3998f38be040fda53a4eadc372ac0ceb"
+    },
+    {
+      "templateid": "10764",
+      "uuid": "024cf4f0711c4c39a4e016858efc5e37",
+      "name": "AWS Backup Vault by HTTP",
+      "host": "AWS Backup Vault by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-backup-vault-by-http.yaml",
+      "sha256": "0ac22a97a70c99f021b4c0642672df5427e1029ea4f9c1054c3ee214195008a0"
+    },
+    {
+      "templateid": "10535",
+      "uuid": "c60e5929ab474f67bbe67dc6b04e709d",
+      "name": "AWS by HTTP",
+      "host": "AWS by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-by-http.yaml",
+      "sha256": "b782b0be4bc3f6f3057a6dba2a58888dd99e09c439aab40e8f7892c794fda5c1"
+    },
+    {
+      "templateid": "10582",
+      "uuid": "dce23cdaef364e139efa580d8a304ffe",
+      "name": "AWS Cost Explorer by HTTP",
+      "host": "AWS Cost Explorer by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-cost-explorer-by-http.yaml",
+      "sha256": "f4fa466af7b93ed86ed3ff93351bc4c8ec1d8cd00015b2cb63e3397509d07dc1"
+    },
+    {
+      "templateid": "10527",
+      "uuid": "7af6d68b223a43d4bf8526cc5dc3fe2e",
+      "name": "AWS EC2 by HTTP",
+      "host": "AWS EC2 by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-ec2-by-http.yaml",
+      "sha256": "c8f65747f2b6301c54c7d3381c6abee0224300639d19603ece60bc4e6dc381a1"
+    },
+    {
+      "templateid": "10583",
+      "uuid": "c94105c23220452baed03ba87f09ca12",
+      "name": "AWS ECS Cluster by HTTP",
+      "host": "AWS ECS Cluster by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-ecs-cluster-by-http.yaml",
+      "sha256": "3c7bd1c67e899663f4a1fcaa4bd7d906707a860509defe09df73919b4e5fa4e8"
+    },
+    {
+      "templateid": "10584",
+      "uuid": "5e225ad1c2cc4d0bbf75586e7bf8871b",
+      "name": "AWS ECS Serverless Cluster by HTTP",
+      "host": "AWS ECS Serverless Cluster by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-ecs-serverless-cluster-by-http.yaml",
+      "sha256": "0947c8acb360c0ab41495e36593d95ba432cf4b3d75710b577ace2a359147f88"
+    },
+    {
+      "templateid": "10607",
+      "uuid": "f59c8b4156ec4386a7c724534ddd384d",
+      "name": "AWS ELB Application Load Balancer by HTTP",
+      "host": "AWS ELB Application Load Balancer by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-elb-application-load-balancer-by-http.yaml",
+      "sha256": "5e1a01b1bb8acdf109f95562b4dc438237b39d8612ddce05f0b8f67f2edbdd30"
+    },
+    {
+      "templateid": "10627",
+      "uuid": "4c7d0c6e342b40458611bdb6e9dd958f",
+      "name": "AWS ELB Network Load Balancer by HTTP",
+      "host": "AWS ELB Network Load Balancer by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-elb-network-load-balancer-by-http.yaml",
+      "sha256": "1539807cbbe5bf6ad9ff0da65180f324ef6daaf120970ede1f9ef783ff695cab"
+    },
+    {
+      "templateid": "10632",
+      "uuid": "fd36e0a231d343d38a95d1ed789584ca",
+      "name": "AWS Lambda by HTTP",
+      "host": "AWS Lambda by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-lambda-by-http.yaml",
+      "sha256": "b6758575bb1f3301808b00b3937d2c1dfa7c3ff655326fe07a096a5a9bfe8645"
+    },
+    {
+      "templateid": "10529",
+      "uuid": "c6d9475847f44d9193f8253e5995b8f8",
+      "name": "AWS RDS instance by HTTP",
+      "host": "AWS RDS instance by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-rds-instance-by-http.yaml",
+      "sha256": "f0993050916656fb18b08c0a2bfa0b7f0abd4bc6f339943d23176ac2a2f3e5a9"
+    },
+    {
+      "templateid": "10530",
+      "uuid": "a14ab6b4e80643fe8daa9d7288658f79",
+      "name": "AWS S3 bucket by HTTP",
+      "host": "AWS S3 bucket by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/aws-s3-bucket-by-http.yaml",
+      "sha256": "58bf46cef52a07ba40250c93286b847266911cb2d3e904b7d1dd758cac74b6f6"
+    },
+    {
+      "templateid": "10690",
+      "uuid": "3d527f609e344ed8a4ec19762c31c619",
+      "name": "Azure Backup Jobs by HTTP",
+      "host": "Azure Backup Jobs by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-backup-jobs-by-http.yaml",
+      "sha256": "1370fba29cab23202b6f97387a393f24e993b136b2d6f6b227236bf076d5f708"
+    },
+    {
+      "templateid": "10531",
+      "uuid": "fa58228fee8a4e34a7c6503950d1c615",
+      "name": "Azure by HTTP",
+      "host": "Azure by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-by-http.yaml",
+      "sha256": "bdee3d3d1cb8870707de6a38768e2ac89e65105f404bbdb64df7dd29de9e831d"
+    },
+    {
+      "templateid": "10794",
+      "uuid": "07547000238945f7b130156f03257c5c",
+      "name": "Azure Container Apps by HTTP",
+      "host": "Azure Container Apps by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-container-apps-by-http.yaml",
+      "sha256": "610b7a280ba0a734824be8e57ed6ff65c4055e29a1222ebf9041822f8ea7c439"
+    },
+    {
+      "templateid": "10568",
+      "uuid": "29325098807848aa928b4192ad5e020f",
+      "name": "Azure Cosmos DB for MongoDB by HTTP",
+      "host": "Azure Cosmos DB for MongoDB by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-cosmos-db-for-mongodb-by-http.yaml",
+      "sha256": "391c4fae0b4aa78216d870e4b17fc652a1558cb202383c4ad74560ddfb9c928c"
+    },
+    {
+      "templateid": "10606",
+      "uuid": "c0263df8d8c14d30b24afcf45a6a354f",
+      "name": "Azure Cost Management by HTTP",
+      "host": "Azure Cost Management by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-cost-management-by-http.yaml",
+      "sha256": "7264d450e413e3ce80c8c4ebcc2d03cb95267abf22eebd685f651f0b78d29e5b"
+    },
+    {
+      "templateid": "10557",
+      "uuid": "2d8b9329b5d04cdf85bf17d2d0db2b29",
+      "name": "Azure Microsoft SQL Database by HTTP",
+      "host": "Azure Microsoft SQL Database by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-microsoft-sql-database-by-http.yaml",
+      "sha256": "ccacbeb39ff7ae74efe910688ee9d5cdbb760b7498a1c5835cf03b2ccdee1b19"
+    },
+    {
+      "templateid": "10664",
+      "uuid": "c3a9fa0e07be4c1bbe19ae65c3375d17",
+      "name": "Azure Microsoft SQL DTU Database by HTTP",
+      "host": "Azure Microsoft SQL DTU Database by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-microsoft-sql-dtu-database-by-http.yaml",
+      "sha256": "204c9401494e2e59fb961c52c2dea5d05b3cc92a52bb63b9611f906ceb244584"
+    },
+    {
+      "templateid": "10558",
+      "uuid": "5175afdf713744d9a81ce53864ccfc1d",
+      "name": "Azure Microsoft SQL Serverless Database by HTTP",
+      "host": "Azure Microsoft SQL Serverless Database by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-microsoft-sql-serverless-database-by-http.yaml",
+      "sha256": "ce292ed199523ca8a09ff9dda21219da79b5cb03a9c93e6e44e5cb705a5a6f92"
+    },
+    {
+      "templateid": "10539",
+      "uuid": "ec92c7b0b1d14946b6ac61de89357199",
+      "name": "Azure MySQL Flexible Server by HTTP",
+      "host": "Azure MySQL Flexible Server by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-mysql-flexible-server-by-http.yaml",
+      "sha256": "2547e9951de7662a71d64e1b611c007a3fedcf4c61e570ba7230e592d43bab8c"
+    },
+    {
+      "templateid": "10540",
+      "uuid": "c1396bf1e8cf46f6a407e88ddceef0b8",
+      "name": "Azure MySQL Single Server by HTTP",
+      "host": "Azure MySQL Single Server by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-mysql-single-server-by-http.yaml",
+      "sha256": "dff8733767eadbc564a6af9a4e1ff041686e1dca7299d413a39e053aa48c5507"
+    },
+    {
+      "templateid": "10543",
+      "uuid": "35ef29f24158444097272d2ea7fa6044",
+      "name": "Azure PostgreSQL Flexible Server by HTTP",
+      "host": "Azure PostgreSQL Flexible Server by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-postgresql-flexible-server-by-http.yaml",
+      "sha256": "8cb9e10429a60c9e4a5f0d5f4778d55e4fabc3820258569886fe000cc26f9487"
+    },
+    {
+      "templateid": "10544",
+      "uuid": "d023e2cd326c486f908e3e361d1fe157",
+      "name": "Azure PostgreSQL Single Server by HTTP",
+      "host": "Azure PostgreSQL Single Server by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-postgresql-single-server-by-http.yaml",
+      "sha256": "badd6daf904363c86e84ab4eedc501683a1c1d6d3337fc0bc8d8ea7f239af967"
+    },
+    {
+      "templateid": "10774",
+      "uuid": "fbc8443b2bd846faaf946f336b92e842",
+      "name": "Azure Sentinel by HTTP",
+      "host": "Azure Sentinel by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-sentinel-by-http.yaml",
+      "sha256": "43b5804ac7afabf33b33b267f2bbdd56ec03baa51a627020a0daf2a19305a10c"
+    },
+    {
+      "templateid": "10652",
+      "uuid": "a93f57ccc68e442da79bf4a20fe46570",
+      "name": "Azure SQL Managed Instance by HTTP",
+      "host": "Azure SQL Managed Instance by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-sql-managed-instance-by-http.yaml",
+      "sha256": "940ad411e0f8235565c9595d78090b9c261aa9b70e38a6c5e3312fd8eab9bdf4"
+    },
+    {
+      "templateid": "10532",
+      "uuid": "820fa4a1565c43e4aac07a691a5bface",
+      "name": "Azure Virtual Machine by HTTP",
+      "host": "Azure Virtual Machine by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-virtual-machine-by-http.yaml",
+      "sha256": "31368b374cbd2aee6b19eb605d2eac925ef1a10ef8a2f4be2c8be5fb11173ab6"
+    },
+    {
+      "templateid": "10634",
+      "uuid": "d0fd5d346b1740dda9d3a976371789dd",
+      "name": "Azure VM Scale Set by HTTP",
+      "host": "Azure VM Scale Set by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/azure-vm-scale-set-by-http.yaml",
+      "sha256": "ed2133eb1d94c8932214bb48378bf48ad2d4f03ac2ad530a044ccf6a43521f0f"
+    },
+    {
+      "templateid": "10806",
+      "uuid": "4e1e9372a5fe4297936210bc4fc4b1c3",
+      "name": "GCP Application Load Balancer by HTTP",
+      "host": "GCP Application Load Balancer by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-application-load-balancer-by-http.yaml",
+      "sha256": "9398e789e916a3779eb263e675768f9d9c729270001039684ba417c632a0ea4c"
+    },
+    {
+      "templateid": "10570",
+      "uuid": "4e1e9372a5fe4297936210bc4fc4b1c0",
+      "name": "GCP by HTTP",
+      "host": "GCP by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-by-http.yaml",
+      "sha256": "226f98faab3e93deeb1bc511a8acb755a5b37611e3952fc8d64e8aa3766017e7"
+    },
+    {
+      "templateid": "10776",
+      "uuid": "ac74c20e51854372a0db831f5f7d5f5e",
+      "name": "GCP Cloud Run Service by HTTP",
+      "host": "GCP Cloud Run Service by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-run-service-by-http.yaml",
+      "sha256": "ec43633a2160f1d51d58cdc827fe3b98c24609905d2dd64f66b8c35106e13a9a"
+    },
+    {
+      "templateid": "10571",
+      "uuid": "507d70db18554a4e9ee5e09bb29bc85f",
+      "name": "GCP Cloud SQL MSSQL by HTTP",
+      "host": "GCP Cloud SQL MSSQL by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-sql-mssql-by-http.yaml",
+      "sha256": "842a75046df0405bc6bbe4b2f96180554dcecef5d697dae7d99bf76d8de73089"
+    },
+    {
+      "templateid": "10572",
+      "uuid": "54f0ffb538d94a9bb8062df3e63c4cb6",
+      "name": "GCP Cloud SQL MSSQL Replica by HTTP",
+      "host": "GCP Cloud SQL MSSQL Replica by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-sql-mssql-replica-by-http.yaml",
+      "sha256": "33403a0249d789dfa990f34f210374219d7deede69e2d111c5264a4d813799bc"
+    },
+    {
+      "templateid": "10573",
+      "uuid": "38456af4aedd4b168ec3fa4ad2acb256",
+      "name": "GCP Cloud SQL MySQL by HTTP",
+      "host": "GCP Cloud SQL MySQL by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-sql-mysql-by-http.yaml",
+      "sha256": "89b673173dec1a359b2963db456640d27af4578b4b9fd6287854bb177c1a0063"
+    },
+    {
+      "templateid": "10574",
+      "uuid": "9d7871c093f9489293421396b9fea668",
+      "name": "GCP Cloud SQL MySQL Replica by HTTP",
+      "host": "GCP Cloud SQL MySQL Replica by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-sql-mysql-replica-by-http.yaml",
+      "sha256": "0d9cb6c8f8dbc56e262043c0e254945699962faf897e4b905d6c089c42167c74"
+    },
+    {
+      "templateid": "10575",
+      "uuid": "e74c1e12f82e4d9880a368b53f5e65a4",
+      "name": "GCP Cloud SQL PostgreSQL by HTTP",
+      "host": "GCP Cloud SQL PostgreSQL by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-sql-postgresql-by-http.yaml",
+      "sha256": "3466592c195d96d5b871c5b477c782c5cbc1d38f63bd28afd05305ba3ec55597"
+    },
+    {
+      "templateid": "10576",
+      "uuid": "b43a7c5f1d1d43d28e2eb8f0a9f6f16f",
+      "name": "GCP Cloud SQL PostgreSQL Replica by HTTP",
+      "host": "GCP Cloud SQL PostgreSQL Replica by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-sql-postgresql-replica-by-http.yaml",
+      "sha256": "09a52b17baa23ff73e25c3d32c43db49bc1ffc4281f0a9cb90375ff8288e7825"
+    },
+    {
+      "templateid": "10796",
+      "uuid": "4e1e9372a5fe4297936210bc4fc4b1c2",
+      "name": "GCP Cloud Storage Bucket by HTTP",
+      "host": "GCP Cloud Storage Bucket by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cloud-storage-bucket-by-http.yaml",
+      "sha256": "a4e31779379cb1ca80b34af11e7e0aca3877ae5f2f03fc423bc5fc3bd2863917"
+    },
+    {
+      "templateid": "10577",
+      "uuid": "6d2443db49e54d59a82b9b525f2424ef",
+      "name": "GCP Compute Engine Instance by HTTP",
+      "host": "GCP Compute Engine Instance by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-compute-engine-instance-by-http.yaml",
+      "sha256": "acb74012afefbbd8a0cc642cad9e4ca7bb22ff7d7e68cf828ce6db889c339128"
+    },
+    {
+      "templateid": "10812",
+      "uuid": "f7a4b2c1d3e54f6a8b9c0d1e2f3a4b5c",
+      "name": "GCP Cost Monitoring by HTTP",
+      "host": "GCP Cost Monitoring by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/gcp-cost-monitoring-by-http.yaml",
+      "sha256": "263e34d430549a8c7942259e17eb93ba66d899cfec1a99eed270257012737fed"
+    },
+    {
+      "templateid": "10586",
+      "uuid": "4e3fb27f028e4c35b8c9fc43b11c07d7",
+      "name": "OpenStack by HTTP",
+      "host": "OpenStack by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/openstack-by-http.yaml",
+      "sha256": "abefbd05afb98eff3a41aaa72f68c0e2246cd9c003e96c67f75e1786f9dc4ee5"
+    },
+    {
+      "templateid": "10587",
+      "uuid": "ff637e001b91472d8730eb7f10e65800",
+      "name": "OpenStack Nova by HTTP",
+      "host": "OpenStack Nova by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/openstack-nova-by-http.yaml",
+      "sha256": "54c278eeb555771c80d6be0111ccd21398498195ab8e5712dfa390e27270fe64"
+    },
+    {
+      "templateid": "10614",
+      "uuid": "178645e229484bcf9cb030dc1edccebb",
+      "name": "Oracle Cloud Autonomous Database by HTTP",
+      "host": "Oracle Cloud Autonomous Database by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-autonomous-database-by-http.yaml",
+      "sha256": "34f761552af7a09015fbadac6d041065d2c34a8c813516c56ab8c4b4a551ba16"
+    },
+    {
+      "templateid": "10615",
+      "uuid": "8afa1796d280425b99c7ea36900dac24",
+      "name": "Oracle Cloud Block Volume by HTTP",
+      "host": "Oracle Cloud Block Volume by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-block-volume-by-http.yaml",
+      "sha256": "39b50de8550d16af80be880dbd54dc31c36a9f307bac20779fb176fc8c5b65eb"
+    },
+    {
+      "templateid": "10616",
+      "uuid": "e5486d98ff414c1391de1bd369a7f9db",
+      "name": "Oracle Cloud Boot Volume by HTTP",
+      "host": "Oracle Cloud Boot Volume by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-boot-volume-by-http.yaml",
+      "sha256": "a906502a6ad6a4727fc3d911c081e0f768482045e1f16c00ff1694335e4552d8"
+    },
+    {
+      "templateid": "10617",
+      "uuid": "057558a26d934b4683d73a7058499d62",
+      "name": "Oracle Cloud by HTTP",
+      "host": "Oracle Cloud by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-by-http.yaml",
+      "sha256": "fbd07ec8becc4e11169ac14f0114269aa26384319950bf39e43e0360c64d32b7"
+    },
+    {
+      "templateid": "10618",
+      "uuid": "e6b0aada359944d09ee4bd46c1a55587",
+      "name": "Oracle Cloud Compute by HTTP",
+      "host": "Oracle Cloud Compute by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-compute-by-http.yaml",
+      "sha256": "0b42dda79b87732b42ef8a12890a1dedd2fdd38beacd95df1db4a171046915de"
+    },
+    {
+      "templateid": "10813",
+      "uuid": "4f3b58f3ae7e499ab53c6c2a29b32006",
+      "name": "Oracle Cloud Costs by HTTP",
+      "host": "Oracle Cloud Costs by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-costs-by-http.yaml",
+      "sha256": "1e7e6e4eb18003cea0bfca9cd786bbdf3aa761402b2879ed84597b3d62bdbbc8"
+    },
+    {
+      "templateid": "10798",
+      "uuid": "657126a94f4a4c22a6a5858adef42589",
+      "name": "Oracle Cloud Load Balancer by HTTP",
+      "host": "Oracle Cloud Load Balancer by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-load-balancer-by-http.yaml",
+      "sha256": "d28618823160e04f6e80f53ea7177362acc9fc64a16399f81727efa03c5b0bce"
+    },
+    {
+      "templateid": "10619",
+      "uuid": "62d99b55585e41dd89736f5f46074dcb",
+      "name": "Oracle Cloud Networking by HTTP",
+      "host": "Oracle Cloud Networking by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-networking-by-http.yaml",
+      "sha256": "ca488f2b6f90bf5296aace8dce647d88b958c53a8b859909cacb0a4b1508f294"
+    },
+    {
+      "templateid": "10620",
+      "uuid": "e8f89476695848e99ba900a5664d290b",
+      "name": "Oracle Cloud Object Storage by HTTP",
+      "host": "Oracle Cloud Object Storage by HTTP",
+      "primary_group": "Templates/Cloud",
+      "folder": "cloud",
+      "groups": [
+        "Templates/Cloud"
+      ],
+      "path": "templates/cloud/oracle-cloud-object-storage-by-http.yaml",
+      "sha256": "2187021dde16c83bbb5f4cb2012dd2ae2abeb3f1dcea928ef171aa36c38d7071"
+    },
+    {
+      "templateid": "10370",
+      "uuid": "5c42de26643c4b43b23a11159df021ce",
+      "name": "Apache Cassandra by JMX",
+      "host": "Apache Cassandra by JMX",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/apache-cassandra-by-jmx.yaml",
+      "sha256": "b41168bddbbff8e9a09e0d0388795d179c65ddc876b89d5b9c9417025f958a5a"
+    },
+    {
+      "templateid": "10323",
+      "uuid": "95f2053c21094ad4968440b562cc7ea2",
+      "name": "ClickHouse by HTTP",
+      "host": "ClickHouse by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/clickhouse-by-http.yaml",
+      "sha256": "1d6ba6e3e71a4da90283999a2ad32152eaf7bda8a31a3a32110e1d81d4c44aa0"
+    },
+    {
+      "templateid": "10519",
+      "uuid": "36116d8675da47b8a678193969d5a787",
+      "name": "CockroachDB by HTTP",
+      "host": "CockroachDB by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/cockroachdb-by-http.yaml",
+      "sha256": "396cb8cb4e82e6c46738ddc79d93b9cca931a4bcbdbef9ee882cb132ad99b4b1"
+    },
+    {
+      "templateid": "10417",
+      "uuid": "47d87c39c121429b98a18f641aa443ea",
+      "name": "GridGain by JMX",
+      "host": "GridGain by JMX",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/gridgain-by-jmx.yaml",
+      "sha256": "d1eb66d6275c72214e350196847016f6e6ee1a88dd0e1d6ad7cbdb0bef2cab03"
+    },
+    {
+      "templateid": "10381",
+      "uuid": "ab05dbb15ff047f192782f617f0627ac",
+      "name": "Ignite by JMX",
+      "host": "Ignite by JMX",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/ignite-by-jmx.yaml",
+      "sha256": "ea817285d237a2457ac2d91374628e3fb10699d4061e5df0fa730bbd392ab4ec"
+    },
+    {
+      "templateid": "10784",
+      "uuid": "7111a90ce41c49039a8d2fac7d37eca1",
+      "name": "MariaDB by ODBC",
+      "host": "MariaDB by ODBC",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mariadb-by-odbc.yaml",
+      "sha256": "c740ee6c98efe33efb56d4d722b22294910a53e1a2bb06e67f5b6d5ac332a0e5"
+    },
+    {
+      "templateid": "10815",
+      "uuid": "2edf7a19ae5c4c88baca07cab1eda08c",
+      "name": "MariaDB by Zabbix agent active",
+      "host": "MariaDB by Zabbix agent active",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mariadb-by-zabbix-agent-active.yaml",
+      "sha256": "4399646d078904295720b12c1da7528dcc6a0851d57eb9fd4344fd054a9002db"
+    },
+    {
+      "templateid": "10814",
+      "uuid": "3a395e4775954ba48d7e92853c7e3c14",
+      "name": "MariaDB by Zabbix agent",
+      "host": "MariaDB by Zabbix agent",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mariadb-by-zabbix-agent.yaml",
+      "sha256": "41cb5fc0b14bc345a6a8d55a6b2d474dc385cf929eb379f088a65754cb229e90"
+    },
+    {
+      "templateid": "10387",
+      "uuid": "d38b271797bd41f2ad8c79d83b9d8d9c",
+      "name": "MongoDB cluster by Zabbix agent 2",
+      "host": "MongoDB cluster by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mongodb-cluster-by-zabbix-agent-2.yaml",
+      "sha256": "b4604f82d8477fa6c4e931794f6ba033d6d24e8ece665eed677695c6d58d5e52"
+    },
+    {
+      "templateid": "10386",
+      "uuid": "81aa8c5ab5594f77a2b26fb7f5094048",
+      "name": "MongoDB node by Zabbix agent 2",
+      "host": "MongoDB node by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mongodb-node-by-zabbix-agent-2.yaml",
+      "sha256": "1d681e78a241cc367fb80a27995d895260541f71b17369671e1c2154f8f8a655"
+    },
+    {
+      "templateid": "10327",
+      "uuid": "001a1677f6a949b6bddfdb2926023300",
+      "name": "MSSQL by ODBC",
+      "host": "MSSQL by ODBC",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mssql-by-odbc.yaml",
+      "sha256": "5398b2539eaf35310b01eb84f561010e17a86b268e75c68245913a960b7c2de9"
+    },
+    {
+      "templateid": "10609",
+      "uuid": "75fc96367e8d4588ba8314145fc12d35",
+      "name": "MSSQL by Zabbix agent 2",
+      "host": "MSSQL by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mssql-by-zabbix-agent-2.yaml",
+      "sha256": "74ef3ed8b5a7a2528c61f42dbeb8056d1e61165340159cd6b04f17c816f205c4"
+    },
+    {
+      "templateid": "10317",
+      "uuid": "e19c120027e04da69b130e0f6cea29fc",
+      "name": "MySQL by ODBC",
+      "host": "MySQL by ODBC",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mysql-by-odbc.yaml",
+      "sha256": "2fb838e09110ece1ac340f0a0788079f5d78b49766b4b46dd7c2ac133b24cd49"
+    },
+    {
+      "templateid": "10646",
+      "uuid": "51ffd432b9324ce2b04e1d4dc4122d16",
+      "name": "MySQL by Zabbix agent 2 active",
+      "host": "MySQL by Zabbix agent 2 active",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mysql-by-zabbix-agent-2-active.yaml",
+      "sha256": "61015212ec8f9f52de48b597e32ec461eb44653ce361c5a7da010f9a185a3dd1"
+    },
+    {
+      "templateid": "10320",
+      "uuid": "4904f84303c74c5e955b7849730c3155",
+      "name": "MySQL by Zabbix agent 2",
+      "host": "MySQL by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mysql-by-zabbix-agent-2.yaml",
+      "sha256": "8e53398ea90784c76b30b9822c6702517b3d3f5d1f619e84dab064baf81cd7e0"
+    },
+    {
+      "templateid": "10647",
+      "uuid": "1ae69b01417849b180717f62ad7819d6",
+      "name": "MySQL by Zabbix agent active",
+      "host": "MySQL by Zabbix agent active",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mysql-by-zabbix-agent-active.yaml",
+      "sha256": "5e5312920f00dc51b841e883c21ecf7149f6bd9ad3bae2e91fc702f48d0d4cab"
+    },
+    {
+      "templateid": "10316",
+      "uuid": "f255e3fc32124b55b2a17ef3c961e5f5",
+      "name": "MySQL by Zabbix agent",
+      "host": "MySQL by Zabbix agent",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/mysql-by-zabbix-agent.yaml",
+      "sha256": "af0e9888bc681012b58b37078ff328b2fdee298ad4a8619bcbd5a3747778f392"
+    },
+    {
+      "templateid": "10328",
+      "uuid": "00ade9277d7c41e8b57d638b22d54372",
+      "name": "Oracle by ODBC",
+      "host": "Oracle by ODBC",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/oracle-by-odbc.yaml",
+      "sha256": "f9c4bf2a4a864e7bdea2bfcbbe91f61ab6258f67e9907ff419c4230bf71f3b12"
+    },
+    {
+      "templateid": "10335",
+      "uuid": "d670c32f007d438c9dcd32db57d2b691",
+      "name": "Oracle by Zabbix agent 2",
+      "host": "Oracle by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/oracle-by-zabbix-agent-2.yaml",
+      "sha256": "03da2b6ccbc865403d79488adbd11d2fdb4e02a4d145b5072958300c5dec3b13"
+    },
+    {
+      "templateid": "10800",
+      "uuid": "314164deeed1474192de77a60fa27ff1",
+      "name": "Percona by ODBC",
+      "host": "Percona by ODBC",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/percona-by-odbc.yaml",
+      "sha256": "0a4866e3b562cba84b89cc58ff3747f25c0b58c1013f9002ac3531876fccb15e"
+    },
+    {
+      "templateid": "10817",
+      "uuid": "e554692030e34a9fa7b6f810bbdd20b3",
+      "name": "Percona by Zabbix agent active",
+      "host": "Percona by Zabbix agent active",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/percona-by-zabbix-agent-active.yaml",
+      "sha256": "f83348fad720a0d7231a598736d5ef710f9fe162f72ef505b277aa1c427021f9"
+    },
+    {
+      "templateid": "10816",
+      "uuid": "dc8c729e95ea45dea8c0647580f73a83",
+      "name": "Percona by Zabbix agent",
+      "host": "Percona by Zabbix agent",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/percona-by-zabbix-agent.yaml",
+      "sha256": "e2de8d87d2fec4980d8bc290314a39fb7837beefb71b449403a72225770dc181"
+    },
+    {
+      "templateid": "10589",
+      "uuid": "e0a7c3e725c445228b03116dc6114fe9",
+      "name": "PostgreSQL by ODBC",
+      "host": "PostgreSQL by ODBC",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/postgresql-by-odbc.yaml",
+      "sha256": "55a097f56764ef333bf2911f4b8f0ee8a1b269cf1af81c90e0cbd3d13ffa356e"
+    },
+    {
+      "templateid": "10648",
+      "uuid": "21cca24cec1d40cdb0c2999aa6ac3037",
+      "name": "PostgreSQL by Zabbix agent 2 active",
+      "host": "PostgreSQL by Zabbix agent 2 active",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/postgresql-by-zabbix-agent-2-active.yaml",
+      "sha256": "57c884b3edbb1c1fd618739d23b9baae99e88b918d2e8e0c91de03429ff5c117"
+    },
+    {
+      "templateid": "10329",
+      "uuid": "d0ef7d659a8f4beaaabfc4b6134e737a",
+      "name": "PostgreSQL by Zabbix agent 2",
+      "host": "PostgreSQL by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/postgresql-by-zabbix-agent-2.yaml",
+      "sha256": "682a1645e187e901dc339c1a6ae03bc90cd8d625b54c3c66f9bea2bc6c20f117"
+    },
+    {
+      "templateid": "10649",
+      "uuid": "7005acc9123e4bc290805a3a16dab9cf",
+      "name": "PostgreSQL by Zabbix agent active",
+      "host": "PostgreSQL by Zabbix agent active",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/postgresql-by-zabbix-agent-active.yaml",
+      "sha256": "ca4353cea62ed1d0256b0bbc86925bae1382eb23dd16d33380ad94241b8cbd69"
+    },
+    {
+      "templateid": "10357",
+      "uuid": "399bd1ee587245ecac6f39beaa99886f",
+      "name": "PostgreSQL by Zabbix agent",
+      "host": "PostgreSQL by Zabbix agent",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/postgresql-by-zabbix-agent.yaml",
+      "sha256": "4b4a67c1d6bee5582f9f896b90ec468549e0161b88607702cc70d1f2b2ddf84e"
+    },
+    {
+      "templateid": "10310",
+      "uuid": "e111446745a1425b862f8727ae63bce4",
+      "name": "Redis by Zabbix agent 2",
+      "host": "Redis by Zabbix agent 2",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/redis-by-zabbix-agent-2.yaml",
+      "sha256": "0a2a4504c3ec4943d922b0121adfc215b7d28ae21fe2363684eb739fe39a078e"
+    },
+    {
+      "templateid": "10398",
+      "uuid": "8ec72ebbe3204d7789429640abcac610",
+      "name": "TiDB by HTTP",
+      "host": "TiDB by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/tidb-by-http.yaml",
+      "sha256": "836d5a22be645ac1fb587603a073b274c94f94bf30384f3952053f1b4e16ccd3"
+    },
+    {
+      "templateid": "10397",
+      "uuid": "43596328d4d74a5592906a9e08e3fd96",
+      "name": "TiDB PD by HTTP",
+      "host": "TiDB PD by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/tidb-pd-by-http.yaml",
+      "sha256": "fc2638ea3a7da558b9bb260a3d870a0e9a5fb9401124eee64219a9662a0ee624"
+    },
+    {
+      "templateid": "10399",
+      "uuid": "3a0bbbb2ec0a4c58bba3ba3a3d6ce660",
+      "name": "TiDB TiKV by HTTP",
+      "host": "TiDB TiKV by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/tidb-tikv-by-http.yaml",
+      "sha256": "8b5f4d2b88f59149b36e1658ef530d0833f3e475bf14bcf2bd2d6ef67b10012a"
+    },
+    {
+      "templateid": "10610",
+      "uuid": "bc056b1724e748bba50928f8cc605f8e",
+      "name": "YugabyteDB by HTTP",
+      "host": "YugabyteDB by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/yugabytedb-by-http.yaml",
+      "sha256": "1a06ce23bdb79f1722f040369e8a4e1c0174f352a65a6c3bdcd8e8ed82280cdb"
+    },
+    {
+      "templateid": "10611",
+      "uuid": "f5fff9a83f774f4688692ad58aa35d45",
+      "name": "YugabyteDB Cluster by HTTP",
+      "host": "YugabyteDB Cluster by HTTP",
+      "primary_group": "Templates/Databases",
+      "folder": "databases",
+      "groups": [
+        "Templates/Databases"
+      ],
+      "path": "templates/databases/yugabytedb-cluster-by-http.yaml",
+      "sha256": "7a82c5c34a06ee835b4a282f2e248e409cb3f3750aff8a14d9e00f38bd1b8f12"
+    },
+    {
+      "templateid": "10207",
+      "uuid": "53044571fb864d87af32473e08c76d0b",
+      "name": "Alcatel Timetra TiMOS by SNMP",
+      "host": "Alcatel Timetra TiMOS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/alcatel-timetra-timos-by-snmp.yaml",
+      "sha256": "3445e90a9cafc26c99466ed7fd2e356dc709d3ed659aae6109c5af68ccabcd6f"
+    },
+    {
+      "templateid": "10254",
+      "uuid": "26674f62500e4e79b9f470bbf962130d",
+      "name": "Arista by SNMP",
+      "host": "Arista by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/arista-by-snmp.yaml",
+      "sha256": "dab2f3b9d5f0a7e17e4c8ec587bb718dbc974e1b5d8bf875d2cf3f595d48fa33"
+    },
+    {
+      "templateid": "10766",
+      "uuid": "5265860748e14dea8ed58b35fd9fe3d1",
+      "name": "Aruba CX 8300s by SNMP",
+      "host": "Aruba CX 8300s by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/aruba-cx-8300s-by-snmp.yaml",
+      "sha256": "641f8fc4fc9ee1ebd745d3db05cb2a92d6ff1b8008c8f32eb9d1e50907c84739"
+    },
+    {
+      "templateid": "10208",
+      "uuid": "de96d02bd5f242bfa31308ae2131d03f",
+      "name": "Brocade FC by SNMP",
+      "host": "Brocade FC by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/brocade-fc-by-snmp.yaml",
+      "sha256": "a5399c1dbfec457ba74dca5dae310b8186aed8749be2cdf665d888c3b5368cdf"
+    },
+    {
+      "templateid": "10210",
+      "uuid": "6ecfb7083ddf45f183ab4be50cfba37a",
+      "name": "Brocade_Foundry Nonstackable by SNMP",
+      "host": "Brocade_Foundry Nonstackable by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/brocade-foundry-nonstackable-by-snmp.yaml",
+      "sha256": "4983d91c95717bb3a3aad2dcbc0bf6c92eaa805ab5ccd496a2b9e5c860a1da3f"
+    },
+    {
+      "templateid": "10211",
+      "uuid": "f64ad01567914165a493815e492fb315",
+      "name": "Brocade_Foundry Stackable by SNMP",
+      "host": "Brocade_Foundry Stackable by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/brocade-foundry-stackable-by-snmp.yaml",
+      "sha256": "dbb95327021a37b73be25308d53181874c78f308f7e05c1d62346db5cec8de81"
+    },
+    {
+      "templateid": "10613",
+      "uuid": "3a7ff6eb19bb4a42b5b5b34a7179b30c",
+      "name": "Check Point Next Generation Firewall by SNMP",
+      "host": "Check Point Next Generation Firewall by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/check-point-next-generation-firewall-by-snmp.yaml",
+      "sha256": "99b41e7a155120209cc5b947109fc3fbc66339b6c99140f414cc84dd7ff182ec"
+    },
+    {
+      "templateid": "10767",
+      "uuid": "b1271833815f46499458a8631d0bda20",
+      "name": "Ciena 3906 by SNMP",
+      "host": "Ciena 3906 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/ciena-3906-by-snmp.yaml",
+      "sha256": "13c9bc0f996ea8180bb06e14eb9d2872337ac2191a4ee5d8801b90920703252a"
+    },
+    {
+      "templateid": "10418",
+      "uuid": "75d009cd4dc84ee7a8fc479fa2fbaeee",
+      "name": "Cisco ASAv by SNMP",
+      "host": "Cisco ASAv by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-asav-by-snmp.yaml",
+      "sha256": "859229a0b83f18e09a8b83e5321f86f8413bdcbd42e1466830babe4743871b47"
+    },
+    {
+      "templateid": "10390",
+      "uuid": "6ff896f545e043cc98de6d98698d41df",
+      "name": "Cisco Catalyst 3750V2-24FS by SNMP",
+      "host": "Cisco Catalyst 3750V2-24FS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-catalyst-3750v2-24fs-by-snmp.yaml",
+      "sha256": "b15a4717b81070d81706b4b1abad1b279e99cf79f832ee46965099d95eeed75a"
+    },
+    {
+      "templateid": "10391",
+      "uuid": "4583f0c3bc894251a6c5e7129cb5b9aa",
+      "name": "Cisco Catalyst 3750V2-24PS by SNMP",
+      "host": "Cisco Catalyst 3750V2-24PS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-catalyst-3750v2-24ps-by-snmp.yaml",
+      "sha256": "71be73fcb2aa6eebe82a6f3e5ff2968167b0369f80577228a1186d48f47907ac"
+    },
+    {
+      "templateid": "10392",
+      "uuid": "30d084c6b7844b7cab6cf820b00bb7b2",
+      "name": "Cisco Catalyst 3750V2-24TS by SNMP",
+      "host": "Cisco Catalyst 3750V2-24TS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-catalyst-3750v2-24ts-by-snmp.yaml",
+      "sha256": "0f4e804bf1341a079af167be96235fea71626c3e895e6dc6208b5756bd98bdfd"
+    },
+    {
+      "templateid": "10393",
+      "uuid": "ea096c13a09b4d7a9be0aab1cec95206",
+      "name": "Cisco Catalyst 3750V2-48PS by SNMP",
+      "host": "Cisco Catalyst 3750V2-48PS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-catalyst-3750v2-48ps-by-snmp.yaml",
+      "sha256": "b76abb222f53faa027e7beaf61822824d246beb29df16252f95b3289027adeb5"
+    },
+    {
+      "templateid": "10394",
+      "uuid": "f744679600844c07b2b4eedda9bc3d0c",
+      "name": "Cisco Catalyst 3750V2-48TS by SNMP",
+      "host": "Cisco Catalyst 3750V2-48TS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-catalyst-3750v2-48ts-by-snmp.yaml",
+      "sha256": "e02b7441af86fc70191c1a700b657b1d2c616d5fef198b611eaf39e0b1838560"
+    },
+    {
+      "templateid": "10218",
+      "uuid": "aa3ce9bd8c1d40a2b0f83f9e642e88ee",
+      "name": "Cisco IOS by SNMP",
+      "host": "Cisco IOS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-ios-by-snmp.yaml",
+      "sha256": "649f3fc52d31c776d48aa6ec9ef14b4981decd36bff7f68a8417bf917800a31e"
+    },
+    {
+      "templateid": "10220",
+      "uuid": "1bb42fbdb9054645a62ff81f14ba3b99",
+      "name": "Cisco IOS prior to 12.0_3_T by SNMP",
+      "host": "Cisco IOS prior to 12.0_3_T by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-ios-prior-to-12-0-3-t-by-snmp.yaml",
+      "sha256": "886a2dfdf069ebee4f8c72e487c60e515b91d784c30561c76e52496d0ee80a96"
+    },
+    {
+      "templateid": "10253",
+      "uuid": "40c233aaa3424fd29dc378022ff3461d",
+      "name": "Cisco IOS versions 12.0_3_T-12.2_3.5 by SNMP",
+      "host": "Cisco IOS versions 12.0_3_T-12.2_3.5 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-ios-versions-12-0-3-t-12-2-3-5-by-snmp.yaml",
+      "sha256": "f4cb249987133cd0cea480d3c72990ebe092c0ca6502f599abed45f8815ea4f9"
+    },
+    {
+      "templateid": "10551",
+      "uuid": "80fc469750f84061924662a98c33580c",
+      "name": "Cisco Nexus 9000 Series by SNMP",
+      "host": "Cisco Nexus 9000 Series by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-nexus-9000-series-by-snmp.yaml",
+      "sha256": "e238dea9a6128bf46a0d49d06af764cbb99ebb3fa4dd65a5e4132da9fdf4dc9b"
+    },
+    {
+      "templateid": "10768",
+      "uuid": "1818cd052f174772a48bfc275d0016dd",
+      "name": "Cisco Secure Firewall Threat Defense by HTTP",
+      "host": "Cisco Secure Firewall Threat Defense by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cisco-secure-firewall-threat-defense-by-http.yaml",
+      "sha256": "2a7e656486cb910630762f3d71fe5d094e4fb3df0c13f1b6b65b7e7414f915d8"
+    },
+    {
+      "templateid": "10801",
+      "uuid": "f552ead096ff4ebb8e4cc44c437e1f2f",
+      "name": "Cradlepoint NCM v2 by HTTP",
+      "host": "Cradlepoint NCM v2 by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cradlepoint-ncm-v2-by-http.yaml",
+      "sha256": "9fcebf3bed196ae28761348b335a3c85b42024fb9db145f2081246bf8f082386"
+    },
+    {
+      "templateid": "10802",
+      "uuid": "c8e6452eb3924cab9ec51eeaf91435fa",
+      "name": "Cradlepoint NCM v2 device by HTTP",
+      "host": "Cradlepoint NCM v2 device by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/cradlepoint-ncm-v2-device-by-http.yaml",
+      "sha256": "1d7461aa77ee7652988298c3594e121e689fe81cd2cb2ba360f8410fad6384ef"
+    },
+    {
+      "templateid": "10222",
+      "uuid": "395184b5d5b048a68e06c91154c56847",
+      "name": "D-Link DES 7200 by SNMP",
+      "host": "D-Link DES 7200 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/d-link-des-7200-by-snmp.yaml",
+      "sha256": "c8b7398cd305637b36444494742eafc76bac6c80007626d143d4bced49281ea6"
+    },
+    {
+      "templateid": "10223",
+      "uuid": "d3176749a5274264938f487cd89d17eb",
+      "name": "D-Link DES_DGS Switch by SNMP",
+      "host": "D-Link DES_DGS Switch by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/d-link-des-dgs-switch-by-snmp.yaml",
+      "sha256": "2dab990087d7d955c80c3d0c10d94f699bbb96acea4f1f0e204f8c6546c24270"
+    },
+    {
+      "templateid": "10221",
+      "uuid": "e5ec7acc7efc4ac491b6fa552ab077ae",
+      "name": "Dell Force S-Series by SNMP",
+      "host": "Dell Force S-Series by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/dell-force-s-series-by-snmp.yaml",
+      "sha256": "9c8292b3feaf717162911fc66a1e3abed1782d203202b9e0b1cf4c46667c1a91"
+    },
+    {
+      "templateid": "10224",
+      "uuid": "861dbdece18f4b8f85214a319995eb3e",
+      "name": "Extreme EXOS by SNMP",
+      "host": "Extreme EXOS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/extreme-exos-by-snmp.yaml",
+      "sha256": "c9adb30432daae33a4dab60e08fe41226f6c7950b99e3a924a4260ec6b1672c5"
+    },
+    {
+      "templateid": "10419",
+      "uuid": "44c2c2d94a4447c6a924386640e4854a",
+      "name": "F5 Big-IP by SNMP",
+      "host": "F5 Big-IP by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/f5-big-ip-by-snmp.yaml",
+      "sha256": "1fdc1b0ff04617557c9156f77f2cea0333deba40d48a2848e63c859b421b722e"
+    },
+    {
+      "templateid": "10603",
+      "uuid": "e56c9577c225476eb6d8f1c2f5dc90a5",
+      "name": "FortiGate by HTTP",
+      "host": "FortiGate by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/fortigate-by-http.yaml",
+      "sha256": "2d805a7b784d0cb9254d6c5bcbfb76208fbbbe9bf9fdfd2c2b94aa3d5a3d99f4"
+    },
+    {
+      "templateid": "10604",
+      "uuid": "1f38deb487fc4a8d965e407ba7c5247f",
+      "name": "FortiGate by SNMP",
+      "host": "FortiGate by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/fortigate-by-snmp.yaml",
+      "sha256": "4e308c3cbb347650e11cb84763cea2843c473b4bada6cd36daffc6b410c303dc"
+    },
+    {
+      "templateid": "10563",
+      "uuid": "4cb1aabe2b704b5c882963c2ef87d8f6",
+      "name": "Generic by SNMP",
+      "host": "Generic by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/generic-by-snmp.yaml",
+      "sha256": "75db4885a36d4f89f98eb8684a2353894e35530bacfe6a82d8f9c3d0a6c01fd5"
+    },
+    {
+      "templateid": "10227",
+      "uuid": "57aeccd43b744942b9555269b79a96ad",
+      "name": "HP Comware HH3C by SNMP",
+      "host": "HP Comware HH3C by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/hp-comware-hh3c-by-snmp.yaml",
+      "sha256": "b6ae52ce0bb985217e3468e2387b8b73fa015ae8beaea8400a0ac5ed471e9775"
+    },
+    {
+      "templateid": "10250",
+      "uuid": "cce20a5d149a48b7ac7f5383c3510883",
+      "name": "HP Enterprise Switch by SNMP",
+      "host": "HP Enterprise Switch by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/hp-enterprise-switch-by-snmp.yaml",
+      "sha256": "7feafb5661aba1f6415db359345002f758913566bff44fd79978f15807339c1c"
+    },
+    {
+      "templateid": "10804",
+      "uuid": "ad4c3dad4b7b492685d1fd3bd3a664f0",
+      "name": "Huawei AR600 by SNMP",
+      "host": "Huawei AR600 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/huawei-ar600-by-snmp.yaml",
+      "sha256": "0efd0bf8ce9ddc7810a9dbedf613144307a9d67b8a5b7834d26001537ef914c8"
+    },
+    {
+      "templateid": "10229",
+      "uuid": "ad4c3dad4b7b492685d1fd3bd3a664f9",
+      "name": "Huawei VRP by SNMP",
+      "host": "Huawei VRP by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/huawei-vrp-by-snmp.yaml",
+      "sha256": "76280665a16741ca0fb28e62c7f963a1e53e2d97b287cbcc77ad27b46cc306cd"
+    },
+    {
+      "templateid": "10564",
+      "uuid": "37e5eb5606bc4abba66c8b20381a1e8a",
+      "name": "ICMP Ping",
+      "host": "ICMP Ping",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/icmp-ping.yaml",
+      "sha256": "1ffa3972e351432a1473c0fd248ddc3652580ecffdf6c65b04ef6ed91c334dbc"
+    },
+    {
+      "templateid": "10230",
+      "uuid": "6f7f2c44e13a46a4b219fbb5db92f3f7",
+      "name": "Intel_Qlogic Infiniband by SNMP",
+      "host": "Intel_Qlogic Infiniband by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/intel-qlogic-infiniband-by-snmp.yaml",
+      "sha256": "9d0686bbfd0cc2c394902c9255a7f0f12fbe0aea851f11eed09572b7e35ca76d"
+    },
+    {
+      "templateid": "10231",
+      "uuid": "a326034825984bbd8a3a5885f3939bb3",
+      "name": "Juniper by SNMP",
+      "host": "Juniper by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/juniper-by-snmp.yaml",
+      "sha256": "e53f2f37cc8138c4cb5693b393dc343c9a5cb224b0b573725c1d5d8c23084e4e"
+    },
+    {
+      "templateid": "10667",
+      "uuid": "12af2a9efcc84c3298bf1654aa96c0db",
+      "name": "Juniper MX by NETCONF",
+      "host": "Juniper MX by NETCONF",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/juniper-mx-by-netconf.yaml",
+      "sha256": "d3ded8953d3b6b3d70e738adb398eb5f1a77ec4ad5a12014cadb3215e6ffe200"
+    },
+    {
+      "templateid": "10654",
+      "uuid": "fe7eb8b22ce84017b07bcab36e9032dc",
+      "name": "Juniper MX by SNMP",
+      "host": "Juniper MX by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/juniper-mx-by-snmp.yaml",
+      "sha256": "405db69ba4746edb90186ef9e02373c6025018dbbeadda0209052cadab1f407d"
+    },
+    {
+      "templateid": "10251",
+      "uuid": "a60798c651604d93a062bec0f8a89751",
+      "name": "Mellanox by SNMP",
+      "host": "Mellanox by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mellanox-by-snmp.yaml",
+      "sha256": "1759086090f27c9bacb5b1f68d3affe70a8c8f62fe88f857af55e61e276b8db4"
+    },
+    {
+      "templateid": "10233",
+      "uuid": "815b5a81b29a477695fddbd533ad9c84",
+      "name": "Mikrotik by SNMP",
+      "host": "Mikrotik by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-by-snmp.yaml",
+      "sha256": "e0c8e3b86decdd6a5b01857c5550597328d990d80251875536b0259e745fc3cd"
+    },
+    {
+      "templateid": "10450",
+      "uuid": "a809695fbc784b75adcd4833c86bca8d",
+      "name": "MikroTik CCR1009-7G-1C-1S+ by SNMP",
+      "host": "MikroTik CCR1009-7G-1C-1S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1009-7g-1c-1s-by-snmp.yaml",
+      "sha256": "ffbc27fe42d11b8c3b56ef9df0e2a96c9e00f1dee0c32a2021f3eac9bfd4cea7"
+    },
+    {
+      "templateid": "10449",
+      "uuid": "d596d6d231bf49c08890aa3ff135ecc6",
+      "name": "MikroTik CCR1009-7G-1C-1S+PC by SNMP",
+      "host": "MikroTik CCR1009-7G-1C-1SPC by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1009-7g-1c-1s-pc-by-snmp.yaml",
+      "sha256": "81e5822babb484bedd24e23f14f8bc523829ae3b74355610ac3dcb0f71c0407f"
+    },
+    {
+      "templateid": "10451",
+      "uuid": "012e7043ff9849e197c42bf41cdf4d9a",
+      "name": "MikroTik CCR1009-7G-1C-PC by SNMP",
+      "host": "MikroTik CCR1009-7G-1C-PC by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1009-7g-1c-pc-by-snmp.yaml",
+      "sha256": "174992dc5bd548244ade0d2b9f47a631f767dd2d35caebf4a0f4cff939ca4af2"
+    },
+    {
+      "templateid": "10452",
+      "uuid": "5ed19d1f74224588bf5f53ac47003acc",
+      "name": "MikroTik CCR1016-12G by SNMP",
+      "host": "MikroTik CCR1016-12G by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1016-12g-by-snmp.yaml",
+      "sha256": "ecd917410375256741806118ebf2ca8a5c74160c7bc0ef47413b6689f53f8dce"
+    },
+    {
+      "templateid": "10453",
+      "uuid": "654910b270d9464f863ed085ba7302ce",
+      "name": "MikroTik CCR1016-12S-1S+ by SNMP",
+      "host": "MikroTik CCR1016-12S-1S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1016-12s-1s-by-snmp.yaml",
+      "sha256": "f8456faa9421dfaf622311b03c18f9623d9e690b96f0f9db78ddf1ef20cc6882"
+    },
+    {
+      "templateid": "10455",
+      "uuid": "82b428ad78d34988b93f3d577f2b6adc",
+      "name": "MikroTik CCR1036-12G-4S by SNMP",
+      "host": "MikroTik CCR1036-12G-4S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1036-12g-4s-by-snmp.yaml",
+      "sha256": "4b948f27617d17ab3c736bf152d7cb013fc095a42ce311401aaae91e2df5fd56"
+    },
+    {
+      "templateid": "10454",
+      "uuid": "930c0e0534a9424fb01f2b6218d8ce59",
+      "name": "MikroTik CCR1036-12G-4S-EM by SNMP",
+      "host": "MikroTik CCR1036-12G-4S-EM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1036-12g-4s-em-by-snmp.yaml",
+      "sha256": "a74cb290567dbe7fbe0ae87dc585dd13345c2f129fb5f7a4022720c7482ea8b9"
+    },
+    {
+      "templateid": "10457",
+      "uuid": "7f44e67e3f564ec9894c9142d7276553",
+      "name": "MikroTik CCR1036-8G-2S+ by SNMP",
+      "host": "MikroTik CCR1036-8G-2S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1036-8g-2s-by-snmp.yaml",
+      "sha256": "99bfa63ec9d1264d37845658e9a3db2d0a5f89cc6574de4c6eb11297b815e1fa"
+    },
+    {
+      "templateid": "10456",
+      "uuid": "7b3ecb24366f4685970df8e1143323f0",
+      "name": "MikroTik CCR1036-8G-2S+EM by SNMP",
+      "host": "MikroTik CCR1036-8G-2SEM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1036-8g-2s-em-by-snmp.yaml",
+      "sha256": "e4171a0aaa87fae7e3bcc0b696545dbc661a2820dd063a92657d579263266ae9"
+    },
+    {
+      "templateid": "10458",
+      "uuid": "e7894db1c4c94e0f8715977e751368b3",
+      "name": "MikroTik CCR1072-1G-8S+ by SNMP",
+      "host": "MikroTik CCR1072-1G-8S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr1072-1g-8s-by-snmp.yaml",
+      "sha256": "0fb9a17bf24eec5ff7dd2096207955981afa56e45a8714e4991bb3344d06002b"
+    },
+    {
+      "templateid": "10459",
+      "uuid": "ab871d051e304f83950171c5243aa4db",
+      "name": "MikroTik CCR2004-16G-2S+ by SNMP",
+      "host": "MikroTik CCR2004-16G-2S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr2004-16g-2s-by-snmp.yaml",
+      "sha256": "b3b5b257aec2eed7da69a9da828570b0790bca049f43d5d2ba0fa20eeadf7163"
+    },
+    {
+      "templateid": "10460",
+      "uuid": "f2efeb94f4bd4ed9ab34a973c0363eb8",
+      "name": "MikroTik CCR2004-1G-12S+2XS by SNMP",
+      "host": "MikroTik CCR2004-1G-12S2XS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-ccr2004-1g-12s-2xs-by-snmp.yaml",
+      "sha256": "113719562b17d6e9e55f21b5315758c57d67443e3550bb0cc300a620c0ded92c"
+    },
+    {
+      "templateid": "10461",
+      "uuid": "20ea139663264c21bca0dcecf2e95589",
+      "name": "MikroTik CRS106-1C-5S by SNMP",
+      "host": "MikroTik CRS106-1C-5S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs106-1c-5s-by-snmp.yaml",
+      "sha256": "37527f79d51c92f039a9affa0f7419ab97e78c79ded82977732e6089d8857771"
+    },
+    {
+      "templateid": "10462",
+      "uuid": "fac16383680c4454be48b6db870d975e",
+      "name": "MikroTik CRS109-8G-1S-2HnD-IN by SNMP",
+      "host": "MikroTik CRS109-8G-1S-2HnD-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs109-8g-1s-2hnd-in-by-snmp.yaml",
+      "sha256": "4ca4e6590403d559ec86b5aba34d10912639d80afb90d3b03e481fd970049b77"
+    },
+    {
+      "templateid": "10463",
+      "uuid": "8d7d49fd0b3f4b1f9046dc0e94457931",
+      "name": "MikroTik CRS112-8G-4S-IN by SNMP",
+      "host": "MikroTik CRS112-8G-4S-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs112-8g-4s-in-by-snmp.yaml",
+      "sha256": "d71e841b28eb6deefd94e49a4e3bce072885d0d4b5f164be218d54a9a06ca952"
+    },
+    {
+      "templateid": "10464",
+      "uuid": "538ec67ce01341a9b281dbd86d86d2a2",
+      "name": "MikroTik CRS112-8P-4S-IN by SNMP",
+      "host": "MikroTik CRS112-8P-4S-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs112-8p-4s-in-by-snmp.yaml",
+      "sha256": "392c0f7940b175f6a75650656484fe0e89c48e093f48ca3ad379d8f1450e822e"
+    },
+    {
+      "templateid": "10465",
+      "uuid": "c8db153405704d859ba5ee19f08b46f3",
+      "name": "MikroTik CRS125-24G-1S-2HnD-IN by SNMP",
+      "host": "MikroTik CRS125-24G-1S-2HnD-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs125-24g-1s-2hnd-in-by-snmp.yaml",
+      "sha256": "9f4f9d0b49c3424183f18ce0e2ad39b80bb651fa8bf6c21069e9fdb91ef6a529"
+    },
+    {
+      "templateid": "10466",
+      "uuid": "cdb6ebceb1174bada392dd24889b14d9",
+      "name": "MikroTik CRS212-1G-10S-1S+IN by SNMP",
+      "host": "MikroTik CRS212-1G-10S-1SIN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs212-1g-10s-1s-in-by-snmp.yaml",
+      "sha256": "530b18c52491c8a0e22867cd89238c4e0711c8e560a5d948aa8bf454ee90ead3"
+    },
+    {
+      "templateid": "10467",
+      "uuid": "223101f878704022a04c30c3ff066e3f",
+      "name": "MikroTik CRS305-1G-4S+IN by SNMP",
+      "host": "MikroTik CRS305-1G-4SIN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs305-1g-4s-in-by-snmp.yaml",
+      "sha256": "dbac3ceff2bc9473b1e3636bc5dee78f8ffb0cc54ead940dac286dbcec10aa02"
+    },
+    {
+      "templateid": "10468",
+      "uuid": "bcc01f2b466345c4bcbe0cea1a7884d1",
+      "name": "MikroTik CRS309-1G-8S+IN by SNMP",
+      "host": "MikroTik CRS309-1G-8SIN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs309-1g-8s-in-by-snmp.yaml",
+      "sha256": "ff212c6bed429c7c209aa1e94264b5925d5520b7c287c3bc8aeefd3b324447d1"
+    },
+    {
+      "templateid": "10469",
+      "uuid": "8da94e2f01ff46e28becf0b08ff09ace",
+      "name": "MikroTik CRS312-4C+8XG-RM by SNMP",
+      "host": "MikroTik CRS312-4C8XG-RM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs312-4c-8xg-rm-by-snmp.yaml",
+      "sha256": "5de53bc7a83d4d52b260df602836aef6f179ba0aa411372d938b90d62333fc33"
+    },
+    {
+      "templateid": "10470",
+      "uuid": "f474ff823fe84d689b9e4c6a4f0ce59e",
+      "name": "MikroTik CRS317-1G-16S+RM by SNMP",
+      "host": "MikroTik CRS317-1G-16SRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs317-1g-16s-rm-by-snmp.yaml",
+      "sha256": "d93a5c81b30d42fa480f265a67cf440871dc2ba9a24e1b0f3b6952ffe6b3f253"
+    },
+    {
+      "templateid": "10471",
+      "uuid": "c5f41fe0f54f470f9e304384838f150a",
+      "name": "MikroTik CRS326-24G-2S+IN by SNMP",
+      "host": "MikroTik CRS326-24G-2SIN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs326-24g-2s-in-by-snmp.yaml",
+      "sha256": "40100edd603bfaedd1b7a242d1452da0c2c334554c65471950df9244c443d1bc"
+    },
+    {
+      "templateid": "10472",
+      "uuid": "bc80883918ac4f879427ca145122b5cb",
+      "name": "MikroTik CRS326-24G-2S+RM by SNMP",
+      "host": "MikroTik CRS326-24G-2SRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs326-24g-2s-rm-by-snmp.yaml",
+      "sha256": "4198c02e3df82855b4132f9ced3784d72486620bc148cdfa2371a81adf4d3cac"
+    },
+    {
+      "templateid": "10473",
+      "uuid": "e7ed0e0cbd0b439394f6498ea90dc31d",
+      "name": "MikroTik CRS326-24S+2Q+RM by SNMP",
+      "host": "MikroTik CRS326-24S2QRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs326-24s-2q-rm-by-snmp.yaml",
+      "sha256": "6b6263fdb5bcc47b3e3698ae209f744bfd122395ed319893f90d84d677b507d4"
+    },
+    {
+      "templateid": "10474",
+      "uuid": "dcf88bca5aaf4123a10eb3daab28a9af",
+      "name": "MikroTik CRS328-24P-4S+RM by SNMP",
+      "host": "MikroTik CRS328-24P-4SRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs328-24p-4s-rm-by-snmp.yaml",
+      "sha256": "8d8b75644b61273d7e076ac61167b83307a0bdaa65b07cc490efbfd9bb0643a1"
+    },
+    {
+      "templateid": "10475",
+      "uuid": "6742f5ed33ca4c19b8e61203770e5fe5",
+      "name": "MikroTik CRS328-4C-20S-4S+RM by SNMP",
+      "host": "MikroTik CRS328-4C-20S-4SRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs328-4c-20s-4s-rm-by-snmp.yaml",
+      "sha256": "7450f4114db3cac4c55940476feed502dc01f4dd63757af2386174248c63a531"
+    },
+    {
+      "templateid": "10476",
+      "uuid": "d1c1ab5db2c34c17ae3541407f8b7faa",
+      "name": "MikroTik CRS354-48G-4S+2Q+RM by SNMP",
+      "host": "MikroTik CRS354-48G-4S2QRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs354-48g-4s-2q-rm-by-snmp.yaml",
+      "sha256": "407d9fd7223af7ce122ad17189aac3712f74f3e568f86f5ada5ca1e81d308083"
+    },
+    {
+      "templateid": "10477",
+      "uuid": "fa5e5e131eb34bbea1b1f7b2352a853d",
+      "name": "MikroTik CRS354-48P-4S+2Q+RM by SNMP",
+      "host": "MikroTik CRS354-48P-4S2QRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-crs354-48p-4s-2q-rm-by-snmp.yaml",
+      "sha256": "bc15978efa162e82606bc0ab1929554c9696bad9fb16c3612b93597647203b9a"
+    },
+    {
+      "templateid": "10478",
+      "uuid": "75ada0d6fb22416a9e6e5f44c2c3f64a",
+      "name": "MikroTik CSS326-24G-2S+RM by SNMP",
+      "host": "MikroTik CSS326-24G-2SRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-css326-24g-2s-rm-by-snmp.yaml",
+      "sha256": "51b32063ff7b7a96537b3fe1f6ff2fc69ab3599ab33c874589dfbffe360f0b82"
+    },
+    {
+      "templateid": "10479",
+      "uuid": "8d22b4d1a9c6457fbd6fd959263f91db",
+      "name": "MikroTik CSS610-8G-2S+IN by SNMP",
+      "host": "MikroTik CSS610-8G-2SIN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-css610-8g-2s-in-by-snmp.yaml",
+      "sha256": "d201c269612bd0b7aba96a166fb17e7379aae0d8c01437a6cf63f75809c69873"
+    },
+    {
+      "templateid": "10480",
+      "uuid": "2bd6f566391d49dab6bee184522ab5fa",
+      "name": "MikroTik FiberBox by SNMP",
+      "host": "MikroTik FiberBox by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-fiberbox-by-snmp.yaml",
+      "sha256": "aa8e0c8c21fbcf106a747bc0bd83fb162e40d0c0080c1ba3d8cf200536548616"
+    },
+    {
+      "templateid": "10499",
+      "uuid": "68c2034014f24115ae9e910962530472",
+      "name": "MikroTik hEX by SNMP",
+      "host": "MikroTik hEX by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-hex-by-snmp.yaml",
+      "sha256": "9497ea69ed5badacd02f1ab5660886d3f441e9eededd19a4bb5fc0cd8b1ac794"
+    },
+    {
+      "templateid": "10498",
+      "uuid": "2785d83763c641a7a7937b516665d93a",
+      "name": "MikroTik hEX lite by SNMP",
+      "host": "MikroTik hEX lite by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-hex-lite-by-snmp.yaml",
+      "sha256": "517498fc2d8d4214dfedb9d6019d98de5394bf702ec7b5ff0d7a92422d1d22a6"
+    },
+    {
+      "templateid": "10496",
+      "uuid": "ff57532daf924030b364e3b75acb74c4",
+      "name": "MikroTik hEX PoE by SNMP",
+      "host": "MikroTik hEX PoE by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-hex-poe-by-snmp.yaml",
+      "sha256": "3af387bad556e90a3b57b9872f0d178948c9dd5ad628ea45130e0e3ae7bd421f"
+    },
+    {
+      "templateid": "10495",
+      "uuid": "a5ddacdd5ac64b82bf5183769cc03e8c",
+      "name": "MikroTik hEX PoE lite by SNMP",
+      "host": "MikroTik hEX PoE lite by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-hex-poe-lite-by-snmp.yaml",
+      "sha256": "cdbcdeab4391902739e3225f14c8dcb2b88965e3cd6fbf2ab44f0b37de9f7809"
+    },
+    {
+      "templateid": "10497",
+      "uuid": "7802db8c2f9c4a7eba7b381b8f3fa5c5",
+      "name": "MikroTik hEX S by SNMP",
+      "host": "MikroTik hEX S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-hex-s-by-snmp.yaml",
+      "sha256": "d357bdd332ea856a7497b10d3f1eee63e4645e5c88d12df5820d8af5277af509"
+    },
+    {
+      "templateid": "10500",
+      "uuid": "f1928e12f9554599a9adb516f38b6bf6",
+      "name": "MikroTik netPower 15FR by SNMP",
+      "host": "MikroTik netPower 15FR by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-netpower-15fr-by-snmp.yaml",
+      "sha256": "3c8824ab5146199a19dc639850916f210f55722bf6be324094c7f8e1abbd71eb"
+    },
+    {
+      "templateid": "10501",
+      "uuid": "b126aaf4499d49d7b4fcee0329b7dea7",
+      "name": "MikroTik netPower 16P by SNMP",
+      "host": "MikroTik netPower 16P by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-netpower-16p-by-snmp.yaml",
+      "sha256": "5fd8b97b66474fcadd8c6dec685d6e9cddfb6e433dc5780a53a32184fe5b85dd"
+    },
+    {
+      "templateid": "10502",
+      "uuid": "1782caa5bf724f66a23e7dbb96ef7ba2",
+      "name": "MikroTik netPower Lite 7R by SNMP",
+      "host": "MikroTik netPower Lite 7R by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-netpower-lite-7r-by-snmp.yaml",
+      "sha256": "5f5fb713813a37ccb3fb745694fc52315db5f175bb62eb5029890e69659aa7d9"
+    },
+    {
+      "templateid": "10482",
+      "uuid": "0c7b3c03a5854f868b56f3ab63e2d3f7",
+      "name": "MikroTik PowerBox by SNMP",
+      "host": "MikroTik PowerBox by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-powerbox-by-snmp.yaml",
+      "sha256": "4ce7969193ca31b5c3b37182cd805163bed8688bd378961bddf28550a65a60a6"
+    },
+    {
+      "templateid": "10481",
+      "uuid": "c03e1ab0128a4ae1847bc04a34f5634e",
+      "name": "MikroTik PowerBox Pro by SNMP",
+      "host": "MikroTik PowerBox Pro by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-powerbox-pro-by-snmp.yaml",
+      "sha256": "002419617266980213a653241046fb9d20680810d2faac8eaa58453a09c5c013"
+    },
+    {
+      "templateid": "10484",
+      "uuid": "3dfd1a55987848e5aa6ffe92c228f63b",
+      "name": "MikroTik RB1100AHx4 by SNMP",
+      "host": "MikroTik RB1100AHx4 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb1100ahx4-by-snmp.yaml",
+      "sha256": "454f7cb43292f1cf06f8fe40da80c53f83673a2e78b5813c3cce75a7fa2e9299"
+    },
+    {
+      "templateid": "10483",
+      "uuid": "fac50638cb77468598c29a6a47520c24",
+      "name": "MikroTik RB1100AHx4 Dude Edition by SNMP",
+      "host": "MikroTik RB1100AHx4 Dude Edition by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb1100ahx4-dude-edition-by-snmp.yaml",
+      "sha256": "bb56bafb2c8b1fca5e40a8094d95044cc2c09632abc91bba551be0f4f386ea79"
+    },
+    {
+      "templateid": "10487",
+      "uuid": "141438a05f904b518c7d3ddfbbabf91f",
+      "name": "MikroTik RB2011iL-IN by SNMP",
+      "host": "MikroTik RB2011iL-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb2011il-in-by-snmp.yaml",
+      "sha256": "f3ec600358e27649e40fd8854efacea65640d24b33146828e6b785de177c2274"
+    },
+    {
+      "templateid": "10488",
+      "uuid": "6d9737c72e5540d39e3553b773a587b1",
+      "name": "MikroTik RB2011iL-RM by SNMP",
+      "host": "MikroTik RB2011iL-RM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb2011il-rm-by-snmp.yaml",
+      "sha256": "203333f88dc00d530d6ad2c05ce844176d8d0038b1405bbbe83d57ccb9c33c56"
+    },
+    {
+      "templateid": "10489",
+      "uuid": "318fd61c22fa4f1a92a71376814d6c32",
+      "name": "MikroTik RB2011iLS-IN by SNMP",
+      "host": "MikroTik RB2011iLS-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb2011ils-in-by-snmp.yaml",
+      "sha256": "f5935ba1065cb9aec6b435dd6f61a6bcccbabeff7c386e4684a9546ecb199ff3"
+    },
+    {
+      "templateid": "10485",
+      "uuid": "8cf537f34600403b9de31d3db4eb2a1d",
+      "name": "MikroTik RB2011UiAS-IN by SNMP",
+      "host": "MikroTik RB2011UiAS-IN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb2011uias-in-by-snmp.yaml",
+      "sha256": "5ec0f09292b27db2ceac2baf82553b950597afa554abac88d0343744e550beb8"
+    },
+    {
+      "templateid": "10486",
+      "uuid": "969cf5dca58f47f0b271ccf62ef79c13",
+      "name": "MikroTik RB2011UiAS-RM by SNMP",
+      "host": "MikroTik RB2011UiAS-RM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb2011uias-rm-by-snmp.yaml",
+      "sha256": "fefc81597abb805f96cafc99adbf6610f29d2888df6212411827ea2b4ff3a564"
+    },
+    {
+      "templateid": "10491",
+      "uuid": "1a74dd95e7244493a1b13b94fe9dd9e8",
+      "name": "MikroTik RB260GS by SNMP",
+      "host": "MikroTik RB260GS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb260gs-by-snmp.yaml",
+      "sha256": "f68874094643c8e74dc18a0e31726b9793a2eef594dbb2960d8d0109ad3501f8"
+    },
+    {
+      "templateid": "10490",
+      "uuid": "5331ecc3be9f47d6a8eb0732ae141239",
+      "name": "MikroTik RB260GSP by SNMP",
+      "host": "MikroTik RB260GSP by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb260gsp-by-snmp.yaml",
+      "sha256": "d9443a3e602c98f5d4054682e8b4419fc4ae93f7e02771f479c5a74fff0892fc"
+    },
+    {
+      "templateid": "10492",
+      "uuid": "cc762a057f0f467ab571b6d76a9bb278",
+      "name": "MikroTik RB3011UiAS-RM by SNMP",
+      "host": "MikroTik RB3011UiAS-RM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb3011uias-rm-by-snmp.yaml",
+      "sha256": "315027e4f6147313d65bfc23cf118e6f7814980ff749615a90fd0a1f5596d953"
+    },
+    {
+      "templateid": "10493",
+      "uuid": "780c4a9a657e42fc83f1ab9a535f5184",
+      "name": "MikroTik RB4011iGS+RM by SNMP",
+      "host": "MikroTik RB4011iGSRM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb4011igs-rm-by-snmp.yaml",
+      "sha256": "a3545e234b85d2b1f2203b1e87c4274fe739671e0b00098671cb9a1474cf8a44"
+    },
+    {
+      "templateid": "10494",
+      "uuid": "7b6f7a12a6b449ca926e74c894eca354",
+      "name": "MikroTik RB5009UG+S+IN by SNMP",
+      "host": "MikroTik RB5009UGSIN by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/mikrotik-rb5009ug-s-in-by-snmp.yaml",
+      "sha256": "c9c299ccd668298a15d6236e7236a7d5ba4f4dad070b3dc7ff6e60d4de2fc14b"
+    },
+    {
+      "templateid": "10371",
+      "uuid": "b84324c2a40a496dbbb379bbf5dde8d5",
+      "name": "Morningstar ProStar MPPT by SNMP",
+      "host": "Morningstar ProStar MPPT by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-prostar-mppt-by-snmp.yaml",
+      "sha256": "4c10d0131e41936e651d7146b27a42ac98606cb46a3a6c5206d136ad296c3c4b"
+    },
+    {
+      "templateid": "10372",
+      "uuid": "24bed6339f0a492fab86fe757394b937",
+      "name": "Morningstar ProStar PWM by SNMP",
+      "host": "Morningstar ProStar PWM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-prostar-pwm-by-snmp.yaml",
+      "sha256": "25ac0c25837a0ca549d6af031ce5b61d0034bab907ee51f23ae824b89a3a4f6b"
+    },
+    {
+      "templateid": "10373",
+      "uuid": "f1336fd88ab0415a9c02892a71e50032",
+      "name": "Morningstar SunSaver MPPT by SNMP",
+      "host": "Morningstar SunSaver MPPT by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-sunsaver-mppt-by-snmp.yaml",
+      "sha256": "13b0cb9338deae95457434a115d1008e538a0fadfe7360b3ed3a32a1c949f304"
+    },
+    {
+      "templateid": "10374",
+      "uuid": "3bbfe42c78c74f04a2565431fbdd19e2",
+      "name": "Morningstar SureSine by SNMP",
+      "host": "Morningstar SureSine by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-suresine-by-snmp.yaml",
+      "sha256": "fa4070760d5ab8f773ba86cf79ebc68174195e30eb4518c4db2e8a7c6370480e"
+    },
+    {
+      "templateid": "10375",
+      "uuid": "2d20a2fbd540492089fdcafc8feb60e3",
+      "name": "Morningstar TriStar MPPT 600V by SNMP",
+      "host": "Morningstar TriStar MPPT 600V by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-tristar-mppt-600v-by-snmp.yaml",
+      "sha256": "b92de4dcff725c6529e1688fccb3501c37c23f2e26b4e8cca64db399f2371a02"
+    },
+    {
+      "templateid": "10376",
+      "uuid": "07b32152c3654e8ead4c1eeae24efa8f",
+      "name": "Morningstar TriStar MPPT by SNMP",
+      "host": "Morningstar TriStar MPPT by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-tristar-mppt-by-snmp.yaml",
+      "sha256": "8012ee8de7cd4737e7438f981d52bffd3a4a65871b59ae45a16f6c2f00604948"
+    },
+    {
+      "templateid": "10377",
+      "uuid": "230fa9f7c1774821bbe6cdcbbba5cbc6",
+      "name": "Morningstar TriStar PWM by SNMP",
+      "host": "Morningstar TriStar PWM by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/morningstar-tristar-pwm-by-snmp.yaml",
+      "sha256": "af099793da86afb60c57577826cb0dc874142310645f9c510820fb96778aca17"
+    },
+    {
+      "templateid": "10234",
+      "uuid": "5920713da492452889adabc25e259caa",
+      "name": "Netgear Fastpath by SNMP",
+      "host": "Netgear Fastpath by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/netgear-fastpath-by-snmp.yaml",
+      "sha256": "c43cc1a79215caca30d30869af40706951dfaaf66f38ddd1ca8626069bca27d3"
+    },
+    {
+      "templateid": "10226",
+      "uuid": "67332e679035423f85090aa985947c36",
+      "name": "Network Generic Device by SNMP",
+      "host": "Network Generic Device by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/network-generic-device-by-snmp.yaml",
+      "sha256": "7e247f2310c0e40f968328bcad194444af09188f168e9575b8863e8a5c918b63"
+    },
+    {
+      "templateid": "10655",
+      "uuid": "edc752f178f94b9dbaee459ec7bacc66",
+      "name": "Palo Alto PA-440 by HTTP",
+      "host": "Palo Alto PA-440 by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/palo-alto-pa-440-by-http.yaml",
+      "sha256": "c105323b79483002b28b83392829122df9faf28e135ec665c25d1def72fc619b"
+    },
+    {
+      "templateid": "10235",
+      "uuid": "21f3e79e1d2e4f5e868d1ef81c94bbfd",
+      "name": "QTech QSW by SNMP",
+      "host": "QTech QSW by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/qtech-qsw-by-snmp.yaml",
+      "sha256": "0ca62b631a895573116e1bb5ba653b411dc479404a6232f37bc94c713de4182d"
+    },
+    {
+      "templateid": "10778",
+      "uuid": "6095f32a1e6f432a8a053e6245891632",
+      "name": "Ribbon SBC Edge by HTTP",
+      "host": "Ribbon SBC Edge by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/ribbon-sbc-edge-by-http.yaml",
+      "sha256": "15516310aae7566224b77ef6220c9a6473d1d1381dcc1a4163fa7be7a6f23e77"
+    },
+    {
+      "templateid": "10779",
+      "uuid": "682ac14a5d294f4790ac8411ab6c33bf",
+      "name": "Ribbon SBC SWe CE by HTTP",
+      "host": "Ribbon SBC SWe CE by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/ribbon-sbc-swe-ce-by-http.yaml",
+      "sha256": "e87bcaa16af25b9be32c02d745f05e27266cd71aef6f483037b5c266c6bece01"
+    },
+    {
+      "templateid": "10780",
+      "uuid": "b917e122785c4bd4bd004e69badc93de",
+      "name": "Ribbon SBC SWe Core by HTTP",
+      "host": "Ribbon SBC SWe Core by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/ribbon-sbc-swe-core-by-http.yaml",
+      "sha256": "1fbc91538dd12d337e60c2b331505629d3c2c1ba6e7a21ad0c52695bd7563314"
+    },
+    {
+      "templateid": "10769",
+      "uuid": "1945f22f8ba84ce89454d9513979a3c6",
+      "name": "Stormshield SNS by SNMP",
+      "host": "Stormshield SNS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices",
+        "Templates/Operating systems"
+      ],
+      "path": "templates/network-devices/stormshield-sns-by-snmp.yaml",
+      "sha256": "043353aa286bfe1e08b830cf2f8e82d120ab653897b5af01f19cea3adea96066"
+    },
+    {
+      "templateid": "10236",
+      "uuid": "2b9039885edf45b8bdd39f16dd069133",
+      "name": "TP-LINK by SNMP",
+      "host": "TP-LINK by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/tp-link-by-snmp.yaml",
+      "sha256": "dbabf033843bc768d0d9fe4c487f6f1cadc4d93f58ea232dd81eccee105e9c2d"
+    },
+    {
+      "templateid": "10237",
+      "uuid": "6c235d126c1f4895acfe2156b140a886",
+      "name": "Ubiquiti AirOS by SNMP",
+      "host": "Ubiquiti AirOS by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/ubiquiti-airos-by-snmp.yaml",
+      "sha256": "121d41baeea46c5b67183777b16dff04353a7085305cc7f6f45cfe7b2d04d21a"
+    },
+    {
+      "templateid": "10503",
+      "uuid": "e1ca624566424496bff9d90c261ab37b",
+      "name": "VeloCloud SD-WAN by HTTP",
+      "host": "VeloCloud SD-WAN by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/velocloud-sd-wan-by-http.yaml",
+      "sha256": "c7e15a37156f27458a1ac05fbffe2f56f6b74c2dc54134bf3b9322988088dc46"
+    },
+    {
+      "templateid": "10782",
+      "uuid": "6fd1bd7226934f498169202ba4e9a482",
+      "name": "VeloCloud SD-WAN Edge by HTTP",
+      "host": "VeloCloud SD-WAN Edge by HTTP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/velocloud-sd-wan-edge-by-http.yaml",
+      "sha256": "b72855ad4bd5663cf72dbced23ed1ed97b8647aa93900d063eec7ca6b5f723f4"
+    },
+    {
+      "templateid": "10770",
+      "uuid": "33c77d08d94242b88703eea0fb6c2d91",
+      "name": "Vyatta Virtual Router by SNMP",
+      "host": "Vyatta Virtual Router by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/vyatta-virtual-router-by-snmp.yaml",
+      "sha256": "96737dffeb269f2d6a729c593d37e30bcbdf4a6bd70b3963a201bb79106e6300"
+    },
+    {
+      "templateid": "10420",
+      "uuid": "3a71dcdcfe0b4a0e8284d8939d335cce",
+      "name": "ZYXEL AAM1212-51 IES-612 by SNMP",
+      "host": "ZYXEL AAM1212-51 IES-612 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-aam1212-51-ies-612-by-snmp.yaml",
+      "sha256": "a45479a16ef05117dd25e9cfcc49ab57a734670bfc7150e48aaa068de8b09acc"
+    },
+    {
+      "templateid": "10421",
+      "uuid": "b8a6f34fd5c447b1b9310746a96f4e80",
+      "name": "ZYXEL ES3500-8PD by SNMP",
+      "host": "ZYXEL ES3500-8PD by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-es3500-8pd-by-snmp.yaml",
+      "sha256": "f4a48903b80ba7ed2665a1f271f493daaf351456f1d46a9df4a741323841dc40"
+    },
+    {
+      "templateid": "10422",
+      "uuid": "73f123bb9ffe4587a0269c7e8752b2ed",
+      "name": "ZYXEL GS-4012F by SNMP",
+      "host": "ZYXEL GS-4012F by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-gs-4012f-by-snmp.yaml",
+      "sha256": "3ab1a2050dd289c68fdcac39fd94b127d3836bdfdd54712a1829cacfe09ec273"
+    },
+    {
+      "templateid": "10423",
+      "uuid": "3db86b0d235e4c7b80f7d6144ca08925",
+      "name": "ZYXEL IES-500x by SNMP",
+      "host": "ZYXEL IES-500x by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-ies-500x-by-snmp.yaml",
+      "sha256": "4fb9b9cbdbc257effe83c70ca4ec38b28b236c1122fe1af9deff8cb6309dabe3"
+    },
+    {
+      "templateid": "10424",
+      "uuid": "3645654baaf04f11927b171bcb048349",
+      "name": "ZYXEL IES-6000 by SNMP",
+      "host": "ZYXEL IES-6000 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-ies-6000-by-snmp.yaml",
+      "sha256": "86ce88111f4208ddb601d10dfa024a0b27c2c8022da0831a4b467eb09740db23"
+    },
+    {
+      "templateid": "10425",
+      "uuid": "8e6d7067cd094e56a52db999b3199edc",
+      "name": "ZYXEL IES1248-51 by SNMP",
+      "host": "ZYXEL IES1248-51 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-ies1248-51-by-snmp.yaml",
+      "sha256": "263f372e01dce208549fafce0e27e605563764239277f04fef48aa2f2c7b4428"
+    },
+    {
+      "templateid": "10426",
+      "uuid": "249de8d8d21e4dda9c3f766ab6201378",
+      "name": "ZYXEL MES-3528 by SNMP",
+      "host": "ZYXEL MES-3528 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mes-3528-by-snmp.yaml",
+      "sha256": "280e6d4b5393d8e23bdbaf611acd19c77327006efd5943a077c236e5d7e9ca32"
+    },
+    {
+      "templateid": "10427",
+      "uuid": "21a95afef0e74fb19691693090403d1d",
+      "name": "ZYXEL MES3500-10 by SNMP",
+      "host": "ZYXEL MES3500-10 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mes3500-10-by-snmp.yaml",
+      "sha256": "91e88a4c9ec267ad090ff60ae3c50b2f1a5149a963f5ddb287daa5071ea96ddd"
+    },
+    {
+      "templateid": "10428",
+      "uuid": "292970ad91204722b5e5cb3233fc0026",
+      "name": "ZYXEL MES3500-24 by SNMP",
+      "host": "ZYXEL MES3500-24 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mes3500-24-by-snmp.yaml",
+      "sha256": "4a99623ac2eca03f123851ae868ccd71e3450b446c33749029abec021ae1a28a"
+    },
+    {
+      "templateid": "10431",
+      "uuid": "89eef2fe23964f44bf9aec6d00e39efd",
+      "name": "ZYXEL MES3500-24S by SNMP",
+      "host": "ZYXEL MES3500-24S by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mes3500-24s-by-snmp.yaml",
+      "sha256": "0d8ff1e64864fb066c3b3f798c73d508009a3bac1122f43c7d13321308237ed3"
+    },
+    {
+      "templateid": "10429",
+      "uuid": "8ea7299983f24d0a913606e334f0e526",
+      "name": "ZYXEL MGS-3712 by SNMP",
+      "host": "ZYXEL MGS-3712 by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mgs-3712-by-snmp.yaml",
+      "sha256": "74eba47a1bdce4d1be96b01fad87321a777f715971b2c355cb72083c33abe5fc"
+    },
+    {
+      "templateid": "10430",
+      "uuid": "01deb47efa1f4a9092de67fd61820a7d",
+      "name": "ZYXEL MGS-3712F by SNMP",
+      "host": "ZYXEL MGS-3712F by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mgs-3712f-by-snmp.yaml",
+      "sha256": "13d5c3225213a4d48c5cfb4b7ce1839312e381e8cffc3ac46220d0b2ad553021"
+    },
+    {
+      "templateid": "10432",
+      "uuid": "9cc843a085bb4ee5af0dc4d764a7eee9",
+      "name": "ZYXEL MGS3520-28x by SNMP",
+      "host": "ZYXEL MGS3520-28x by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-mgs3520-28x-by-snmp.yaml",
+      "sha256": "9282f371d0b1ebaa1500f09c60ebe3a1e5c7759731a11d237172cc3817c75457"
+    },
+    {
+      "templateid": "10433",
+      "uuid": "ab18a5665b7d4bed876881b5c4e8ce51",
+      "name": "ZYXEL XGS-4728F by SNMP",
+      "host": "ZYXEL XGS-4728F by SNMP",
+      "primary_group": "Templates/Network devices",
+      "folder": "network-devices",
+      "groups": [
+        "Templates/Network devices"
+      ],
+      "path": "templates/network-devices/zyxel-xgs-4728f-by-snmp.yaml",
+      "sha256": "d6e022aa9e11ef915a52b36a10fa689779af10b5a5d3b228eb6b1becb9ea5b52"
+    },
+    {
+      "templateid": "10076",
+      "uuid": "7e6bb0931a72459db9514aa924b420bc",
+      "name": "AIX by Zabbix agent",
+      "host": "AIX by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/aix-by-zabbix-agent.yaml",
+      "sha256": "1654de974a63c6e6090271cc74028843a989074170f9c4d662457ef70b99b39b"
+    },
+    {
+      "templateid": "10075",
+      "uuid": "a3dc630729e443139f4e608954fa6e19",
+      "name": "FreeBSD by Zabbix agent",
+      "host": "FreeBSD by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/freebsd-by-zabbix-agent.yaml",
+      "sha256": "210f8d080a07159d5e551b737aa40cc89b0e31b38c7c13e478c84752290cd00d"
+    },
+    {
+      "templateid": "10077",
+      "uuid": "b1fd823d262042e08291313f72be9452",
+      "name": "HP-UX by Zabbix agent",
+      "host": "HP-UX by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/hp-ux-by-zabbix-agent.yaml",
+      "sha256": "9b9911f0203b67e6f9f1e0dad1fc64e1a7e93ebdfe63dcf754c6950a52cec30e"
+    },
+    {
+      "templateid": "10285",
+      "uuid": "2506b0ca01884903b547b1e19b76ce6d",
+      "name": "Linux by Prom",
+      "host": "Linux by Prom",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/linux-by-prom.yaml",
+      "sha256": "75d405254a5ec0ed6d43a750e0a10fd4a568fa205c79e24948dafe18fed5211c"
+    },
+    {
+      "templateid": "10248",
+      "uuid": "4d3a7adbb6964bd08f2b9d28e0da6496",
+      "name": "Linux by SNMP",
+      "host": "Linux by SNMP",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/linux-by-snmp.yaml",
+      "sha256": "c330a7a60b846b1a46b9e5a8ba291e84b43d5e475f7b4c1bbf0a30830fe7be27"
+    },
+    {
+      "templateid": "10343",
+      "uuid": "e2307c94f1744af7a8f1f458a67af424",
+      "name": "Linux by Zabbix agent active",
+      "host": "Linux by Zabbix agent active",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/linux-by-zabbix-agent-active.yaml",
+      "sha256": "52e9b44151b7b4e4f216f1f668a2a3ace930195ddfefcc3efd07b746c5411fff"
+    },
+    {
+      "templateid": "10001",
+      "uuid": "f8f7908280354f2abeed07dc788c3747",
+      "name": "Linux by Zabbix agent",
+      "host": "Linux by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/linux-by-zabbix-agent.yaml",
+      "sha256": "a5121b0410e9348593309aac167b6b4fa45f56c1e8bad70138bb76dd56a42033"
+    },
+    {
+      "templateid": "10079",
+      "uuid": "f895df5b37494f668cde1a2388d7af8b",
+      "name": "macOS by Zabbix agent",
+      "host": "macOS by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/macos-by-zabbix-agent.yaml",
+      "sha256": "d0a0b6b0aade945542b4730fdea175a96174da4d53fe1af34eb2c9490fe9da4a"
+    },
+    {
+      "templateid": "10074",
+      "uuid": "760be6e1c2194a5bb7c0df47cc5f71ca",
+      "name": "OpenBSD by Zabbix agent",
+      "host": "OpenBSD by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/openbsd-by-zabbix-agent.yaml",
+      "sha256": "8e32b3ea3fe07dc0f145a971fdc36572787783df95e5a3a9cff8a37c9069db2f"
+    },
+    {
+      "templateid": "10078",
+      "uuid": "eaf36c98b91843b7b79bd5184a23d377",
+      "name": "Solaris by Zabbix agent",
+      "host": "Solaris by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/solaris-by-zabbix-agent.yaml",
+      "sha256": "3aeb324f4da89fd0174e55e46220a8cd9e9153315d585d8f208b31f29c71f279"
+    },
+    {
+      "templateid": "10249",
+      "uuid": "f9a59315c8944853bb91c0a9ec3056d7",
+      "name": "Windows by SNMP",
+      "host": "Windows by SNMP",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/windows-by-snmp.yaml",
+      "sha256": "a15442997c94b3fd0f6515fb638762f6459120f67e9075c997d82ba110effa82"
+    },
+    {
+      "templateid": "10351",
+      "uuid": "5fdd2ca8b8f84962aaea5a218b46ea7d",
+      "name": "Windows by Zabbix agent active",
+      "host": "Windows by Zabbix agent active",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/windows-by-zabbix-agent-active.yaml",
+      "sha256": "5d9076b642493f3fefa3574887015b5d00080cd353bba3dd36afa0815ae2951b"
+    },
+    {
+      "templateid": "10081",
+      "uuid": "13b06904a6bf41cbb795e3193d896340",
+      "name": "Windows by Zabbix agent",
+      "host": "Windows by Zabbix agent",
+      "primary_group": "Templates/Operating systems",
+      "folder": "operating-systems",
+      "groups": [
+        "Templates/Operating systems"
+      ],
+      "path": "templates/operating-systems/windows-by-zabbix-agent.yaml",
+      "sha256": "f0612b1ce114df23f45bd8c5b5207f3046453d03179649336f3937e1c14074ea"
+    },
+    {
+      "templateid": "10401",
+      "uuid": "e8c0b2c40e884f1598d86f3edf020ea7",
+      "name": "APC Smart-UPS 2200 RM by SNMP",
+      "host": "APC Smart-UPS 2200 RM by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-smart-ups-2200-rm-by-snmp.yaml",
+      "sha256": "f60ac843f87da722e84231436c92a70935175a386d31368a9320dcac84fbbd69"
+    },
+    {
+      "templateid": "10402",
+      "uuid": "eafd78764fde4110b9e46ae184f327ba",
+      "name": "APC Smart-UPS 3000 XLM by SNMP",
+      "host": "APC Smart-UPS 3000 XLM by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-smart-ups-3000-xlm-by-snmp.yaml",
+      "sha256": "1529e42fbf4e972b480d8b78dcba2b3eb343bb1a0bf9be28ea6a8df5051146d5"
+    },
+    {
+      "templateid": "10403",
+      "uuid": "340ec6917c274ead8fab36925e57f30a",
+      "name": "APC Smart-UPS RT 1000 RM XL by SNMP",
+      "host": "APC Smart-UPS RT 1000 RM XL by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-smart-ups-rt-1000-rm-xl-by-snmp.yaml",
+      "sha256": "4f113005aee12f43fa7fe05063489ddd7b8002a80d9fefac38816e656e2b560b"
+    },
+    {
+      "templateid": "10404",
+      "uuid": "32d3c78ff44c4c3c9ff5b893ad7f5fc9",
+      "name": "APC Smart-UPS RT 1000 XL by SNMP",
+      "host": "APC Smart-UPS RT 1000 XL by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-smart-ups-rt-1000-xl-by-snmp.yaml",
+      "sha256": "97926719e329b94ee84bf6d7fbd0bac85a959aa915932a768e2e9ab5a378e378"
+    },
+    {
+      "templateid": "10412",
+      "uuid": "8ec76aeb703747a5affdf435bc12f572",
+      "name": "APC Smart-UPS SRT 5000 by SNMP",
+      "host": "APC Smart-UPS SRT 5000 by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-smart-ups-srt-5000-by-snmp.yaml",
+      "sha256": "abe3e120cef4e97b13965e1b194ce1995451d285e11e3d8b20321ad35fe6039c"
+    },
+    {
+      "templateid": "10406",
+      "uuid": "b3caafda8c5345cc832ac3be3cefa615",
+      "name": "APC Smart-UPS SRT 8000 by SNMP",
+      "host": "APC Smart-UPS SRT 8000 by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-smart-ups-srt-8000-by-snmp.yaml",
+      "sha256": "4127b609409e6083a19344bf939bb4bbfd8b227fdffeb000c17a8b580497d2e7"
+    },
+    {
+      "templateid": "10395",
+      "uuid": "3ec55c9966624ef5bc1b50502812d581",
+      "name": "APC UPS by SNMP",
+      "host": "APC UPS by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-ups-by-snmp.yaml",
+      "sha256": "921f6ce7c3b1b56b973a8641a5701dea24bcf23e58fc25b1d8fcbb92d8fedd58"
+    },
+    {
+      "templateid": "10400",
+      "uuid": "5d3971cd973b46e7915d7ae0750bac57",
+      "name": "APC UPS Galaxy 3500 by SNMP",
+      "host": "APC UPS Galaxy 3500 by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-ups-galaxy-3500-by-snmp.yaml",
+      "sha256": "53b141feb848d63c321551eb8e0ce2743b57061747357fe9a3aa86e05eab33da"
+    },
+    {
+      "templateid": "10407",
+      "uuid": "0b9a899ff8f1467c9fdf999d02b9fd77",
+      "name": "APC UPS Symmetra LX by SNMP",
+      "host": "APC UPS Symmetra LX by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-ups-symmetra-lx-by-snmp.yaml",
+      "sha256": "93e50349fa45807b496383db1af69008493213557fa74a36c4c80a32e148216f"
+    },
+    {
+      "templateid": "10408",
+      "uuid": "1dac0a88c3774315b90622a48031e369",
+      "name": "APC UPS Symmetra RM by SNMP",
+      "host": "APC UPS Symmetra RM by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-ups-symmetra-rm-by-snmp.yaml",
+      "sha256": "4995fdd3501900558fdb05c967f8f0b6c18d2dc1f56d246fb8eeffced56cdfc5"
+    },
+    {
+      "templateid": "10409",
+      "uuid": "4ffb0f9103084384a98379ed533865e9",
+      "name": "APC UPS Symmetra RX by SNMP",
+      "host": "APC UPS Symmetra RX by SNMP",
+      "primary_group": "Templates/Power",
+      "folder": "power",
+      "groups": [
+        "Templates/Power"
+      ],
+      "path": "templates/power/apc-ups-symmetra-rx-by-snmp.yaml",
+      "sha256": "dff334e29471052e08c51eb567d3688af0bc1f7a961112fc1640eb926fa0e48c"
+    },
+    {
+      "templateid": "10524",
+      "uuid": "be10b1140fce4cc08247260b71bcd037",
+      "name": "HPE MSA 2040 Storage by HTTP",
+      "host": "HPE MSA 2040 Storage by HTTP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/hpe-msa-2040-storage-by-http.yaml",
+      "sha256": "48460443b7b09d9001c6a241dbc93927c5714da31ae45deb2cc3c273a04e2bc2"
+    },
+    {
+      "templateid": "10525",
+      "uuid": "10537641cfa3416ab0f1451cdb61d804",
+      "name": "HPE MSA 2060 Storage by HTTP",
+      "host": "HPE MSA 2060 Storage by HTTP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/hpe-msa-2060-storage-by-http.yaml",
+      "sha256": "5d423be4a2e7c5a145102da0c2d52e867bde4ed7dc7b106be057818b0a0fefc8"
+    },
+    {
+      "templateid": "10526",
+      "uuid": "b8750c02b5624c6889979b129735bd56",
+      "name": "HPE Primera by HTTP",
+      "host": "HPE Primera by HTTP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/hpe-primera-by-http.yaml",
+      "sha256": "61608d5994fadcac3667fad127f6d3f22c2c7d6190b2dc962cbb1268482181dd"
+    },
+    {
+      "templateid": "10385",
+      "uuid": "c5564dd58c394b969d5365cc5de3e7f8",
+      "name": "Huawei OceanStor 5300 V5 by SNMP",
+      "host": "Huawei OceanStor 5300 V5 by SNMP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/huawei-oceanstor-5300-v5-by-snmp.yaml",
+      "sha256": "5585443a3a0361e82ca9ed1f95a563dfdca2cb5e92d1868a74b22eedb5530cfe"
+    },
+    {
+      "templateid": "10636",
+      "uuid": "521d864fe8574f19b350f7ddbe259042",
+      "name": "Huawei OceanStor Dorado by SNMP",
+      "host": "Huawei OceanStor Dorado by SNMP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/huawei-oceanstor-dorado-by-snmp.yaml",
+      "sha256": "e99f06256ac18b84c2eed190da3fbf9e35ff664a58f1ca2e05170006db17926e"
+    },
+    {
+      "templateid": "10396",
+      "uuid": "79267c69f54a4e59b4152aba4e8c4bd5",
+      "name": "NetApp AFF A700 by HTTP",
+      "host": "NetApp AFF A700 by HTTP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/netapp-aff-a700-by-http.yaml",
+      "sha256": "ffd543bacb3cbca50be6c47e4785b48f6b22ebea8e4ed114bb5197afed5b96cf"
+    },
+    {
+      "templateid": "10378",
+      "uuid": "e118ab11c1ec4f9cbe21dfce1441c0f6",
+      "name": "NetApp FAS3220 by SNMP",
+      "host": "NetApp FAS3220 by SNMP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/netapp-fas3220-by-snmp.yaml",
+      "sha256": "5fcf508333b84cf6d37e8b58ce0f03fccde85075ac335483c8154bdca7584375"
+    },
+    {
+      "templateid": "10665",
+      "uuid": "ae3ce7156aae4ae79a72742365c884ea",
+      "name": "Pure Storage FlashArray v1 by HTTP",
+      "host": "Pure Storage FlashArray v1 by HTTP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/pure-storage-flasharray-v1-by-http.yaml",
+      "sha256": "1c93639ca39de8652bc7af133e492bb0046e8d701c2da043f3f3218f912b5a1e"
+    },
+    {
+      "templateid": "10666",
+      "uuid": "44990575121d4798b9e10520604c786c",
+      "name": "Pure Storage FlashArray v2 by HTTP",
+      "host": "Pure Storage FlashArray v2 by HTTP",
+      "primary_group": "Templates/SAN",
+      "folder": "san",
+      "groups": [
+        "Templates/SAN"
+      ],
+      "path": "templates/san/pure-storage-flasharray-v2-by-http.yaml",
+      "sha256": "73df3944a484390b3bcb553459275ff184c211704ee522ac8c7a9a31fa966877"
+    },
+    {
+      "templateid": "10321",
+      "uuid": "02f35169a5a54a5aad8b3f06e798ab1f",
+      "name": "Chassis by IPMI",
+      "host": "Chassis by IPMI",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/chassis-by-ipmi.yaml",
+      "sha256": "06f93c97ebaa34b1b587b6e3f6c063c3039c96f95caade2d5ef6f8480b53378a"
+    },
+    {
+      "templateid": "10304",
+      "uuid": "cb66d34564e44b3893442fc74cf6e951",
+      "name": "Cisco UCS by SNMP",
+      "host": "Cisco UCS by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/cisco-ucs-by-snmp.yaml",
+      "sha256": "a54eb9b70158ef847817250720b081352d8fc21856fa9c2c0ff35e0a42312990"
+    },
+    {
+      "templateid": "10434",
+      "uuid": "d5eb4ce08a334098a85e6e02c534be90",
+      "name": "Cisco UCS Manager by SNMP",
+      "host": "Cisco UCS Manager by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/cisco-ucs-manager-by-snmp.yaml",
+      "sha256": "0a5efb104e740717600e88ade7f4fbd7746a1809dd3b872aa547bc05f92049ba"
+    },
+    {
+      "templateid": "10255",
+      "uuid": "43dc5c8a9a0e4786b64e44422c7f32b4",
+      "name": "Dell iDRAC by SNMP",
+      "host": "Dell iDRAC by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-idrac-by-snmp.yaml",
+      "sha256": "9f0c61234dfbc090aafb384ee14b7931546a5e840e645a3a9f04767f6f3efa45"
+    },
+    {
+      "templateid": "10656",
+      "uuid": "185867ae9b4a46b59d53931d3330c770",
+      "name": "DELL PowerEdge R660 by HTTP",
+      "host": "DELL PowerEdge R660 by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r660-by-http.yaml",
+      "sha256": "01cd186ca6a52c0fd5b0f0a76180586c8ba4539b1ca5e8a963194c46981e2166"
+    },
+    {
+      "templateid": "10657",
+      "uuid": "3ba7dec7c0034d86ad1c73b4f8ee8994",
+      "name": "DELL PowerEdge R660 by SNMP",
+      "host": "DELL PowerEdge R660 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r660-by-snmp.yaml",
+      "sha256": "c1342616298fbf9b63a6be1dfac94c85c723c46d3516785f77ae1761e622c5a9"
+    },
+    {
+      "templateid": "10435",
+      "uuid": "9643f22821104f809e2486be83e1816e",
+      "name": "DELL PowerEdge R720 by HTTP",
+      "host": "DELL PowerEdge R720 by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r720-by-http.yaml",
+      "sha256": "c0c94c5a79665a283d76c7e6b7fee6668593f96d0af16a4e99e071f9286d9b37"
+    },
+    {
+      "templateid": "10436",
+      "uuid": "fe5b8448661f41b9a6d948fccd7f9045",
+      "name": "DELL PowerEdge R720 by SNMP",
+      "host": "DELL PowerEdge R720 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r720-by-snmp.yaml",
+      "sha256": "2ae7fd925b12c49944aae339f4fb053c6d716c74f5edddafd98824476ae511a8"
+    },
+    {
+      "templateid": "10437",
+      "uuid": "3f707f39c32a4b6e8b214c38a260f6f9",
+      "name": "DELL PowerEdge R740 by HTTP",
+      "host": "DELL PowerEdge R740 by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r740-by-http.yaml",
+      "sha256": "772ba951e2211acc31efa0591b244d8a38ace7d9e7311118ecdc6876e5e03094"
+    },
+    {
+      "templateid": "10438",
+      "uuid": "9fde0e1c36f8453da72f97535d4e74ca",
+      "name": "DELL PowerEdge R740 by SNMP",
+      "host": "DELL PowerEdge R740 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r740-by-snmp.yaml",
+      "sha256": "7b6f8c9df767664b46b2efdf8d97da04324a8805f7499294cf15a1a855620ea7"
+    },
+    {
+      "templateid": "10658",
+      "uuid": "42b18986c8b34c2d9c36f9cd00565bd5",
+      "name": "DELL PowerEdge R750 by HTTP",
+      "host": "DELL PowerEdge R750 by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r750-by-http.yaml",
+      "sha256": "354f84fd9b2b3df64fb5c5507978eebbee7c944fae02575a617103c3ed16216f"
+    },
+    {
+      "templateid": "10659",
+      "uuid": "419145c8af7e4b8eb30af8460bbed566",
+      "name": "DELL PowerEdge R750 by SNMP",
+      "host": "DELL PowerEdge R750 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r750-by-snmp.yaml",
+      "sha256": "fa52f981901983a92f3e64e799f6b67f374ca3a61a948b31929b26af5fb85bbc"
+    },
+    {
+      "templateid": "10439",
+      "uuid": "1e9fe6b88c7542638c0f5d94484858b2",
+      "name": "DELL PowerEdge R820 by HTTP",
+      "host": "DELL PowerEdge R820 by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r820-by-http.yaml",
+      "sha256": "cd018376f24a582f045f85b20720fb6a8b9626282bc2fb915734d6a05ab05a3d"
+    },
+    {
+      "templateid": "10440",
+      "uuid": "d41c5d0fa91545d68cced1b5dabe4bf1",
+      "name": "DELL PowerEdge R820 by SNMP",
+      "host": "DELL PowerEdge R820 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r820-by-snmp.yaml",
+      "sha256": "11f8427e8a49620c3dac1062ddbb3aca41339ebf8e3c8087a3eef329b12879b1"
+    },
+    {
+      "templateid": "10441",
+      "uuid": "20147f00f92d4240aab0b70cf578c022",
+      "name": "DELL PowerEdge R840 by HTTP",
+      "host": "DELL PowerEdge R840 by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r840-by-http.yaml",
+      "sha256": "3e8c60c6c0550f2531aa5517526b7468b1478dec3be526dc9f81233bad1c5b21"
+    },
+    {
+      "templateid": "10442",
+      "uuid": "fc834b8da8864678b55557e9a237eac9",
+      "name": "DELL PowerEdge R840 by SNMP",
+      "host": "DELL PowerEdge R840 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/dell-poweredge-r840-by-snmp.yaml",
+      "sha256": "d1ca11b20d7fa523b6461a72c8637bede496b1aea39ddb6149c587c8125e2079"
+    },
+    {
+      "templateid": "10256",
+      "uuid": "c2a7ddca051d4b4a9553f339c57e47a9",
+      "name": "HP iLO by SNMP",
+      "host": "HP iLO by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hp-ilo-by-snmp.yaml",
+      "sha256": "8b9b318807c88eda1a4c8e7a00b7ed594cadda090f2330c3c774e667fa369bec"
+    },
+    {
+      "templateid": "10605",
+      "uuid": "d50f6dcfc3e44244a0fc9fd933607024",
+      "name": "HPE iLO by HTTP",
+      "host": "HPE iLO by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hpe-ilo-by-http.yaml",
+      "sha256": "712d53ab1edee5b0905eba50f189d6239d25964c1cd4f4f67fa173de5c1c8d93"
+    },
+    {
+      "templateid": "10443",
+      "uuid": "172ec7e51f1c4a6ba49baffbab3dda97",
+      "name": "HPE ProLiant BL460 by SNMP",
+      "host": "HPE ProLiant BL460 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hpe-proliant-bl460-by-snmp.yaml",
+      "sha256": "a5de90b2624a1a941e3b06ad7074accdfe43dc8121dc95e5984b914fc5911b37"
+    },
+    {
+      "templateid": "10444",
+      "uuid": "586119e5e27e4062a3cce8601ecb8d71",
+      "name": "HPE ProLiant BL920 by SNMP",
+      "host": "HPE ProLiant BL920 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hpe-proliant-bl920-by-snmp.yaml",
+      "sha256": "2356374e69ca2eb298ba271769032f66a1eae8ecbf8b958dd4dce2b39ad1ef93"
+    },
+    {
+      "templateid": "10445",
+      "uuid": "60cb9ccb922e4fd194a1d9573db10237",
+      "name": "HPE ProLiant DL360 by SNMP",
+      "host": "HPE ProLiant DL360 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hpe-proliant-dl360-by-snmp.yaml",
+      "sha256": "6a0f9efa5cbad1c610b32d6fb4af7a8f508546b3ae62d3caf8abe7c96bc4a5cb"
+    },
+    {
+      "templateid": "10446",
+      "uuid": "379aaf7e87574debb4f5c3947a22ec68",
+      "name": "HPE ProLiant DL380 by SNMP",
+      "host": "HPE ProLiant DL380 by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hpe-proliant-dl380-by-snmp.yaml",
+      "sha256": "6a31afe3be0bba047ee110414b5b9fd8077b49cef2eb41eb9f40e67bb28aba75"
+    },
+    {
+      "templateid": "10534",
+      "uuid": "0ffde4421f524bcbac2f47fec87c0f95",
+      "name": "HPE Synergy by HTTP",
+      "host": "HPE Synergy by HTTP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/hpe-synergy-by-http.yaml",
+      "sha256": "fe99fa271ebef45fb3f318ff86975f1f580c9f28bbd6c134856388f94a7da473"
+    },
+    {
+      "templateid": "10258",
+      "uuid": "c9e1acd3ae4a427ab39724b6bcaf839e",
+      "name": "IBM IMM by SNMP",
+      "host": "IBM IMM by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/ibm-imm-by-snmp.yaml",
+      "sha256": "97c81fe9d8931f4a5bc849949443cd50d91d4c963f179f342a0c4444750f4f47"
+    },
+    {
+      "templateid": "10171",
+      "uuid": "f01bd64eef4049fabe087cccae590226",
+      "name": "Intel SR1530 IPMI",
+      "host": "Intel SR1530 IPMI",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/intel-sr1530-ipmi.yaml",
+      "sha256": "96ad40a2868984b903bf1d673fec56bbfcb64991d2c92dc0107434103fac38c5"
+    },
+    {
+      "templateid": "10172",
+      "uuid": "2327c665b46e4aa781d41240168c3867",
+      "name": "Intel SR1630 IPMI",
+      "host": "Intel SR1630 IPMI",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/intel-sr1630-ipmi.yaml",
+      "sha256": "6ebc6242c3178c6c84ad7deacb51c4c916076ee3b7e06e08465116bbd02ae713"
+    },
+    {
+      "templateid": "10566",
+      "uuid": "e518b1340ce44d7389d2cc7c304a97b4",
+      "name": "SMART by Zabbix agent 2 active",
+      "host": "SMART by Zabbix agent 2 active",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/smart-by-zabbix-agent-2-active.yaml",
+      "sha256": "51fe17f9b8e47e67930e1d9e2f9637752d54a29e3c8589179caec017f98e5c1f"
+    },
+    {
+      "templateid": "10565",
+      "uuid": "7b6c6228b25f4586b42cd1bf37ff8034",
+      "name": "SMART by Zabbix agent 2",
+      "host": "SMART by Zabbix agent 2",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/smart-by-zabbix-agent-2.yaml",
+      "sha256": "af371ad317e29b3f89ddc98f3af1fe338727cd3ba6bf6738047a8940a2aea530"
+    },
+    {
+      "templateid": "10259",
+      "uuid": "cf0947cc05d3450b9a6d66b2eb180482",
+      "name": "Supermicro Aten by SNMP",
+      "host": "Supermicro Aten by SNMP",
+      "primary_group": "Templates/Server hardware",
+      "folder": "server-hardware",
+      "groups": [
+        "Templates/Server hardware"
+      ],
+      "path": "templates/server-hardware/supermicro-aten-by-snmp.yaml",
+      "sha256": "c484664c7de54ae88fa1f639ea0f00a5763e1776c69b656bc84ffc7ae306183d"
+    },
+    {
+      "templateid": "10336",
+      "uuid": "30cc187a4e994c39b07f53d86b5cc6bc",
+      "name": "Asterisk by HTTP",
+      "host": "Asterisk by HTTP",
+      "primary_group": "Templates/Telephony",
+      "folder": "telephony",
+      "groups": [
+        "Templates/Telephony"
+      ],
+      "path": "templates/telephony/asterisk-by-http.yaml",
+      "sha256": "d48ff16f199a8ec22da7142c49d3e68b9a8150a9b7ea9e55fa1e75ace508534c"
+    },
+    {
+      "templateid": "10380",
+      "uuid": "3fb4020df2984b0ab64dfd8355ff5c65",
+      "name": "Hikvision camera by HTTP",
+      "host": "Hikvision camera by HTTP",
+      "primary_group": "Templates/Video surveillance",
+      "folder": "video-surveillance",
+      "groups": [
+        "Templates/Video surveillance"
+      ],
+      "path": "templates/video-surveillance/hikvision-camera-by-http.yaml",
+      "sha256": "8ed99c6591d500ddd4e234dbf745ec80257d239f88f47711a544df963d536020"
+    }
+  ]
+}

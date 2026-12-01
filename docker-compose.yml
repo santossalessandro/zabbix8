@@ -1,0 +1,192 @@
+# ============================================================
+# Zabbix 8.0 Stack — Docker Compose (Infraestrutura Documentada)
+# PostgreSQL 15 + TimescaleDB | Zabbix Server 8.0 | Web Nginx |
+# Zabbix Proxy SQLite3 | Zabbix MCP Server (IA)
+#
+# Antes de subir:
+#   cp .env.example .env && chmod 600 .env
+#   docker compose up -d
+# ============================================================
+
+services:
+  # ============================================================
+  # 1. PostgreSQL 15 + TimescaleDB (BANCO DE DADOS)
+  # Sem porta exposta no host — comunicação restrita à zabbix_net
+  # ============================================================
+  zbx-db:
+    image: timescale/timescaledb:latest-pg15
+    container_name: zbx-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-zabbix}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD no arquivo .env}
+      POSTGRES_DB: ${POSTGRES_DB:-zabbix8}
+      POSTGRES_INITDB_ARGS: "--data-checksums"
+    volumes:
+      - zbx_db_data:/var/lib/postgresql/data
+      - ./infra/init-db.sh:/docker-entrypoint-initdb.d/init-db.sh:ro
+    networks:
+      zabbix_net:
+        ipv4_address: 172.19.0.2
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-zabbix} -d ${POSTGRES_DB:-zabbix8}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # ============================================================
+  # 2. Zabbix Server 8.0 (ENGINE DE MONITORAMENTO)
+  # ============================================================
+  zbx-svr:
+    image: zabbix/zabbix-server-pgsql:latest
+    container_name: zbx-svr
+    restart: unless-stopped
+    ulimits:
+      nofile:
+        soft: 65535
+        hard: 65535
+    environment:
+      DB_SERVER_HOST: zbx-db
+      DB_SERVER_PORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER:-zabbix}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD no arquivo .env}
+      POSTGRES_DB: ${POSTGRES_DB:-zabbix8}
+      ENABLE_TIMESCALEDB: "true"
+      ZBX_SERVER_PORT: 10051
+      ZBX_SERVER_NAME: Zabbix-8.0
+      ZBX_DEBUGLEVEL: 3
+      ZBX_STARTPOLLERS: 5
+      ZBX_STARTTRAPPERS: 3
+      ZBX_STARTPREPROCESSORS: 3
+      ZBX_STARTPOLLERSUNREACHABLE: 2
+      ZBX_STARTPINGERS: 5
+      ZBX_CACHESIZE: 1G
+      TZ: ${TZ:-America/Sao_Paulo}
+    ports:
+      - "10051:10051"
+    volumes:
+      - ${ZABBIX_DATA_ROOT:-./runtime}/server/alertscripts:/usr/lib/zabbix/alertscripts
+      - ${ZABBIX_DATA_ROOT:-./runtime}/server/externalscripts:/usr/lib/zabbix/externalscripts
+      - ${ZABBIX_DATA_ROOT:-./runtime}/server/modules:/usr/share/zabbix/modules
+      - ${ZABBIX_DATA_ROOT:-./runtime}/server/logs:/var/log/zabbix
+    networks:
+      zabbix_net:
+        ipv4_address: 172.19.0.3
+    depends_on:
+      zbx-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "pgrep zabbix_server > /dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+  # ============================================================
+  # 3. Zabbix Frontend 8.0 (Nginx + PHP-FPM + Hardening)
+  # Módulos montados em modo SOMENTE LEITURA (:ro)
+  # ============================================================
+  zbx-front:
+    image: zabbix/zabbix-web-nginx-pgsql:latest
+    container_name: zbx-front
+    restart: unless-stopped
+    environment:
+      ZBX_SERVER_HOST: zbx-svr
+      ZBX_SERVER_PORT: 10051
+      DB_SERVER_HOST: zbx-db
+      DB_SERVER_PORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER:-zabbix}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD no arquivo .env}
+      POSTGRES_DB: ${POSTGRES_DB:-zabbix8}
+      # Role de menor privilégio para módulos do frontend
+      ZBX_MODULES_DB_USER: ${ZBX_MODULES_DB_USER:-zbx_modules_app}
+      ZBX_MODULES_DB_PASSWORD: ${ZBX_MODULES_DB_PASSWORD:-}
+      # Chave mestra AES-256-GCM para criptografia em repouso dos módulos
+      ZABBIX_MODULE_MASTER_KEY: ${ZABBIX_MODULE_MASTER_KEY:-}
+      TZ: ${TZ:-America/Sao_Paulo}
+    ports:
+      - "8080:8080"
+    volumes:
+      # Módulos montados em modo SOMENTE LEITURA (:ro — Fase P0 de Segurança)
+      - ${ZABBIX_MODULES_DIR:-./modules}:/usr/share/zabbix/modules:ro
+      # Hardening Nginx: bloqueio HTTP 403 em pastas internas e artefatos não-web
+      - ./infra/nginx.conf:/etc/zabbix/nginx.conf:ro
+      - ${ZABBIX_DATA_ROOT:-./runtime}/frontend/alertscripts:/usr/lib/zabbix/alertscripts
+      - ${ZABBIX_DATA_ROOT:-./runtime}/frontend/externalscripts:/usr/lib/zabbix/externalscripts
+      - ${ZABBIX_DATA_ROOT:-./runtime}/frontend/logs:/var/log/frontend
+    depends_on:
+      zbx-svr:
+        condition: service_healthy
+    networks:
+      zabbix_net:
+        ipv4_address: 172.19.0.4
+
+  # ============================================================
+  # 4. Zabbix Proxy 8.0 (Modo Passivo — SQLite3)
+  # ============================================================
+  zbx-prx:
+    image: zabbix/zabbix-proxy-sqlite3:latest
+    container_name: zbx-prx
+    restart: unless-stopped
+    environment:
+      ZBX_SERVER_HOST: zbx-svr
+      ZBX_SERVER_PORT: 10051
+      ZBX_HOSTNAME: zbx-proxy
+      ZBX_PROXYMODE: 1
+      TZ: ${TZ:-America/Sao_Paulo}
+    ports:
+      - "10052:10051"
+    volumes:
+      - zbx_prx_data:/usr/lib/zabbix
+    depends_on:
+      zbx-svr:
+        condition: service_healthy
+    networks:
+      zabbix_net:
+        ipv4_address: 172.19.0.5
+
+  # ============================================================
+  # 5. Zabbix MCP Server (Model Context Protocol — IA)
+  # Porta 8443 restrita à rede interna zabbix_net (não exposta no host)
+  # ============================================================
+  zabbix-mcp:
+    build:
+      context: ./infra/mcp-server
+      dockerfile: Dockerfile
+    image: zabbix-mcp-server:latest
+    container_name: zabbix-mcp
+    restart: unless-stopped
+    profiles:
+      - mcp
+    environment:
+      ZABBIX_URL: http://zbx-front:8080/api_jsonrpc.php
+      ZABBIX_API_TOKEN: ${ZABBIX_API_TOKEN:-}
+      MCP_TOKEN: ${MCP_TOKEN:-}
+      MCP_PORT: 8443
+      ZABBIX_VERIFY_SSL: "false"
+    networks:
+      zabbix_net:
+        ipv4_address: 172.19.0.6
+    depends_on:
+      zbx-front:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8443/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  zbx_db_data:
+    driver: local
+  zbx_prx_data:
+    driver: local
+
+networks:
+  zabbix_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.19.0.0/24

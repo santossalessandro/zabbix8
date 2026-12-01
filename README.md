@@ -65,9 +65,13 @@ zabbix8/
 │   ├── README.md                    # Guia de montagem segura e integração com repos privados
 │   ├── modules-inventory.yaml       # Inventário sanitizado (10 habilitados, 11 desabilitados, 33 widgets nativos)
 │   └── _example-module/             # Esqueleto padrão Zabbix 8.0 (manifest_version 2.0)
+├── docs/
+│   └── GITOPS-SCENARIOS.md          # Guia completo: Cenário 1 (CRON Local) vs Cenário 2 (Corporativo)
 ├── scripts/
 │   ├── export_from_master.py        # Exporta templates do Zabbix Master -> cascata YAML limpa
 │   ├── deploy_to_instances.py       # Dry-run (importcompare) e Apply (import) multi-instância
+│   ├── auto_sync.sh                 # Sincronização automática com flock, Audit Log e git push
+│   ├── install_cron.sh              # Instalador/status/remoção do agendamento CRON
 │   └── requirements.txt             # Zero dependências obrigatórias (Python 3.8+ stdlib)
 └── .github/
     └── workflows/
@@ -136,12 +140,22 @@ Este repositório suporta tanto o fluxo **Git-First** (editar o `.yaml` via Pull
    ```
    Por segurança, `deleteMissing` é **`false` por padrão** (evita remoção acidental de histórico/itens). Para habilitar remoção explícita de itens excluídos no YAML, passe `--delete-missing`.
 
-### Automação via GitHub Actions
+### Cenários de Sincronização Automática (Escolha o seu)
 
-Configure em **Settings → Secrets and variables → Actions**:
-- `ZABBIX_MASTER_URL` e `ZABBIX_MASTER_TOKEN` — usados pelo workflow [`.github/workflows/capture-master.yml`](./.github/workflows/capture-master.yml) para abrir PRs automáticos quando um template mudar no Master.
-- `ZABBIX_TARGET_URL` e `ZABBIX_TARGET_TOKEN` — usados pelo workflow [`.github/workflows/deploy-templates.yml`](./.github/workflows/deploy-templates.yml) para rodar **Dry-Run** em Pull Requests e **Apply** ao fazer merge em `main`.
-- **Ambientes on-premises / rede privada:** altere `runs-on: ubuntu-latest` para `runs-on: self-hosted` em ambos os workflows.
+Este repositório oferece **2 modelos prontos** — consulte o guia detalhado e comparativo em **[`docs/GITOPS-SCENARIOS.md`](./docs/GITOPS-SCENARIOS.md)**:
+
+| Cenário | Como funciona | Quando usar | Ativação rápida |
+| :--- | :--- | :--- | :--- |
+| **Cenário 1 — Script + CRON (Local)** | [`scripts/auto_sync.sh`](./scripts/auto_sync.sh) agendado via `crontab` detecta alterações no Zabbix a cada 5 min, grava autor do Audit Log e envia para o Git automaticamente | Laboratório, WSL, VM dedicada ou servidor Linux único | `./scripts/install_cron.sh --schedule "*/5 * * * *" --branch main` |
+| **Cenário 2 — Padrão Corporativo (CI/CD + Runner)** | Workflows [`.github/workflows/capture-master.yml`](./.github/workflows/capture-master.yml) e [`.github/workflows/deploy-templates.yml`](./.github/workflows/deploy-templates.yml) rodando em **Self-Hosted Runner** interno com PR obrigatório, Dry-Run automático e deploy multi-instância | Produção corporativa, múltiplos Zabbix e governança/GMUD | Ver passo a passo em [`docs/GITOPS-SCENARIOS.md`](./docs/GITOPS-SCENARIOS.md#cenário-2--padrão-corporativo-github-actions--azure-devops--self-hosted-runner) |
+
+> **Comandos rápidos do Cenário 1 (CRON):**
+> ```bash
+> ./scripts/auto_sync.sh --dry-run        # Testar detecção sem fazer commit/push
+> ./scripts/install_cron.sh               # Instalar cron a cada 5 minutos
+> ./scripts/install_cron.sh --status      # Conferir cron ativo e últimos logs
+> ./scripts/install_cron.sh --uninstall   # Remover agendamento
+> ```
 
 ---
 

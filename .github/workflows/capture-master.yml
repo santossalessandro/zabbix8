@@ -22,36 +22,100 @@ jobs:
     steps:
       - name: Checkout repositório
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Exportar templates do Zabbix 8.0 Master
+      - name: Exportar templates e coletar auditoria do Zabbix 8.0 Master
+        id: export
         env:
           ZABBIX_MASTER_URL: ${{ secrets.ZABBIX_MASTER_URL }}
           ZABBIX_MASTER_TOKEN: ${{ secrets.ZABBIX_MASTER_TOKEN }}
+          ZABBIX_AUTHOR_DOMAIN: ${{ vars.ZABBIX_AUTHOR_DOMAIN || 'zabbix.local' }}
         run: |
           if [ -z "$ZABBIX_MASTER_URL" ] || [ -z "$ZABBIX_MASTER_TOKEN" ]; then
-            echo "Secrets ZABBIX_MASTER_URL e/ou ZABBIX_MASTER_TOKEN não configurados. Configure em Settings -> Secrets and variables -> Actions."
+            echo "Secrets ZABBIX_MASTER_URL e/ou ZABBIX_MASTER_TOKEN não configurados."
+            echo "configured=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          echo "configured=true" >> "$GITHUB_OUTPUT"
+
+          LAST_EPOCH="$(git log -1 --format=%ct -- templates/ 2>/dev/null || echo 0)"
+          if [ "$LAST_EPOCH" -gt 120 ]; then
+            AUDIT_SINCE=$((LAST_EPOCH - 120))
+          else
+            AUDIT_SINCE=$(( $(date +%s) - 86400 ))
+          fi
+
           CLEAN_FLAG=""
           if [ "${{ inputs.clean_obsolete }}" = "true" ]; then
             CLEAN_FLAG="--clean"
           fi
-          python3 scripts/export_from_master.py $CLEAN_FLAG --show-audit
+
+          python3 scripts/export_from_master.py \
+            $CLEAN_FLAG \
+            --show-audit \
+            --audit-since "$AUDIT_SINCE" \
+            --audit-json /tmp/zabbix_audit.json \
+            --author-domain "$ZABBIX_AUTHOR_DOMAIN"
+
+          python3 - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path("/tmp/zabbix_audit.json")
+          data = json.loads(p.read_text(encoding="utf-8")) if p.is_file() else {}
+          primary = data.get("primary_author") or {}
+          events = data.get("events") or []
+
+          author_name = primary.get("git_author_name") or "Zabbix GitOps Bot"
+          author_email = primary.get("git_author_email") or "zabbix-gitops@zabbix.local"
+          author_str = f"{author_name} <{author_email}>"
+
+          uname = primary.get("username") or ""
+          ts = primary.get("timestamp_human") or ""
+          commit_msg = (
+              f"chore(templates): sincronizar templates — por {uname} ({ts})"
+              if uname and ts
+              else "chore(templates): sincronizar templates do Zabbix 8.0 Master"
+          )
+
+          lines = []
+          for ev in events[:12]:
+              tpl = f" -> Template: `{ev['template_name']}`" if ev.get("template_name") else ""
+              lines.append(
+                  f"- `{ev.get('timestamp_human', '')}` | **Usuário:** {ev.get('git_author_name', 'unknown')} | "
+                  f"**IP:** `{ev.get('ip', '-')}` | **{ev.get('action', '')}** [{ev.get('resource_type', '')}] "
+                  f"\"{ev.get('resource_name', '')}\"{tpl}"
+              )
+          audit_md = "\n".join(lines) if lines else "_Nenhum evento detalhado encontrado na janela do Audit Log._"
+
+          out = pathlib.Path(os.environ["GITHUB_OUTPUT"])
+          with out.open("a", encoding="utf-8") as fh:
+              fh.write(f"author={author_str}\n")
+              fh.write(f"commit_message={commit_msg}\n")
+              fh.write("audit_md<<EOF_AUDIT\n")
+              fh.write(audit_md + "\n")
+              fh.write("EOF_AUDIT\n")
+          PY
 
       - name: Abrir Pull Request se houver alterações reais
+        if: steps.export.outputs.configured == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: sync/zabbix-master-templates
-          commit-message: "chore(templates): sincronizar templates do Zabbix 8.0 Master"
+          author: ${{ steps.export.outputs.author }}
+          commit-message: ${{ steps.export.outputs.commit_message }}
           title: "Sync: Atualização de Templates do Zabbix 8.0 Master"
           body: |
             Pull Request gerado automaticamente por `scripts/export_from_master.py`.
 
+            ### Auditoria Zabbix 8.0 (Quem alterou, Data/Hora, IP e Recurso)
+            ${{ steps.export.outputs.audit_md }}
+
+            ### Próximos Passos
             - Revise o `git diff` dos templates YAML alterados.
             - O workflow `Deploy Templates` executará validação **Dry-Run (`configuration.importcompare`)** automaticamente neste PR.
             - Após aprovação e merge em `main`, o deploy propagará as alterações para as instâncias configuradas.

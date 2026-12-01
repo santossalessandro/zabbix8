@@ -15,12 +15,14 @@ Características:
     só acuse alterações reais em templates.
   - Exportação concorrente configurável (--workers).
   - Gera catálogo determinístico (templates/catalog.json) e índice Markdown (templates/README.md).
-  - Consulta opcional ao Audit Log (resourcetype=30) para identificar o autor das edições recentes.
+  - Consulta completa ao Audit Log do Zabbix (Template + Item + Trigger + Graph +
+    Discovery + Protótipos + Web Scenario + Dashboard + Value Map) com resolução de
+    Nome Completo via `user.get`, Data/Hora exata, IP de origem e correlação por template.
 
 Uso:
   export ZABBIX_MASTER_URL="http://127.0.0.1:8080/api_jsonrpc.php"
   export ZABBIX_MASTER_TOKEN="seu_token_api"
-  python3 scripts/export_from_master.py --clean
+  python3 scripts/export_from_master.py --clean --show-audit
 """
 
 from __future__ import annotations
@@ -33,15 +35,39 @@ import os
 import re
 import ssl
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.request
 from collections import defaultdict
+from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 
 VOLATILE_DATE_RE = re.compile(r"^  date: [^\n]*\n", flags=re.MULTILINE)
+
+# Códigos de resourcetype do Zabbix 7.0/8.0 ligados a Templates e seus objetos filhos
+TEMPLATE_AUDIT_RESOURCE_TYPES: Dict[int, str] = {
+    30: "Template",
+    15: "Item/Discovery",
+    13: "Trigger",
+    6: "Graph",
+    29: "Web Scenario",
+    34: "Host Prototype",
+    35: "Graph Prototype",
+    36: "Item Prototype",
+    37: "Trigger Prototype",
+    38: "Template Group",
+    47: "Template Dashboard",
+    52: "Value Map",
+}
+
+AUDIT_ACTION_MAP: Dict[str, str] = {
+    "0": "CREATE",
+    "1": "UPDATE",
+    "2": "DELETE",
+}
 
 
 def load_env_file(env_path: Path) -> Dict[str, str]:
@@ -68,13 +94,28 @@ def slugify(text: str) -> str:
     return ascii_text or "unnamed"
 
 
+def sanitize_email_local(username: str) -> str:
+    normalized = unicodedata.normalize("NFKD", username).encode("ascii", "ignore").decode("ascii")
+    cleaned = re.sub(r"[^a-zA-Z0-9._+-]+", ".", normalized.lower()).strip(".")
+    return cleaned or "zabbix-user"
+
+
+def format_epoch_local(clock: int) -> Tuple[str, str]:
+    """Retorna (humano 'YYYY-MM-DD HH:MM:SS -03:00', iso8601 'YYYY-MM-DDTHH:MM:SS-03:00')."""
+    dt = datetime.fromtimestamp(clock).astimezone()
+    offset = dt.strftime("%z")
+    offset_colon = f"{offset[:3]}:{offset[3:]}" if len(offset) == 5 else offset
+    human = f"{dt.strftime('%Y-%m-%d %H:%M:%S')} {offset_colon}".strip()
+    iso = f"{dt.strftime('%Y-%m-%dT%H:%M:%S')}{offset_colon}"
+    return human, iso
+
+
 def pick_group_folder(groups: List[Dict[str, Any]]) -> Tuple[str, str]:
     """Escolhe a pasta de cascata (slug) e o nome legível do grupo primário."""
     names = sorted({g.get("name", "").strip() for g in groups if g.get("name")})
     if not names:
         return "custom", "Custom"
 
-    # Prioriza subgrupos de "Templates/<Subgrupo>" sobre o grupo genérico "Templates"
     specific = [n for n in names if n != "Templates"]
     chosen = specific[0] if specific else names[0]
 
@@ -85,7 +126,6 @@ def pick_group_folder(groups: List[Dict[str, Any]]) -> Tuple[str, str]:
     elif folder_raw == "Templates":
         folder_raw = "general"
 
-    # Mantém cascata de subníveis caso o grupo tenha mais de uma barra
     parts = [slugify(p) for p in folder_raw.split("/") if p.strip()]
     folder_slug = "/".join(parts) if parts else "custom"
     return folder_slug, display
@@ -137,31 +177,264 @@ def normalize_yaml(raw_yaml: str) -> str:
     return cleaned
 
 
-def fetch_recent_template_authors(client: ZabbixClient, limit: int = 10) -> List[Dict[str, str]]:
-    """Consulta opcional ao auditlog (resourcetype=30 -> Template) para rastreabilidade."""
+def extract_templateid_from_details(raw_details: Any, known_templateids: Set[str]) -> Optional[str]:
+    """Tenta extrair o templateid a partir do campo JSON `details` do Audit Log."""
+    if not raw_details:
+        return None
     try:
-        rows = client.call(
-            "auditlog.get",
+        parsed = json.loads(raw_details) if isinstance(raw_details, str) else raw_details
+    except Exception:
+        return None
+    if not isinstance(parsed, dict):
+        return None
+
+    for key, val in parsed.items():
+        if not (key.endswith(".hostid") or key.endswith(".templateid") or key in ("hostid", "templateid")):
+            continue
+        candidates: List[str] = []
+        if isinstance(val, list):
+            candidates = [str(v) for v in val[1:] if v is not None]
+        elif val is not None:
+            candidates = [str(val)]
+        for cand in candidates:
+            if cand in known_templateids:
+                return cand
+    return None
+
+
+def resolve_user_profiles(client: ZabbixClient, userids: Set[str]) -> Dict[str, Dict[str, str]]:
+    """Consulta opcional a user.get para obter Nome + Sobrenome dos usuários do Audit Log."""
+    profiles: Dict[str, Dict[str, str]] = {}
+    clean_ids = sorted(uid for uid in userids if uid and uid != "0")
+    if not clean_ids:
+        return profiles
+    try:
+        users = client.call(
+            "user.get",
             {
-                "output": ["clock", "username", "action", "resourcename", "resourceid"],
-                "filter": {"resourcetype": 30},
-                "sortfield": "clock",
-                "sortorder": "DESC",
-                "limit": limit,
+                "output": ["userid", "username", "name", "surname"],
+                "userids": clean_ids,
             },
         )
-        action_map = {"0": "create", "1": "update", "2": "delete"}
-        return [
-            {
-                "username": str(r.get("username", "unknown")),
-                "action": action_map.get(str(r.get("action")), str(r.get("action"))),
-                "template": str(r.get("resourcename", "")),
-                "templateid": str(r.get("resourceid", "")),
+        for u in users or []:
+            uid = str(u.get("userid", ""))
+            uname = str(u.get("username", "")).strip()
+            full = f"{u.get('name', '')} {u.get('surname', '')}".strip()
+            profiles[uid] = {
+                "username": uname,
+                "full_name": full,
             }
-            for r in (rows or [])
-        ]
     except Exception:
-        return []
+        pass
+    return profiles
+
+
+def resolve_parent_templates(
+    client: ZabbixClient,
+    rows: List[Dict[str, Any]],
+    known_templateids: Set[str],
+) -> Dict[Tuple[int, str], str]:
+    """Para itens/triggers/graphs atualizados cujo `details` não traz hostid, consulta o objeto pai."""
+    resolved: Dict[Tuple[int, str], str] = {}
+    item_ids: Set[str] = set()
+    trigger_ids: Set[str] = set()
+    graph_ids: Set[str] = set()
+
+    for r in rows:
+        rtype = int(r.get("resourcetype", -1))
+        rid = str(r.get("resourceid", ""))
+        action = str(r.get("action", ""))
+        if not rid or action == "2":
+            continue
+        if rtype in (15, 36):
+            item_ids.add(rid)
+        elif rtype in (13, 37):
+            trigger_ids.add(rid)
+        elif rtype in (6, 35):
+            graph_ids.add(rid)
+
+    if item_ids:
+        for method in ("item.get", "discoveryrule.get", "itemprototype.get"):
+            try:
+                objs = client.call(method, {"output": ["itemid", "hostid"], "itemids": sorted(item_ids)})
+                for o in objs or []:
+                    hid = str(o.get("hostid", ""))
+                    if hid in known_templateids:
+                        for rt in (15, 36):
+                            resolved[(rt, str(o["itemid"]))] = hid
+            except Exception:
+                pass
+
+    if trigger_ids:
+        for method in ("trigger.get", "triggerprototype.get"):
+            try:
+                objs = client.call(
+                    method,
+                    {"output": ["triggerid"], "triggerids": sorted(trigger_ids), "selectHosts": ["hostid"]},
+                )
+                for o in objs or []:
+                    for h in o.get("hosts") or []:
+                        hid = str(h.get("hostid", ""))
+                        if hid in known_templateids:
+                            for rt in (13, 37):
+                                resolved[(rt, str(o["triggerid"]))] = hid
+                            break
+            except Exception:
+                pass
+
+    if graph_ids:
+        for method in ("graph.get", "graphprototype.get"):
+            try:
+                objs = client.call(
+                    method,
+                    {"output": ["graphid"], "graphids": sorted(graph_ids), "selectHosts": ["hostid"]},
+                )
+                for o in objs or []:
+                    for h in o.get("hosts") or []:
+                        hid = str(h.get("hostid", ""))
+                        if hid in known_templateids:
+                            for rt in (6, 35):
+                                resolved[(rt, str(o["graphid"]))] = hid
+                            break
+            except Exception:
+                pass
+
+    return resolved
+
+
+def fetch_template_audit_report(
+    client: ZabbixClient,
+    template_names_by_id: Dict[str, str],
+    changed_templateids: Set[str],
+    author_domain: str = "zabbix.local",
+    since_epoch: Optional[int] = None,
+    limit: int = 50,
+) -> Dict[str, Any]:
+    """Coleta eventos de auditoria ligados a templates (incluindo itens/triggers/graphs filhos)."""
+    known_tids = set(template_names_by_id.keys())
+    params: Dict[str, Any] = {
+        "output": [
+            "auditid",
+            "userid",
+            "username",
+            "clock",
+            "ip",
+            "action",
+            "resourcetype",
+            "resourceid",
+            "resourcename",
+            "details",
+        ],
+        "filter": {
+            "resourcetype": list(TEMPLATE_AUDIT_RESOURCE_TYPES.keys()),
+            "action": [0, 1, 2],
+        },
+        "sortfield": "clock",
+        "sortorder": "DESC",
+        "limit": limit,
+    }
+    if since_epoch is not None and since_epoch > 0:
+        params["time_from"] = int(since_epoch)
+
+    try:
+        rows = client.call("auditlog.get", params) or []
+    except Exception as exc:
+        return {"error": str(exc), "primary_author": None, "events": []}
+
+    # Primeiro passo: tentar mapear templateid via resourceid/details
+    unresolved_rows: List[Dict[str, Any]] = []
+    prelim_tid: Dict[str, Optional[str]] = {}
+    for r in rows:
+        aid = str(r.get("auditid", ""))
+        rtype = int(r.get("resourcetype", -1))
+        rid = str(r.get("resourceid", ""))
+        tid: Optional[str] = None
+        if rtype == 30 and rid in known_tids:
+            tid = rid
+        else:
+            tid = extract_templateid_from_details(r.get("details"), known_tids)
+        prelim_tid[aid] = tid
+        if tid is None and rtype in (6, 13, 15, 35, 36, 37):
+            unresolved_rows.append(r)
+
+    parent_map = resolve_parent_templates(client, unresolved_rows, known_tids) if unresolved_rows else {}
+    user_profiles = resolve_user_profiles(client, {str(r.get("userid", "")) for r in rows})
+
+    all_events: List[Dict[str, Any]] = []
+    for r in rows:
+        aid = str(r.get("auditid", ""))
+        rtype = int(r.get("resourcetype", -1))
+        rid = str(r.get("resourceid", ""))
+        tid = prelim_tid.get(aid) or parent_map.get((rtype, rid))
+
+        # Ignora itens/triggers/graphs que claramente pertencem a Hosts comuns (não templates)
+        if rtype != 30 and tid is None:
+            # Se details tinha um hostid explícito fora de known_tids, é um Host comum -> descarta
+            raw_det = r.get("details") or ""
+            if ".hostid" in str(raw_det):
+                continue
+
+        clock = int(r.get("clock", 0))
+        ts_human, ts_iso = format_epoch_local(clock) if clock > 0 else ("", "")
+        uid = str(r.get("userid", ""))
+        uname = str(r.get("username", "") or "unknown").strip()
+        prof = user_profiles.get(uid, {})
+        full_name = prof.get("full_name", "").strip()
+        if full_name and full_name.lower() != uname.lower():
+            git_author_name = f"{full_name} ({uname})"
+        else:
+            git_author_name = uname
+
+        email = f"{sanitize_email_local(uname)}@{author_domain}"
+        all_events.append(
+            {
+                "auditid": aid,
+                "clock": clock,
+                "timestamp_human": ts_human,
+                "timestamp_iso": ts_iso,
+                "userid": uid,
+                "username": uname,
+                "full_name": full_name or uname,
+                "git_author_name": git_author_name,
+                "git_author_email": email,
+                "ip": str(r.get("ip", "") or "-"),
+                "action": AUDIT_ACTION_MAP.get(str(r.get("action")), str(r.get("action"))),
+                "resource_type": TEMPLATE_AUDIT_RESOURCE_TYPES.get(rtype, f"Type({rtype})"),
+                "resource_id": rid,
+                "resource_name": str(r.get("resourcename", "")),
+                "template_id": tid or "",
+                "template_name": template_names_by_id.get(tid, "") if tid else "",
+            }
+        )
+
+    # Prioriza eventos diretamente correlacionados aos templates alterados nesta execução
+    if changed_templateids:
+        matched = [e for e in all_events if e["template_id"] in changed_templateids]
+        selected = matched if matched else all_events[:15]
+    else:
+        selected = all_events[:15]
+
+    primary_author: Optional[Dict[str, str]] = None
+    if selected:
+        top = selected[0]
+        primary_author = {
+            "username": top["username"],
+            "full_name": top["full_name"],
+            "git_author_name": top["git_author_name"],
+            "git_author_email": top["git_author_email"],
+            "git_author_date": top["timestamp_iso"],
+            "timestamp_human": top["timestamp_human"],
+            "ip": top["ip"],
+            "action": top["action"],
+            "resource_type": top["resource_type"],
+            "resource_name": top["resource_name"],
+            "template_name": top["template_name"],
+        }
+
+    return {
+        "primary_author": primary_author,
+        "events": selected[:15],
+    }
 
 
 def build_templates_readme(
@@ -196,7 +469,7 @@ def build_templates_readme(
             "```bash",
             'export ZABBIX_MASTER_URL="http://127.0.0.1:8080/api_jsonrpc.php"',
             'export ZABBIX_MASTER_TOKEN="seu_token_api"',
-            "python3 scripts/export_from_master.py --clean",
+            "python3 scripts/export_from_master.py --clean --show-audit",
             "git status",
             "```",
             "",
@@ -224,20 +497,38 @@ def main() -> int:
     parser.add_argument("--workers", type=int, default=8, help="Threads concorrentes de exportação (padrão: 8)")
     parser.add_argument("--insecure", action="store_true", help="Desabilita verificação de certificado TLS")
     parser.add_argument("--clean", action="store_true", help="Remove arquivos .yaml obsoletos que não existem mais no Master")
-    parser.add_argument("--show-audit", action="store_true", help="Exibe últimas alterações de templates no Audit Log")
+    parser.add_argument("--show-audit", action="store_true", help="Exibe alterações recentes de templates no Audit Log")
+    parser.add_argument("--audit-since", type=int, default=None, help="Unix epoch inicial para filtrar o Audit Log")
+    parser.add_argument("--audit-json", default=None, help="Grava relatório estruturado de auditoria em arquivo JSON")
+    parser.add_argument(
+        "--author-domain",
+        default=None,
+        help="Domínio do e-mail sintético do autor Git (padrão: env ZABBIX_AUTHOR_DOMAIN ou zabbix.local)",
+    )
     args = parser.parse_args()
 
     env_vals: Dict[str, str] = {}
     if args.env_file:
         env_vals = load_env_file(Path(args.env_file))
 
-    url = args.url or os.environ.get("ZABBIX_MASTER_URL") or env_vals.get("ZABBIX_MASTER_URL") or "http://127.0.0.1:8080/api_jsonrpc.php"
+    url = (
+        args.url
+        or os.environ.get("ZABBIX_MASTER_URL")
+        or env_vals.get("ZABBIX_MASTER_URL")
+        or "http://127.0.0.1:8080/api_jsonrpc.php"
+    )
     token = (
         args.token
         or os.environ.get("ZABBIX_MASTER_TOKEN")
         or os.environ.get("ZABBIX_API_TOKEN")
         or env_vals.get("ZABBIX_MASTER_TOKEN")
         or env_vals.get("ZABBIX_API_TOKEN")
+    )
+    author_domain = (
+        args.author_domain
+        or os.environ.get("ZABBIX_AUTHOR_DOMAIN")
+        or env_vals.get("ZABBIX_AUTHOR_DOMAIN")
+        or "zabbix.local"
     )
     if not token:
         print("ERRO: Defina ZABBIX_MASTER_TOKEN (ou passe --token / --env-file).", file=sys.stderr)
@@ -258,8 +549,8 @@ def main() -> int:
         print("ERRO: Resposta inesperada de template.get.", file=sys.stderr)
         return 1
 
-    # Ordenação determinística por nome e templateid
     templates.sort(key=lambda t: (t.get("name") or t.get("host") or "", int(t["templateid"])))
+    template_names_by_id = {str(t["templateid"]): str(t.get("name") or t.get("host") or "") for t in templates}
     print(f"[Zabbix GitOps] Encontrados {len(templates)} templates. Exportando com {args.workers} workers...")
 
     out_root = Path(args.output_dir).resolve()
@@ -270,7 +561,6 @@ def main() -> int:
     if not gitkeep.exists():
         gitkeep.write_text("", encoding="utf-8")
 
-    # Resolve caminhos únicos antes da exportação concorrente
     used_paths: Dict[str, int] = defaultdict(int)
     plan: List[Tuple[Dict[str, Any], str, str, Path, str]] = []
     for tpl in templates:
@@ -320,6 +610,7 @@ def main() -> int:
         }
 
     catalog_entries: List[Dict[str, Any]] = []
+    changed_templateids: Set[str] = set()
     written_count = 0
     errors: List[str] = []
 
@@ -330,6 +621,7 @@ def main() -> int:
                 entry = fut.result()
                 if entry.pop("_changed"):
                     written_count += 1
+                    changed_templateids.add(entry["templateid"])
                 catalog_entries.append(entry)
             except Exception as exc:
                 tpl_name = future_map[fut][0].get("name", "?")
@@ -343,7 +635,6 @@ def main() -> int:
 
     catalog_entries.sort(key=lambda e: e["path"])
 
-    # Remove arquivos obsoletos se --clean estiver ativo
     removed_count = 0
     if args.clean:
         expected_abs = {(out_root.parent / e["path"]).resolve() for e in catalog_entries}
@@ -352,7 +643,6 @@ def main() -> int:
                 existing_yaml.unlink()
                 removed_count += 1
 
-    # Agrupa contagem por pasta para README.md
     group_counts: Dict[str, Tuple[str, int]] = {}
     for entry in catalog_entries:
         folder = entry["folder"]
@@ -382,12 +672,35 @@ def main() -> int:
         f"({written_count} criados/atualizados, {removed_count} removidos)."
     )
 
-    if args.show_audit:
-        recent = fetch_recent_template_authors(client, limit=10)
-        if recent:
-            print("[Zabbix GitOps] Últimas alterações de templates (Audit Log):")
-            for row in recent:
-                print(f"  - [{row['action']}] {row['template']} (por: {row['username']})")
+    if args.show_audit or args.audit_json:
+        since = args.audit_since if args.audit_since is not None else int(time.time()) - 86400
+        audit_report = fetch_template_audit_report(
+            client=client,
+            template_names_by_id=template_names_by_id,
+            changed_templateids=changed_templateids,
+            author_domain=author_domain,
+            since_epoch=since,
+        )
+        if args.audit_json:
+            audit_path = Path(args.audit_json)
+            audit_path.parent.mkdir(parents=True, exist_ok=True)
+            audit_path.write_text(
+                json.dumps(audit_report, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+        if args.show_audit:
+            events = audit_report.get("events") or []
+            if events:
+                print("[Zabbix GitOps] Auditoria de templates (Audit Log):")
+                for ev in events:
+                    tpl_part = f" -> Template: {ev['template_name']}" if ev["template_name"] else ""
+                    print(
+                        f"  - {ev['timestamp_human']} | Usuário: {ev['git_author_name']} | "
+                        f"IP: {ev['ip']} | {ev['action']} [{ev['resource_type']}] "
+                        f"\"{ev['resource_name']}\"{tpl_part}"
+                    )
+            else:
+                print("[Zabbix GitOps] Nenhum evento de alteração de template encontrado na janela do Audit Log.")
 
     return 0
 

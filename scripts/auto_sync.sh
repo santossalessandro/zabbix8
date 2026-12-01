@@ -6,16 +6,20 @@
 #   1. Garante execução exclusiva via flock (sem sobreposição).
 #   2. Exporta templates do Zabbix Master (sem timestamp volátil).
 #   3. Se não houver mudança real em templates/, encerra sem commit.
-#   4. Se houver mudança, consulta Audit Log, gera commit detalhado
-#      e faz push automático para a branch configurada (padrão: main).
+#   4. Se houver mudança, consulta o Audit Log completo do Zabbix
+#      (usuário, nome completo, data/hora exata, IP, ação e objeto),
+#      atribui o Author do commit ao usuário do Zabbix (não precisa
+#      ter conta no Git!) e faz push automático para a branch.
 #
 # Variáveis opcionais (via ambiente ou arquivo .env):
-#   ZABBIX_MASTER_URL    (padrão: http://127.0.0.1:8080/api_jsonrpc.php)
-#   ZABBIX_MASTER_TOKEN  ou ZABBIX_API_TOKEN
-#   ZABBIX_ENV_FILE      (caminho explícito para o .env)
-#   SYNC_BRANCH          (padrão: main; use sync/zabbix-master para fluxo via PR)
-#   SYNC_CLEAN           (padrão: true -> remove YAMLs de templates excluídos)
-#   SYNC_PUSH            (padrão: true -> false para testar sem git push)
+#   ZABBIX_MASTER_URL       (padrão: http://127.0.0.1:8080/api_jsonrpc.php)
+#   ZABBIX_MASTER_TOKEN     ou ZABBIX_API_TOKEN
+#   ZABBIX_ENV_FILE         (caminho explícito para o .env)
+#   ZABBIX_AUTHOR_DOMAIN    (padrão: zabbix.local -> usuario@zabbix.local)
+#   SYNC_USE_ZABBIX_AUTHOR  (padrão: true -> usa usuário do Zabbix como Git Author)
+#   SYNC_BRANCH             (padrão: main; use sync/zabbix-master para fluxo via PR)
+#   SYNC_CLEAN              (padrão: true -> remove YAMLs de templates excluídos)
+#   SYNC_PUSH               (padrão: true -> false para testar sem git push)
 # ============================================================
 
 set -euo pipefail
@@ -27,11 +31,14 @@ REPO_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 LOG_DIR="${REPO_DIR}/logs"
 LOG_FILE="${LOG_DIR}/auto_sync.log"
 LOCK_FILE="${LOG_DIR}/.auto_sync.lock"
+AUDIT_JSON="${LOG_DIR}/.last_audit.json"
 
 ENV_FILE="${ZABBIX_ENV_FILE:-}"
 SYNC_BRANCH="${SYNC_BRANCH:-main}"
 SYNC_CLEAN="${SYNC_CLEAN:-true}"
 SYNC_PUSH="${SYNC_PUSH:-true}"
+SYNC_USE_ZABBIX_AUTHOR="${SYNC_USE_ZABBIX_AUTHOR:-true}"
+ZABBIX_AUTHOR_DOMAIN="${ZABBIX_AUTHOR_DOMAIN:-zabbix.local}"
 ZABBIX_MASTER_URL="${ZABBIX_MASTER_URL:-http://127.0.0.1:8080/api_jsonrpc.php}"
 DRY_RUN="false"
 
@@ -49,6 +56,10 @@ while [[ $# -gt 0 ]]; do
             ZABBIX_MASTER_URL="$2"
             shift 2
             ;;
+        --author-domain)
+            ZABBIX_AUTHOR_DOMAIN="$2"
+            shift 2
+            ;;
         --no-push)
             SYNC_PUSH="false"
             shift
@@ -59,7 +70,7 @@ while [[ $# -gt 0 ]]; do
             shift
             ;;
         -h|--help)
-            sed -n '2,23p' "$0"
+            sed -n '2,25p' "$0"
             exit 0
             ;;
         *)
@@ -98,16 +109,14 @@ if [[ -z "${ENV_FILE}" ]]; then
     fi
 fi
 
-# Carrega ZABBIX_MASTER_URL / SYNC_BRANCH do .env se presentes (sem expor tokens em log)
+# Carrega opções não-sensíveis do .env se presentes (sem expor tokens em log)
 if [[ -n "${ENV_FILE}" && -f "${ENV_FILE}" ]]; then
-    env_url="$(grep -E '^ZABBIX_MASTER_URL=' "${ENV_FILE}" | tail -n1 | cut -d= -f2- | tr -d "\"'\r" || true)"
-    if [[ -n "${env_url}" ]]; then
-        ZABBIX_MASTER_URL="${env_url}"
-    fi
-    env_branch="$(grep -E '^SYNC_BRANCH=' "${ENV_FILE}" | tail -n1 | cut -d= -f2- | tr -d "\"'\r" || true)"
-    if [[ -n "${env_branch}" ]]; then
-        SYNC_BRANCH="${env_branch}"
-    fi
+    for var_name in ZABBIX_MASTER_URL SYNC_BRANCH ZABBIX_AUTHOR_DOMAIN SYNC_USE_ZABBIX_AUTHOR; do
+        env_val="$(grep -E "^${var_name}=" "${ENV_FILE}" | tail -n1 | cut -d= -f2- | tr -d "\"'\r" || true)"
+        if [[ -n "${env_val}" ]]; then
+            printf -v "${var_name}" '%s' "${env_val}"
+        fi
+    done
 fi
 
 cd "${REPO_DIR}"
@@ -131,11 +140,24 @@ if [[ -z "$(git status --porcelain)" ]]; then
     fi
 fi
 
-# Executa exportação do Zabbix Master
+# Janela de auditoria: desde o último commit em templates/ (com folga de 120s)
+LAST_TPL_COMMIT_EPOCH="$(git log -1 --format=%ct -- templates/ 2>/dev/null || echo 0)"
+if [[ "${LAST_TPL_COMMIT_EPOCH}" =~ ^[0-9]+$ ]] && [[ "${LAST_TPL_COMMIT_EPOCH}" -gt 120 ]]; then
+    AUDIT_SINCE="$((LAST_TPL_COMMIT_EPOCH - 120))"
+else
+    AUDIT_SINCE="$(( $(date +%s) - 3600 ))"
+fi
+
+rm -f "${AUDIT_JSON}"
+
+# Executa exportação do Zabbix Master + coleta de auditoria estruturada
 EXPORT_ARGS=(
     "scripts/export_from_master.py"
     "--url" "${ZABBIX_MASTER_URL}"
     "--show-audit"
+    "--audit-since" "${AUDIT_SINCE}"
+    "--audit-json" "${AUDIT_JSON}"
+    "--author-domain" "${ZABBIX_AUTHOR_DOMAIN}"
 )
 if [[ -n "${ENV_FILE}" && -f "${ENV_FILE}" ]]; then
     EXPORT_ARGS+=("--env-file" "${ENV_FILE}")
@@ -159,35 +181,97 @@ fi
 
 CHANGED_YAML_COUNT="$(printf '%s\n' "${CHANGED_STATUS}" | grep -cE '\.yaml$' || true)"
 CHANGED_LIST="$(printf '%s\n' "${CHANGED_STATUS}" | head -n 25)"
-AUDIT_LINES="$(printf '%s\n' "${EXPORT_OUTPUT}" | grep -E '^  - \[' | head -n 10 || true)"
 
-log "Alterações detectadas em templates/ (${CHANGED_YAML_COUNT} arquivo(s) .yaml)."
+# Extrai autor principal e bloco formatado de auditoria a partir do JSON
+AUDIT_META_FILE="${LOG_DIR}/.commit_meta.env"
+AUDIT_BODY_FILE="${LOG_DIR}/.commit_audit.txt"
+python3 - "${AUDIT_JSON}" "${AUDIT_META_FILE}" "${AUDIT_BODY_FILE}" <<'PY'
+import json, pathlib, shlex, sys
+
+src, meta_out, body_out = map(pathlib.Path, sys.argv[1:4])
+data = json.loads(src.read_text(encoding="utf-8")) if src.is_file() else {}
+primary = data.get("primary_author") or {}
+events = data.get("events") or []
+
+meta_lines = [
+    f"ZBX_AUTHOR_NAME={shlex.quote(str(primary.get('git_author_name', '')))}",
+    f"ZBX_AUTHOR_EMAIL={shlex.quote(str(primary.get('git_author_email', '')))}",
+    f"ZBX_AUTHOR_DATE={shlex.quote(str(primary.get('git_author_date', '')))}",
+    f"ZBX_USERNAME={shlex.quote(str(primary.get('username', '')))}",
+    f"ZBX_TIMESTAMP={shlex.quote(str(primary.get('timestamp_human', '')))}",
+]
+meta_out.write_text("\n".join(meta_lines) + "\n", encoding="utf-8")
+
+body_lines = []
+for ev in events[:12]:
+    tpl = f" -> Template: {ev['template_name']}" if ev.get("template_name") else ""
+    body_lines.append(
+        f"- {ev.get('timestamp_human', '')} | Usuário: {ev.get('git_author_name', 'unknown')} | "
+        f"IP: {ev.get('ip', '-')} | {ev.get('action', '')} [{ev.get('resource_type', '')}] "
+        f"\"{ev.get('resource_name', '')}\"{tpl}"
+    )
+body_out.write_text("\n".join(body_lines), encoding="utf-8")
+PY
+
+# shellcheck disable=SC1090
+source "${AUDIT_META_FILE}"
+AUDIT_BLOCK="$(cat "${AUDIT_BODY_FILE}" 2>/dev/null || true)"
+
+log "Alterações detectadas em templates/ (${CHANGED_YAML_COUNT} arquivo(s) .yaml | Autor Zabbix: ${ZBX_USERNAME:-desconhecido})."
 
 if [[ "${DRY_RUN}" == "true" ]]; then
     log "[DRY-RUN] Commit e push ignorados. Arquivos alterados:"
     printf '%s\n' "${CHANGED_LIST}" | tee -a "${LOG_FILE}"
+    if [[ -n "${AUDIT_BLOCK}" ]]; then
+        log "[DRY-RUN] Auditoria capturada:"
+        printf '%s\n' "${AUDIT_BLOCK}" | tee -a "${LOG_FILE}"
+    fi
     exit 0
 fi
 
-# Commit somente dos arquivos em templates/
-git add -A -- templates/
+# Monta título e corpo do commit com auditoria completa
+if [[ -n "${ZBX_USERNAME}" && -n "${ZBX_TIMESTAMP}" ]]; then
+    COMMIT_TITLE="chore(templates): sincronizar ${CHANGED_YAML_COUNT} template(s) — por ${ZBX_USERNAME} (${ZBX_TIMESTAMP})"
+elif [[ -n "${ZBX_USERNAME}" ]]; then
+    COMMIT_TITLE="chore(templates): sincronizar ${CHANGED_YAML_COUNT} template(s) — por ${ZBX_USERNAME}"
+else
+    COMMIT_TITLE="chore(templates): sincronizar ${CHANGED_YAML_COUNT} template(s) do Zabbix 8.0 Master"
+fi
 
-COMMIT_TITLE="chore(templates): sincronizar ${CHANGED_YAML_COUNT} template(s) do Zabbix 8.0 Master"
-COMMIT_BODY="Sincronização automática executada por scripts/auto_sync.sh.
+COMMIT_BODY="Sincronização automática executada por scripts/auto_sync.sh."
+if [[ -n "${AUDIT_BLOCK}" ]]; then
+    COMMIT_BODY="${COMMIT_BODY}
+
+Auditoria Zabbix 8.0 (quem alterou, data/hora exata, IP e recurso):
+${AUDIT_BLOCK}"
+fi
+
+COMMIT_BODY="${COMMIT_BODY}
 
 Arquivos alterados em templates/:
 ${CHANGED_LIST}"
 
-if [[ -n "${AUDIT_LINES}" ]]; then
-    COMMIT_BODY="${COMMIT_BODY}
+git add -A -- templates/
 
-Últimas alterações registradas no Audit Log do Zabbix:
-${AUDIT_LINES}"
+# Usa o usuário real do Zabbix como Git Author (sem exigir conta cadastrada no Git!)
+# enquanto o Committer permanece a conta configurada no repositório/servidor.
+if [[ "${SYNC_USE_ZABBIX_AUTHOR}" == "true" && -n "${ZBX_AUTHOR_NAME}" && -n "${ZBX_AUTHOR_EMAIL}" ]]; then
+    if [[ -n "${ZBX_AUTHOR_DATE}" ]]; then
+        GIT_AUTHOR_NAME="${ZBX_AUTHOR_NAME}" \
+        GIT_AUTHOR_EMAIL="${ZBX_AUTHOR_EMAIL}" \
+        GIT_AUTHOR_DATE="${ZBX_AUTHOR_DATE}" \
+            git commit -m "${COMMIT_TITLE}" -m "${COMMIT_BODY}" >> "${LOG_FILE}" 2>&1
+    else
+        GIT_AUTHOR_NAME="${ZBX_AUTHOR_NAME}" \
+        GIT_AUTHOR_EMAIL="${ZBX_AUTHOR_EMAIL}" \
+            git commit -m "${COMMIT_TITLE}" -m "${COMMIT_BODY}" >> "${LOG_FILE}" 2>&1
+    fi
+else
+    git commit -m "${COMMIT_TITLE}" -m "${COMMIT_BODY}" >> "${LOG_FILE}" 2>&1
 fi
 
-git commit -m "${COMMIT_TITLE}" -m "${COMMIT_BODY}" >> "${LOG_FILE}" 2>&1
 NEW_SHA="$(git rev-parse --short HEAD)"
-log "Commit criado: ${NEW_SHA} (${COMMIT_TITLE})"
+log "Commit criado: ${NEW_SHA} (${COMMIT_TITLE} | Author: ${ZBX_AUTHOR_NAME:-git-default} <${ZBX_AUTHOR_EMAIL:-git-default}>)"
 
 if [[ "${SYNC_PUSH}" == "true" ]]; then
     if git push -u origin "${SYNC_BRANCH}" >> "${LOG_FILE}" 2>&1; then

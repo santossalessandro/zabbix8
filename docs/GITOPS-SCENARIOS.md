@@ -38,7 +38,10 @@ flowchart LR
 1. **Proteção contra concorrência (`flock`):** evita duas execuções simultâneas caso uma exportação demore mais que o intervalo do cron.
 2. **Exportação limpa:** chama [`scripts/export_from_master.py`](../scripts/export_from_master.py) removendo a linha volátil `date:` do YAML.
 3. **Commit inteligente:** só cria commit se `git status --porcelain templates/` indicar mudança real.
-4. **Rastreabilidade:** inclui na mensagem de commit a lista de arquivos alterados e as últimas entradas do **Audit Log** (`resourcetype=30`) do Zabbix.
+4. **Rastreabilidade completa (Audit Log → Git Author):** consulta todos os tipos ligados a templates (`Template`, `Item`, `Trigger`, `Graph`, `Discovery`, `Protótipos`, `Web Scenario`, `Dashboard`, `Value Map`) + `user.get`, preenchendo:
+   - **Author do commit Git:** `Nome Sobrenome (usuario) <usuario@zabbix.local>` com a **data/hora exata** da edição no Zabbix (`GIT_AUTHOR_DATE`). **O usuário do Zabbix não precisa ter conta cadastrada no Git/GitHub** — quem autentica o push é o *Committer* (conta de serviço).
+   - **Título e corpo do commit:** usuário, nome completo, data/hora exata, IP de origem, ação (`CREATE`/`UPDATE`/`DELETE`), recurso e template alterado.
+   - *(Dica corporativa: para identificar cada analista individualmente, cada membro deve usar sua conta nominal no Zabbix em vez da conta `Admin` compartilhada. Se quiser vincular avatares ao Git corporativo, basta configurar `ZABBIX_AUTHOR_DOMAIN=suaempresa.com.br` no `.env`.)*
 5. **Rotação de log:** grava em `logs/auto_sync.log` (ignorado no `.gitignore`) com rotação automática acima de 5 MB.
 
 ### Passo a passo de ativação (Cenário 1)

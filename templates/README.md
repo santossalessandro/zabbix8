@@ -27,7 +27,7 @@ Catálogo versionado em cascata exportado diretamente da instância **Zabbix 8.0
 ```bash
 export ZABBIX_MASTER_URL="http://127.0.0.1:8080/api_jsonrpc.php"
 export ZABBIX_MASTER_TOKEN="seu_token_api"
-python3 scripts/export_from_master.py --clean
+python3 scripts/export_from_master.py --clean --show-audit
 git status
 ```
 

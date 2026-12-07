@@ -199,6 +199,7 @@ zabbix_export:
           name: 'Get devices'
           type: HTTP_AGENT
           key: acronis.cpc.devices.get
+          delay: 99m
           history: '0'
           value_type: TEXT
           description: 'Fetches all devices.'

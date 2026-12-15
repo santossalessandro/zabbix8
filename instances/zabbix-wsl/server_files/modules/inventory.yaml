@@ -2057,44 +2057,44 @@
   files_count: 38
   files:
     - file: DATABASE_SECURITY.md
-      size: 10056
-      sha256: 5dcace7c9c43cea11bb098bda51155f2ad96068c7b05d54d0520342319c77b40
+      size: 10701
+      sha256: 65cc3a3e9b7f1102b3195248bb44eceb42f46a06343ca811b5556af15f9d9095
     - file: Module.php
       size: 1625
       sha256: f44b8fcc350658db921c0eeb56dab3384c1098cb13e1bfd31905fffcdb759859
     - file: README.md
-      size: 18800
-      sha256: 939e215b5759c510af78e11c95d1266779490978602d7d750c5f408f5b39d8f7
+      size: 19780
+      sha256: 48b25eaac9b5568fb3702aac1c6026d6cc71532185b8df10aa5838e2e0e1a4cc
     - file: actions/AccessControlHelper.php
-      size: 6388
-      sha256: 794bb2787042e1864f2e0d62d2bbd949cbca89b3ae10972daa579fec2bfdc241
+      size: 19439
+      sha256: 45233cacc7401b54cab6a36d14d69d145e4dfd55022ce946d4266e1a47db04a7
     - file: actions/AutoSyncTickAction.php
-      size: 5367
-      sha256: b7e0efa02fb345ec02c6298a56f54e11b848fa961096dcac77abf6b13285459c
+      size: 5486
+      sha256: ba67f26d0ee7bb4c9e9588822a0cafbf751ed8f96d201e8095b36b8b1355d7b5
     - file: actions/BaseJsonAction.php
-      size: 19627
-      sha256: c9fc1897aa494138b67c3e02dca5295125200fa1f11d10a9df5c3a198fd5180a
+      size: 19628
+      sha256: b2fb32050f2db29dafdc2ab363dcdb68117c2fccd0732f23f9e6374e2cd7aa7f
     - file: actions/CommitDetailAction.php
       size: 1399
       sha256: cab1fc98371fd9678e4244450a99d27d64282c06aa29627b90676ef563396a28
     - file: actions/CommitViewAction.php
-      size: 2201
-      sha256: 307fb4a99c1d123ea7c14dd4d7ed130c5651d0e7e105b4dfdec716d2a5d65665
+      size: 2321
+      sha256: ee1f0e1fa64047554d1dd52db66582cb5d5119cb94eee93354642319c0aba7ed
     - file: actions/CommitsListAction.php
       size: 2198
       sha256: 7c3e5b5c6250c82f0495d1c072b4bc662296a9b248f87cf8566af28fcab084c8
     - file: actions/DashboardAction.php
-      size: 1676
-      sha256: e3e25f7aed8923bb29f73af502b8f55260e3c4d052defb06d64ff52c02a77954
+      size: 1780
+      sha256: 96b20dfbabb6d5396f65d4370682527592eda5f4f4f98496a7157120bbd15e2b
     - file: actions/DbSetupAction.php
-      size: 5217
-      sha256: bace2b06ba8a1af8362169ccf9791a0c3379fd1f5c80f9f2ae80dcb1a1c712d3
+      size: 7113
+      sha256: aa62ab8a1b001ae9a0da8e7550da6228aaeeba9748739487a335ee1d3faaf704
     - file: actions/GitConnector.php
-      size: 85891
-      sha256: bbbfdf7778360dfd03584d1406eae2606759a97835709c78d2cb931723b52965
+      size: 92524
+      sha256: 1cf89d67d039f11bd0cc2224e0ad6e784c51a740bd95fbe82724af2c7dac486f
     - file: actions/GitOpsDb.php
-      size: 77496
-      sha256: 98257528b00a6107befcb8c4f49d158e46b7703c9d235376f5cdf38356914330
+      size: 98740
+      sha256: 669f4aaabfd069f20e2ff5ab208f7e483116c5173007d927e0c68f09992ad9d2
     - file: actions/InfraScanAction.php
       size: 1513
       sha256: 2a600ff51ea9c69e1387537f2ec5cf2bebe16da2e869e210345f527250246efa
@@ -2117,17 +2117,17 @@
       size: 2356
       sha256: 7b17cad5471e9392438bbf365b363e4fd4ace1b5e2ff721c190853c360972353
     - file: actions/RollbackAction.php
-      size: 9116
-      sha256: fcdb94e56685a1dcd4f7cdb0af41cfc813000411afa0861c1524e25fbb399618
+      size: 9175
+      sha256: f1c5df02c515f5cb972458bc5da83224b96b6cad72b6dea22d7a14f3407d80b3
     - file: actions/SettingsAction.php
-      size: 2197
-      sha256: a9904fa07464a597346cd6007f834d68616e967a44bf305a4e6205fdeb972ee9
+      size: 2697
+      sha256: 5542f58d5bfa36963f7175bd6fd3e146eb7ea294632efbcbc7171118617f0732
     - file: actions/SettingsSaveAction.php
-      size: 3503
-      sha256: 1119d824775b630200d1054970ded1fbd6250bb8bed4919a5c73e367760f4407
+      size: 7188
+      sha256: 6e22d3f5a4dca22bdbbe667f8dea03540907f65d6eeff339a037d5e380b79d65
     - file: actions/SshGitConnector.php
-      size: 28280
-      sha256: 6017e4d5420b36aef2c11f4be704587bc3670c95c759db3c6572a7382b393e76
+      size: 29816
+      sha256: c2888e81e18a0529b72c11265db44ae2dd152b0508681df3aae93112695599f2
     - file: actions/SshKeyAction.php
       size: 2175
       sha256: b2b4a46955f794b7744d83dfb5d4f088e7dbbea770ae7cb42438fd795418357a
@@ -2138,8 +2138,8 @@
       size: 2206
       sha256: 1089107718afab782e0f74c7b3e06048e112ee3317e3a4182c76110190a0bd72
     - file: actions/ZabbixExporter.php
-      size: 48805
-      sha256: 244a13e99b161c8d814e0e3209abf6d50441f0dfbf8128e7198df8a5a981295b
+      size: 50163
+      sha256: decb5492df2117e1722cbb795c7905533ced02bef16a27b6e0537af3021d9805
     - file: assets/css/gitops.css
       size: 18373
       sha256: ffc02cc6e39c9dc7b37505e95e5d9325220a50ff79fbd1d9631dd57038a105b1
@@ -2162,14 +2162,14 @@
       size: 2823
       sha256: 6eb5fd110add7ae19bce5b255069b48c455f08f6bb293a7d5837b33634deb27c
     - file: views/gitops.commit.view.php
-      size: 26023
-      sha256: 4a6e5a73d052dd625446d784f63a6fee43ab3c63db980998f6164a17b97ae4da
+      size: 36706
+      sha256: 204367c7794798c9305e18c03a40c39a2d37b1a3717b937d3f50244fec93fd7c
     - file: views/gitops.dashboard.php
       size: 22098
       sha256: 3228a0a0836aec5506b50a5676616cb428f7aa752b7f1ffc49b85fc0247ff0d1
     - file: views/gitops.settings.php
-      size: 89379
-      sha256: 9b42e2c62e67707bc5eaebe27b7f56cdb4ad89abb61c0e153927830dc011fc9f
+      size: 108969
+      sha256: 5b7ea0eb7ce539059a5b9f1f38785d23025c68e889de1722e17eecb37715adc1
 - directory: MultiItemValues
   manifest:
     id: multiitemvalues

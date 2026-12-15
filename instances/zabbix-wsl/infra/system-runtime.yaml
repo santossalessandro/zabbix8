@@ -1,0 +1,69 @@
+# Ambiente do Servidor Local (SO, Kernel, CPU, RAM, Disco, PHP & Web Server)
+hostname: 067c4b4ddf09
+running_in_docker: true
+os:
+  name: Alpine Linux
+  id: alpine
+  version_id: 3.24.4
+  pretty_name: Alpine Linux v3.24
+kernel: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+cpu:
+  cores: 8
+  model: 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+memory_total_mb: 7798
+disks_capacity:
+  '/':
+    total_gb: 1006.9
+  '/usr/share/zabbix/modules':
+    total_gb: 1006.9
+  '/var/log/frontend':
+    total_gb: 1006.9
+web_server: nginx/1.30.7
+php:
+  version: 8.5.13
+  sapi: fpm-fcgi
+  directives:
+    display_errors: 'Off'
+    expose_php: 'on'
+    session_cookie_httponly: ''
+    session_cookie_secure: '0'
+    memory_limit: 128M
+    max_execution_time: '180'
+    upload_max_filesize: 2M
+    post_max_size: 16M
+    date_timezone: Europe/Riga
+  extensions:
+    - Core
+    - Reflection
+    - SPL
+    - SimpleXML
+    - Zend OPcache
+    - bcmath
+    - cgi-fcgi
+    - ctype
+    - curl
+    - date
+    - dom
+    - fileinfo
+    - filter
+    - gd
+    - gettext
+    - hash
+    - json
+    - ldap
+    - lexbor
+    - libxml
+    - mbstring
+    - openssl
+    - pcre
+    - pgsql
+    - random
+    - readline
+    - session
+    - sockets
+    - sqlite3
+    - standard
+    - uri
+    - xmlreader
+    - xmlwriter
+    - zlib

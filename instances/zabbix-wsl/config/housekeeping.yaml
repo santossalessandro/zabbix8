@@ -1,0 +1,22 @@
+# Política de Housekeeping
+hk_audit: 31d
+hk_audit_mode: '1'
+hk_events_autoreg: 1d
+hk_events_discovery: 1d
+hk_events_internal: 1d
+hk_events_mode: '1'
+hk_events_service: 1d
+hk_events_trigger: 365d
+hk_history: 31d
+hk_history_mode: '1'
+hk_services: 365d
+hk_services_mode: '1'
+hk_sessions: 31d
+hk_sessions_mode: '1'
+hk_trends: 365d
+hk_trends_mode: '1'
+db_extension: timescaledb
+hk_history_global: '1'
+hk_trends_global: '1'
+compression_status: '1'
+compress_older: 7d

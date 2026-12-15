@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2.0,
+  "id": "sla",
+  "name": "SLA",
+  "version": "1.0",
+  "namespace": "SLA",
+  "description": "Módulo para visualização de SLAs com interface moderna de cards e detecção de problemas que afetam os indicadores",
+  "author": "PROCERGS",
+  "actions": {
+    "sla.view": {
+      "class": "SlaView",
+      "view": "sla.view"
+    },
+    "sla.report": {
+      "class": "SlaReport",
+      "view": "sla.report"
+    },
+    "sla.history": {
+      "class": "SlaHistory"
+    },
+    "sla.history.report": {
+      "class": "SlaHistoryReport",
+      "view": "sla.history.report"
+    },
+    "sla.checkhousekeeping": {
+      "class": "CheckHousekeeping"
+    }
+  },
+  "assets": {}
+}

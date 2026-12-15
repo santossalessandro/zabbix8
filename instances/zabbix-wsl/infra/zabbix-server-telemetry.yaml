@@ -1,0 +1,12 @@
+# Telemetria Estrutural do Servidor Zabbix
+host: Zabbix server
+interfaces:
+  - ip: 127.0.0.1
+    dns: ''
+    port: '10050'
+    type: '1'
+specs:
+  - key: zabbix[version]
+    name: Version
+    value: 8.0.0
+    units: ''

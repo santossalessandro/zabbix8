@@ -1,0 +1,20 @@
+{
+    "manifest_version": 2.0,
+    "id": "centrooperacoes",
+    "name": "Centro de Operações",
+    "version": "1.0",
+    "description": "Exibe o portal do centro de operações.",
+    "author": "Alexandre com base no módulo GrafanaConect",
+    "namespace": "CentroOperacoes",
+    "actions": {
+        "centrooperacoes.view": {
+            "class": "CentroOperacoesViewer",
+            "view": "centrooperacoesviewer.view"
+        }
+    },
+    "assets": {
+        "css": [
+            "centrooperacoes.css"
+        ]
+    }
+}

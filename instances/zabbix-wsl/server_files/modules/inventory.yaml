@@ -1,0 +1,2495 @@
+# Inventário SHA-256 de Módulos no Disco (24 módulo(s), 770 arquivo(s) monitorados)
+- directory: AdminTools
+  manifest:
+    id: admin.tools
+    name: Ferramentas Administrativas
+    version: 2.0.0
+    namespace: AdminTools
+  files_count: 34
+  files:
+    - file: CHANGELOG.md
+      size: 25348
+      sha256: 7773a1330e418882f271df121e2cba2bd5289e61960e2b917cc15de7f50c3a56
+    - file: Module.php
+      size: 67938
+      sha256: 8646c4fc6ea6ac5fa977fac9b046c09bceda572ccc6338fc90970800731d0b84
+    - file: README.md
+      size: 9800
+      sha256: 226bd30fbe67187090dbeee9898726cc01b393d87774fa46778b1f642ab158d2
+    - file: SECURITY_PROTOCOL.md
+      size: 5366
+      sha256: f16b1b6893276d65195b9b46159273261fc1ff025c8584973c93f015b0bff40d
+    - file: actions/ApprovalService.php
+      size: 40239
+      sha256: b0aa2e386e677e83d7ee6d160cf927769e0ae0e51477e52d01905c36de40c56b
+    - file: actions/AuditReconstructionService.php
+      size: 93766
+      sha256: e61f99c134eba95c69258fe543d7e45d152171605037d24758572cb6d7c44262
+    - file: actions/BadgeService.php
+      size: 26168
+      sha256: e88f5ae135a8e2705ae37bd5aaa6387dbf4f451dd3bbf94a300d654ffb5e43f8
+    - file: actions/DbWizardAction.php
+      size: 43339
+      sha256: b623af99eee1b110ce1a143666865e2089ad83c612ecadb0071794d6979e176b
+    - file: actions/DeleteHostsAction.php
+      size: 4323
+      sha256: 369bf09955611d42caa20556b553db484e1b5443d97e2ce4c35ca0aa02d83216
+    - file: actions/HomeAction.php
+      size: 1369
+      sha256: 0907801da7babc66a52cb60e7bbfcf5c08903131039fd27915b6f1ed97730349
+    - file: actions/HostTrashService.php
+      size: 30592
+      sha256: 9fc9c41e4a25b74da90bf38578e0f5a2e9d11ccae119b5ee58729490da10d605
+    - file: actions/ModulesDb.php
+      size: 51378
+      sha256: 9ec884e7a1b62a843a96dea0dcbe2238429c97b065f907bc6dfb0acafda44239
+    - file: actions/NotificationService.php
+      size: 10881
+      sha256: 47be3bd2aed325c2d627947e5e3c432fa2a8d7abcc7dfca1114e2e422e716bdd
+    - file: actions/PopupHostEdit.php
+      size: 35199
+      sha256: cf340350dfa8220eb4b6127b1e0a15771e56ccfd02b6cce8e2fefda78079e9a2
+    - file: actions/SettingsAction.php
+      size: 67523
+      sha256: d1580ea72a0d48c17a91e18c6c38adc7d1222989a1ecb3069be8e3a45bd796c4
+    - file: actions/SolicitationService.php
+      size: 100
+      sha256: ad160c807e605cb4a61e837730fb109f1a239a6ff5b21b82a864cb4ef5c83d42
+    - file: actions/TablePreferencesAction.php
+      size: 4978
+      sha256: 8393ee9d56bf5218a8e0b4f45637c3983bc368ddaa4dc004267e5f51542f42ed
+    - file: actions/TemplateTrashService.php
+      size: 34298
+      sha256: 0ae1d03f5daa090fa26de0f31b883640fc9e54ce7c63c9fbadda095416ad3095
+    - file: assets/admintools-table-theme.css
+      size: 74028
+      sha256: 8a3b6d55fb80f257c08e8088a907bcf7d7932816c3ab17dff138c3a707b4eb06
+    - file: assets/css/admintools-badges.css
+      size: 842
+      sha256: 7c7b06c314d72a269ad43c9e98dd07e6d7a741feb61b8f69a45eb165bf25cbc1
+    - file: assets/js/admintools-badges.js
+      size: 14802
+      sha256: 3c7e8c39a55361ef3c439d3e61f13def7f6aa17fabae41ffa6184f0def2bb93e
+    - file: assets/table-preferences.js
+      size: 73161
+      sha256: 42dd7a08d68517d654a0520beb9172154e4773371f74832e4a2726961e5a39c7
+    - file: data/zabbix_server.conf
+      size: 8385
+      sha256: 56c0bfd1862e162bdb54bdb191e914f6544b33d393e50c7bf989be54f2a9ee69
+    - file: database/schema_modules_db.sql
+      size: 10340
+      sha256: a751ef4dfb11097cf7e8987d5badcf22f372e16af1deae0b5cee3655ac386c0a
+    - file: database/schema_modules_db_mysql.sql
+      size: 12322
+      sha256: be122d2ec46aac63c1b7491e464d887580e7474220f344dcbd43ed00353b24c9
+    - file: docs/MODULES_OVERVIEW.md
+      size: 15502
+      sha256: 7539aae237cbcc8308484e7cff253168dc0ac1aaedf5001fbe4ff4e2d3185576
+    - file: docs/SECURITY_PROTOCOL_GLOBAL.md
+      size: 16601
+      sha256: af1fd2ee430ea8be3bbfcabf72703af62b82b69e4a9e94f93db30a3313319d7d
+    - file: manifest.json
+      size: 1481
+      sha256: 435ecd95b20d1c03473b722af8068c4d250c23cb2ad276aa9f8585e52540985b
+    - file: scripts/migrate_json_to_db.php
+      size: 8275
+      sha256: ec58a372677dd0ae14ae206962866bd5e0130bc72b67689bca303b0d93ee718a
+    - file: tests/module_access.php
+      size: 3134
+      sha256: 27a5e2bdf9772b3bee65c05006ec6b27c2c2620e3f3f20bff4bc643e0a736c2c
+    - file: views/admintools.home.php
+      size: 594
+      sha256: 9320586cadfb32709b171a51edb4f2f891de34b69f003a322ea853d1c4964c5f
+    - file: views/admintools.host.edit.php
+      size: 7685
+      sha256: d338480dfee0aaae1d5f86d76339ef0f7d2e1bfe44ed2474aff4a2c7eb33e436
+    - file: views/admintools.settings.php
+      size: 185333
+      sha256: 962af434c460399adb7cac0565a674c302f22e6c8fb52760e826096250c2d760
+    - file: views/js/host.edit.js.php
+      size: 19018
+      sha256: 0d825078f7da828cb7a4801bbe838f6151f49cb24d41addfeca18df723f93b13
+- directory: AdminToolsAudit
+  manifest:
+    id: admin.tools.audit
+    name: Ferramentas Administrativas - Auditoria
+    version: 2.0.0
+    namespace: AdminToolsAudit
+  files_count: 12
+  files:
+    - file: CHANGELOG.md
+      size: 1347
+      sha256: 2e4c96ea12385a5f57a7d624f10df0c811a7a3c0854c48666599ff458f104a49
+    - file: Module.php
+      size: 933
+      sha256: 09751d5dd5f7fb9250de3ab41825f1e4dae614d1ba99248b69a5ecaa5c5b86a8
+    - file: README.md
+      size: 4780
+      sha256: 8da6f7094fb01e88739e1bc4e7d51eb8a7d58f9d52b3b0cee2f1135ff295aa7b
+    - file: SECURITY_PROTOCOL.md
+      size: 3264
+      sha256: 9b392a8bd3664e5debe5179aecbb730e2bba7370a87b3f68be16ef8baa3ebc10
+    - file: actions/AuditGeneralAction.php
+      size: 50517
+      sha256: 95bd3df99998e9e7dcbabd2497771a71bb4dbe40abb37d5898057ce27d8c7924
+    - file: actions/AuditList.php
+      size: 33379
+      sha256: 08bd97ecf2983449b836385a72d564c2bc40982686ad4608edfb8236cb40596c
+    - file: actions/AuditReportsAction.php
+      size: 24984
+      sha256: 6b46d03c3445d55a62fa5e35362ec59cea49d5155e33fe3d8e37e5ee92482e77
+    - file: actions/AuditReportsExportAction.php
+      size: 16341
+      sha256: b6b5d7840c8c0459dbfd8dafe751bc79ca8d38ebf591095e1805fd58dadae2d9
+    - file: manifest.json
+      size: 1028
+      sha256: 9df51e1646e21d38fbf4e927ad761384f3d79741812b514cdc02b39a03ce2448
+    - file: views/admintools.audit.general.php
+      size: 12123
+      sha256: 2d9f4669bc346e9079ed1698bc9f8bca06209a98ce5193914a817ded71ffd245
+    - file: views/admintools.audit.list.php
+      size: 27392
+      sha256: 8f938a7618817138ea576b46718d1c21dc4857d61a90c252077f0b61243858b0
+    - file: views/admintools.audit.reports.php
+      size: 69515
+      sha256: 13f3aa6b713e412adeb2b0c705e140e76f856c9eb9bad9c7285b938cba0af0ac
+- directory: AdminToolsDiscovery
+  manifest:
+    id: admin.tools.discovery
+    name: Ferramentas Administrativas - Descoberta de Hosts
+    version: 2.0.0
+    namespace: AdminToolsDiscovery
+  files_count: 7
+  files:
+    - file: Module.php
+      size: 951
+      sha256: 965242784e305c3a5b86a66752c2ee08c69cb0c0189d07032e27886fbdf4526b
+    - file: README.md
+      size: 4353
+      sha256: d4aac2675bf4a6b318cbc76c7302b86cd860e2a18f28a5f68ce29d9c6e3e83e8
+    - file: SECURITY_PROTOCOL.md
+      size: 2235
+      sha256: ec64d30b99f671d3fa291821826dd35ca61bb799f06e0a9440d6a4d7b141484d
+    - file: actions/DiscoveryAction.php
+      size: 11186
+      sha256: 3057d0867bff410dc23f0e648510ed9b81b820f136d3bb8a8a2874d678c3ae69
+    - file: actions/RunDiscoveryAction.php
+      size: 4928
+      sha256: 17b4195feb59d256069da00ace479a69a57f8b54ba7ea2f57eeccccc2a004bfc
+    - file: manifest.json
+      size: 710
+      sha256: 1d0bbcad2c0ca579c721ed099ab771bd8b338ad2352a74f9f80225ac8fc7f102
+    - file: views/admintools.discovery.php
+      size: 23571
+      sha256: ea1e42f60b9c9fb4f7e57d2c5e7a2818cc1241c2c2dc0b2114e2f79cf7b5ce43
+- directory: AdminToolsHomologacao
+  manifest:
+    id: admin.tools.homologacao
+    name: Ferramentas Administrativas - Hosts em Homologação
+    version: 2.0.0
+    namespace: AdminToolsHomologacao
+  files_count: 7
+  files:
+    - file: Module.php
+      size: 958
+      sha256: 1c1905916e80a58b7c49dc3a493f964b5ad3c4fe6d8e3cb6fc941e64c0679882
+    - file: README.md
+      size: 4276
+      sha256: 290b1f48432d9429b69fdd4ed616d588c0d1bb3371aa29ee620d9bdc21d362f8
+    - file: SECURITY_PROTOCOL.md
+      size: 2094
+      sha256: f2a2df89db71713bd83737cd439b88179ded37f42be797b3978c9a69f7c3c2b5
+    - file: actions/HomologacaoAction.php
+      size: 11158
+      sha256: e9fdd153a366e9efaaa0822bad007d3978afbd28696af1bc5abb0ee67a67b943
+    - file: actions/PromoteHostsAction.php
+      size: 8291
+      sha256: df8790ecddc3b586fe02d2f1a295da23e3227e3bc6ae09d6203774b04c6c2de3
+    - file: manifest.json
+      size: 727
+      sha256: b1618a505d1740f592c47bcad69ff3e76b98b204ae739bdbdae3bd0857d12ee4
+    - file: views/admintools.homologacao.php
+      size: 23994
+      sha256: b751319474798607088fa724bd6ec855498da61b9362d722d3f86a227150c848
+- directory: AdminToolsHosts
+  manifest:
+    id: admin.tools.hosts
+    name: Ferramentas Administrativas - Hosts
+    version: 2.0.0
+    namespace: AdminToolsHosts
+  files_count: 11
+  files:
+    - file: Module.php
+      size: 929
+      sha256: 4e27c0080213ebd91ebf936baed04b10e69c3e33c333cdfe484a3bd65dcc5e92
+    - file: README.md
+      size: 5834
+      sha256: 5ca3372ca3e4a2608f9d77fa776d4e08d45c27f0d52c3c655ddfb2da65bad34a
+    - file: SECURITY_PROTOCOL.md
+      size: 2830
+      sha256: 7673cd3f305311521e409b91ecf4e977d5733dc6193ad63294035002fe0c6435
+    - file: actions/HostEditorAction.php
+      size: 94915
+      sha256: 2cf013d46e7f69bdcffb1944ab9756d22535a4fa2e49f3d01792f5edf4e3429d
+    - file: actions/HostImporterAction.php
+      size: 20357
+      sha256: f5bc926bc83a81261429c1bcf4320e76f4274a06cb1b4efa725368952cab919b
+    - file: actions/HostMassUpdateAction.php
+      size: 45521
+      sha256: aa5a9827120eee74008a2a2566bf3de9e5bf915b082bdf1df61b9da4545c653c
+    - file: actions/HostTrashAction.php
+      size: 11671
+      sha256: 98b8081b363c4c7c8abcc7929e4ce10182c102f83a082d596572bcf6e2e4cc2c
+    - file: manifest.json
+      size: 989
+      sha256: 853abf545b36a6e424926bee72c7dab061638cf442323b6ba7a2ceea45f2ccbe
+    - file: views/admintools.host.editor.php
+      size: 228921
+      sha256: c5c8fa58e9b6d525889b9e1af39bf0715514bf2e0816e4cfca520ef41c895a80
+    - file: views/admintools.host.importer.php
+      size: 5627
+      sha256: 2ed921ef7ea65e848f331e717c6d643385ef54478879eb502720e212c66e5086
+    - file: views/admintools.host.trash.php
+      size: 19223
+      sha256: 582d2085fdafc2227fa5b45705024995bb1d7c1ea67b8f6eccfdfc0e996ee5c3
+- directory: AdminToolsMaps
+  manifest:
+    id: admin.tools.maps
+    name: Ferramentas Administrativas - Maps
+    version: 2.0.0
+    namespace: AdminToolsMaps
+  files_count: 8
+  files:
+    - file: Module.php
+      size: 926
+      sha256: 71f78ba2cf8b8c85f135b96e43b39157b558aff0777792708d7539096a862081
+    - file: README.md
+      size: 4614
+      sha256: d9dc24b278bf40bfa10daa306c918dca42d5cc78eccf6e9cb30ce5283e5d2dc2
+    - file: SECURITY_PROTOCOL.md
+      size: 2201
+      sha256: d8fc344c6511f7eafd24f3c13ff98ad22264dd94b7e0b088aa52b7110bd9d59f
+    - file: actions/MapEditorAction.php
+      size: 10951
+      sha256: f42fab319850f70dd2eb9ed3846cb54c4b4f00e6f2c5648065314e67d9ee856b
+    - file: actions/MapImporterAction.php
+      size: 104547
+      sha256: abdbdb39ff98989bee896ca63b5686f88544c7c460b1f64b5d092e49b55236f3
+    - file: manifest.json
+      size: 742
+      sha256: 397cbd36782bcd10e8303eb35692098c020269ac0765714911fb2b6fdd3a70f7
+    - file: views/admintools.map.editor.php
+      size: 20086
+      sha256: 4501f5ebf439e05ac8c867dff102fac01f91ecc127acc6658dc828ce41f9dc0a
+    - file: views/admintools.map.importer.php
+      size: 129821
+      sha256: ba19fe25052257320e2d89f7054836a0d61f9e23d36db777a1cb01f29506f025
+- directory: AdminToolsNotifications
+  manifest:
+    id: admin.tools.notifications
+    name: Ferramentas Administrativas - Central de Notificações
+    version: 2.0.0
+    namespace: AdminToolsNotifications
+  files_count: 9
+  files:
+    - file: CHANGELOG.md
+      size: 1360
+      sha256: e1f8d802b7ff47ed380e4e1f1274b21945ea011b56b2073a8fb6083e6b27793e
+    - file: Module.php
+      size: 965
+      sha256: 92e7e73f76b245096ddf35039dea87254388a18a8f7969e1beb8080df580a9bd
+    - file: README.md
+      size: 4439
+      sha256: 0e8bcd730d70795d257d5bbb68b21a073c52ce0f7924b9a61a43f1fe49db72fb
+    - file: SECURITY_PROTOCOL.md
+      size: 2460
+      sha256: 83bb7c43b6b411edab046c33894e52e7ce4c742b8078d9a81ae054d0dddb027f
+    - file: actions/NewMessageAction.php
+      size: 6703
+      sha256: d74e1034abdd6a3014989ed3c9801e554349f1ee5b8e4bb7af65281a3fb8d2ad
+    - file: actions/NotificationsAction.php
+      size: 3086
+      sha256: 09ef70808f121d59abd7622de69b46921470352c196180291e7907483014400e
+    - file: manifest.json
+      size: 841
+      sha256: f2e5a7fa1b450f63578110ea8f4ae83c3e8ff6555a646f8d2fcdc840da56d247
+    - file: views/admintools.notification.message.php
+      size: 5365
+      sha256: a28577ceac42886a198eca03ff349d6ccc9295adb4ba080374e9e2fe2ed31a2e
+    - file: views/admintools.notifications.php
+      size: 10648
+      sha256: d6efcc4d6022797f23b444be7bba7e697b4720b4a9073c839e76aae2c70b2864
+- directory: AdminToolsRequests
+  manifest:
+    id: admin.tools.requests
+    name: Ferramentas Administrativas - Painel de Solicitações
+    version: 2.0.0
+    namespace: AdminToolsRequests
+  files_count: 13
+  files:
+    - file: CHANGELOG.md
+      size: 1341
+      sha256: 77657ed0f2347bba7db848e964bbb0ec0e1ca33f9d52d895d263a5157b2a54cc
+    - file: Module.php
+      size: 959
+      sha256: 6e87b7098c99a70741ba42fb14091826cc9648f4db40574d9eacac001cd81b63
+    - file: README.md
+      size: 6496
+      sha256: 81cb7d06c1e773242ff91665ef38a9b7c0cf491bb3d3637acb61c01c16d12336
+    - file: SECURITY_PROTOCOL.md
+      size: 2512
+      sha256: 31f497722ce2c85863edb4e3d58ac072db046e7f21c0c1800e77481106454bca
+    - file: actions/ApprovalRejectPopupAction.php
+      size: 2714
+      sha256: da973b497a66e21e4fef07f720e52d8c517d521b25674655081832f391be0d59
+    - file: actions/ApprovalsAction.php
+      size: 8165
+      sha256: fc0b328923d2c52df895d657e6171bf2dae2454f8a58dc7425c1ab3321aec07e
+    - file: actions/SolicitationRejectPopupAction.php
+      size: 128
+      sha256: 02e468eaf04901cbea150d2c98b36295cf86780a40bd313a4345e7c8e98aae68
+    - file: actions/SolicitationsAction.php
+      size: 108
+      sha256: 60699af0f401178fce63d51e8eda2e9b41b2b8464362ab4ab5395a5f36f9be36
+    - file: manifest.json
+      size: 1171
+      sha256: 3e1b1b68e7b3d32453388affb2a99ea1b3b4a94ae4c72864ae6758113ea6fe74
+    - file: views/admintools.approval.reject.php
+      size: 64
+      sha256: 4c626d5c808dc00361c1c043a323045aefcef7712e45dd4784e056d845bf6b92
+    - file: views/admintools.approvals.php
+      size: 106
+      sha256: d912823b660edd4579532ebd3628875f7af68b2f93279b80f43f9b093f0f0c40
+    - file: views/admintools.solicitation.reject.php
+      size: 2814
+      sha256: 2797002b76fd120ce878a16c3e90f178850cd8bd2922189f3a1457c5d5958b9b
+    - file: views/admintools.solicitations.php
+      size: 27686
+      sha256: a54661a4e7ed2debcbfa9a4ccac2f388a20172089efcd2472b9cfe7c08139802
+- directory: AdminToolsServerAdmin
+  manifest:
+    id: admin.tools.server.admin
+    name: Ferramentas Administrativas - Administração do Servidor
+    version: 2.0.0
+    namespace: AdminToolsServerAdmin
+  files_count: 11
+  files:
+    - file: Module.php
+      size: 947
+      sha256: f4cddf88389f4efd47964c93e6db24e832c399835a462297c065818d710b36b0
+    - file: README.md
+      size: 5339
+      sha256: 5ac832e87308f78df5f0634142c2bedb1c6e87e0fc0af16c1a827058733370dd
+    - file: SECURITY_PROTOCOL.md
+      size: 3300
+      sha256: ab90bb33feda57c129348dbca5c9b4312ca6c3747fd1de87888d3764cf7e1a75
+    - file: actions/ServerAdminAction.php
+      size: 1791
+      sha256: 950f564d39894e281041f3ee21c0bdaaae99f3cd6eba703c9daaed5651348a8b
+    - file: actions/ServerAdminHaAction.php
+      size: 2341
+      sha256: f23d7f3f7da8dca65efb62a60fd54ad6ee840d0a647599e97e3bfe2002b83498
+    - file: actions/ServerAdminSaveAction.php
+      size: 1101
+      sha256: c19537f3ff3bfd207207d789f8319be1fdea279ce2487ed9978100a5fb4964b0
+    - file: actions/ServerAdminService.php
+      size: 31860
+      sha256: 092035b0d890ae150a0b89428d28394e19c696a7ed13ae19312886ec5e504195
+    - file: assets/css/server-admin.css
+      size: 10345
+      sha256: 9ef33a83959862c721dda87e1ef3535907411f9b3b570cadefe9c045cff5f730
+    - file: assets/js/server-admin.js
+      size: 18372
+      sha256: 3021cf34d71da53e800d113c8ba3ab2e6a3cd3407751974ccc8fdb083bf55cc6
+    - file: manifest.json
+      size: 1058
+      sha256: 74affad462abd67fb2b9d9605572b52734031e6dd91010af98581766f32ecc49
+    - file: views/admintools.server.admin.php
+      size: 29522
+      sha256: 78cec8000977e33819f435c6ad8a981262f0bab75383d355e552f1b11fbcc964
+- directory: AdminToolsSshTerminal
+  manifest:
+    id: admin.tools.ssh.terminal
+    name: Ferramentas Administrativas - Terminal SSH
+    version: 2.4.0
+    namespace: AdminToolsSshTerminal
+  files_count: 360
+  files:
+    - file: CHANGELOG.md
+      size: 11013
+      sha256: f19320440be2c9aa17697db779d87a27748585d8cf199d4fbe1b863e8a9288d9
+    - file: Module.php
+      size: 1067
+      sha256: ac143cb163d59743ed2a7d8adeb12c24a7d6c438754a9e052c6a12279d92da9b
+    - file: README.md
+      size: 12002
+      sha256: 926410cbe9c66f7e025acff631e3e26c102648110cdbe2fc8744bec49cbf58cb
+    - file: SECURITY_PROTOCOL.md
+      size: 3689
+      sha256: f80d32c43f7d2d5d164e6b3e97cdaf3d3156bcdb8b9522ea9c110f503bc93eb8
+    - file: actions/SshServerStorage.php
+      size: 1015
+      sha256: f26757fe70faabe582be985339aec7761a524e38e62baabaf9b6194447a9f6e2
+    - file: actions/SshTerminalAction.php
+      size: 1641
+      sha256: 0d57dcbb7ad0a5b580b2d797def7119fc2139711c04bb23ef77b6b02e187252d
+    - file: actions/SshTerminalApiAction.php
+      size: 4866
+      sha256: cc28b8ba6617ece14f3be796e9c808b6102c1bb556af78de6ff9e3f95c119049
+    - file: actions/SshTerminalService.php
+      size: 22362
+      sha256: 982fc517455b3c19b15c52912c8e916edb868d31d97f502b9b21ba8f30b6444e
+    - file: assets/css/terminal.css
+      size: 13987
+      sha256: dbe53c1c7591329e56ceae38028010e4c08d20ce68c1f506857d7904e0d8d846
+    - file: assets/js/terminal.js
+      size: 23107
+      sha256: 8b3fdf8c7dddfffd945daae96d88bab8fe5444045078a04482212f0e9c90eef3
+    - file: bin/ssh_worker.php
+      size: 12939
+      sha256: ebe279ccfff313f3d604cf761fded157c330bda58ebe1e490578b38b5837f992
+    - file: data/.gitignore
+      size: 7
+      sha256: 287bad6f22bffb15536a90b21696aa8b6d3df035ada653e9a730124d1ef7bc32
+    - file: lib/constant_time_encoding/Base32.php
+      size: 17977
+      sha256: be5e581e7772bb2708de934af8692b7611082748478bb294bcf35eb7bd6fba7b
+    - file: lib/constant_time_encoding/Base32Hex.php
+      size: 3513
+      sha256: 32efc37e4fc295fa6fd3b09500c929ced048dd008889247cda3888f69af26d35
+    - file: lib/constant_time_encoding/Base64.php
+      size: 12381
+      sha256: b701e83d1996f5e437f67506a226ba8723370c915eaca11d651bfb15ac217eb6
+    - file: lib/constant_time_encoding/Base64DotSlash.php
+      size: 3086
+      sha256: cf15dd168d943f67966de03252300f43abceed3633e79db5308d61feaa36a961
+    - file: lib/constant_time_encoding/Base64DotSlashOrdered.php
+      size: 2831
+      sha256: 4dff84a34984e41c0a551e1527c9ad9d329434360c237c4076bb4aea67873261
+    - file: lib/constant_time_encoding/Base64UrlSafe.php
+      size: 3275
+      sha256: 3b09f50e324d12a18e619136c430d2b718c5822c99c3985262ae6343455a7632
+    - file: lib/constant_time_encoding/Binary.php
+      size: 2517
+      sha256: 5235bb3390354b6c9ed8446b98f6a8538adeb8d889c3656e11c1b6107701d52e
+    - file: lib/constant_time_encoding/EncoderInterface.php
+      size: 2105
+      sha256: b794cf66d70b24199e36d7d717583e306f3a963022396f220dbdeebacdf32a6c
+    - file: lib/constant_time_encoding/Encoding.php
+      size: 7295
+      sha256: 062a91eba1850c6830bce2c371b4103a09341546d23e3a2baeb59db0132a5f64
+    - file: lib/constant_time_encoding/Hex.php
+      size: 5515
+      sha256: a71ba92f1e16cde5b3cf9593426fb7eb75416340ad7b81f83351ceeaddb1c211
+    - file: lib/constant_time_encoding/LICENSE.txt
+      size: 2405
+      sha256: d175ac2e6bc71c13117ea49cc2c3be95284690dc07cc7fc441c6538c280641fd
+    - file: lib/constant_time_encoding/RFC4648.php
+      size: 4741
+      sha256: 20c9d43c55fdfe8d3ede3cd0d72df9f81592c78dca167ef43b03f6b7db6dc1cd
+    - file: lib/phpseclib/Common/Functions/Strings.php
+      size: 16470
+      sha256: d6b79e709877c17fbfa8fe06c2da5998ec4a7b3c132d592c2cd6c9087c555931
+    - file: lib/phpseclib/Crypt/AES.php
+      size: 3719
+      sha256: 692a5952460697debe93f3199de5e2bda9a2fbf0adee532e96b19d2a1b73a81d
+    - file: lib/phpseclib/Crypt/Blowfish.php
+      size: 43774
+      sha256: b9bd532aff5664fcc6a0d8c85420d44c4707c337e3f5bd44a62494c655f9aeff
+    - file: lib/phpseclib/Crypt/ChaCha20.php
+      size: 44734
+      sha256: e7f2b4a9b91b72dd8d8535406ad58ced441c176e437ad06c2f6947df86d9ff30
+    - file: lib/phpseclib/Crypt/Common/AsymmetricKey.php
+      size: 15429
+      sha256: 6caae52753f2e744e636277a08d4e4d30ba117b4969725b73ceaea45a952349a
+    - file: lib/phpseclib/Crypt/Common/BlockCipher.php
+      size: 534
+      sha256: cc58c469b932b632b438901859f8da0b78ec8224b44d4827011059d1a43034e4
+    - file: lib/phpseclib/Crypt/Common/Formats/Keys/JWK.php
+      size: 1963
+      sha256: 914e69b3d2c7d480b4459232a91bca4c5b28eb76e291f7247c243c4c6e1549ae
+    - file: lib/phpseclib/Crypt/Common/Formats/Keys/OpenSSH.php
+      size: 8064
+      sha256: 57c221a46b7fd1e7c54032c5372018c4583c7512eebae7c1d841cd38c1a85f82
+    - file: lib/phpseclib/Crypt/Common/Formats/Keys/PKCS.php
+      size: 1377
+      sha256: 22b276ead56c9b672d04392a9319bfe30b96e900ebc999e5ec1b21960ae93dfa
+    - file: lib/phpseclib/Crypt/Common/Formats/Keys/PKCS1.php
+      size: 7452
+      sha256: 7e280d875e96b61012c61c3fa91f447eb41afd31da308fb04393f5b5dd5c94f5
+    - file: lib/phpseclib/Crypt/Common/Formats/Keys/PKCS8.php
+      size: 29432
+      sha256: d31a12a77f95b2197c9750b43785fd4711277992b6d0af43736b3152d0e793e4
+    - file: lib/phpseclib/Crypt/Common/Formats/Keys/PuTTY.php
+      size: 13695
+      sha256: 3a066b7cb044bd05b043c9bb9e5bb82d7c95dbc717a183977059186f03328bf5
+    - file: lib/phpseclib/Crypt/Common/Formats/Signature/Raw.php
+      size: 1257
+      sha256: 8cb27ab3c8519f82369de11ac8bce591cf7ddb10a951e5e9bf1d9b165647eda9
+    - file: lib/phpseclib/Crypt/Common/PrivateKey.php
+      size: 696
+      sha256: 16de9483ab0dc23747fe15a4105a60e14664b402e02b38826d17b4aa96548915
+    - file: lib/phpseclib/Crypt/Common/PublicKey.php
+      size: 590
+      sha256: ffc3c1fdcbc8305016c222dcf621912450a09df9e10f9782d64ecc1780ee1dbd
+    - file: lib/phpseclib/Crypt/Common/StreamCipher.php
+      size: 1080
+      sha256: e27b9ac0ffba2ea0999436c4467e3ba9906c2eb3ebbc4d99d421b33edd7e009f
+    - file: lib/phpseclib/Crypt/Common/SymmetricKey.php
+      size: 128616
+      sha256: fe7740d4552d0444476c2bc3d3ce08bc21dad7b765c4134dd629eb7b691c2db0
+    - file: lib/phpseclib/Crypt/Common/Traits/Fingerprint.php
+      size: 1710
+      sha256: adb68239d7e2d00ad836c3d11798473d0c558b0eee67089598ff99bcdfcf6544
+    - file: lib/phpseclib/Crypt/Common/Traits/PasswordProtected.php
+      size: 1066
+      sha256: 7f6f2604e9110905c7883f07f75d9d88702d515f1bd533910955c83d482fcd12
+    - file: lib/phpseclib/Crypt/DES.php
+      size: 68908
+      sha256: 6686fc56fa33826584c1b220ae1dd556d12bd865cc6959a6a59fa0786702ba06
+    - file: lib/phpseclib/Crypt/DH.php
+      size: 22552
+      sha256: e0ea8ccf184200b281150dc348f64b9266f99abdcb28f8b44e779ff23ca5736e
+    - file: lib/phpseclib/Crypt/DH/Formats/Keys/PKCS1.php
+      size: 2108
+      sha256: 3d30831d96f5c59bb8368d5bca4fd66f18a11638d6bb36f9d606a5e49f5e4c74
+    - file: lib/phpseclib/Crypt/DH/Formats/Keys/PKCS8.php
+      size: 3843
+      sha256: fd85c5151b3482d394aad15e2ce1ac6da86c2757bef9d8c9c2d1c8d9f555a3ef
+    - file: lib/phpseclib/Crypt/DH/Parameters.php
+      size: 783
+      sha256: 6cf07f8ae0b7fe07254d56953d3cc04ac104e8edfdda72b4bc1314a72e75eee5
+    - file: lib/phpseclib/Crypt/DH/PrivateKey.php
+      size: 1717
+      sha256: 7b4df447f262f681f25f779f1ec77ac2479c6aeac0c00aa665b73bb059825cbf
+    - file: lib/phpseclib/Crypt/DH/PublicKey.php
+      size: 1044
+      sha256: 8f67d8ea45b859beed9af50c2fd03f9a40e27d735d0bb81c15eba5dac81c3b7a
+    - file: lib/phpseclib/Crypt/DSA.php
+      size: 10461
+      sha256: f166e317f0b2879fee17849ead840a5749c267d065e18c093b28c4a9ca7e44b3
+    - file: lib/phpseclib/Crypt/DSA/Formats/Keys/OpenSSH.php
+      size: 3585
+      sha256: c5a91a642c2172934d894b35baf541fb3ff0e898a52b2a33a2edb5fdd280ac37
+    - file: lib/phpseclib/Crypt/DSA/Formats/Keys/PKCS1.php
+      size: 5079
+      sha256: 85975a6831ff0b1529fccddc93125528be06017e7a00e130a6db05fd90c843ae
+    - file: lib/phpseclib/Crypt/DSA/Formats/Keys/PKCS8.php
+      size: 4216
+      sha256: 5bdc5407ecc03d46dcbf5cdc44d669487357b2f41705f551fab0c5b178cee9b7
+    - file: lib/phpseclib/Crypt/DSA/Formats/Keys/PuTTY.php
+      size: 3435
+      sha256: 37e4e0e4ecd835c19678c32bc9cf0dd9a61ce45f6760b60a688f3c5616fcee5c
+    - file: lib/phpseclib/Crypt/DSA/Formats/Keys/Raw.php
+      size: 2404
+      sha256: 54b523332291c940328d003c018c3a330d4118a7cbac773528b4718492643c14
+    - file: lib/phpseclib/Crypt/DSA/Formats/Keys/XML.php
+      size: 5133
+      sha256: e339b07ef30dcd534237210923f72225c577eb3346b9bbd8bbc65ef1bc5fc5f9
+    - file: lib/phpseclib/Crypt/DSA/Formats/Signature/ASN1.php
+      size: 1380
+      sha256: 3b509f4799ea14ccd49d31dbd8a57697940fefa1d71b781562f3d9326df06a5d
+    - file: lib/phpseclib/Crypt/DSA/Formats/Signature/Raw.php
+      size: 522
+      sha256: e970d0755fdac9c4e4c07244031ebe3e3a6dee3c15db28f9bca242cfe26ce952
+    - file: lib/phpseclib/Crypt/DSA/Formats/Signature/SSH2.php
+      size: 1705
+      sha256: 9f714ac9c4f6e22cdc0486137d86b30cb4b30d91d9a07f50eea1d80713b00b50
+    - file: lib/phpseclib/Crypt/DSA/Parameters.php
+      size: 791
+      sha256: 82203ee71f541bed2704ce45441e22a62d5c257cabeef6030a8758758e6060ea
+    - file: lib/phpseclib/Crypt/DSA/PrivateKey.php
+      size: 5878
+      sha256: 1157073b489dee95c1eab5ec36e0c0a4f599acb0feb3371410a7983b098dc276
+    - file: lib/phpseclib/Crypt/DSA/PublicKey.php
+      size: 3120
+      sha256: 8ebef8d83dc70bb0df4966d39cdaca5dbc53ef9684bfb87beeb0c36f242695a5
+    - file: lib/phpseclib/Crypt/EC.php
+      size: 19245
+      sha256: 62be80e6e6e0e4ea82496fcf33d0c33674be6aa4f954f2645289ab7a94e0ba45
+    - file: lib/phpseclib/Crypt/EC/BaseCurves/Base.php
+      size: 4697
+      sha256: 993bab71b1e4205b77be6a3f6314ae427a11af1aa62803a666d1568ed4634099
+    - file: lib/phpseclib/Crypt/EC/BaseCurves/Binary.php
+      size: 9770
+      sha256: ff25d67bcdb67ea0545c751ebf87e1574bd35f16dc31d7ac6141a949583ee1ba
+    - file: lib/phpseclib/Crypt/EC/BaseCurves/KoblitzPrime.php
+      size: 10173
+      sha256: d5fa06bb56a30fc68abff0b9b5b600c65443eb1c82a34dfe9e01aa6b3070fd12
+    - file: lib/phpseclib/Crypt/EC/BaseCurves/Montgomery.php
+      size: 7508
+      sha256: 988b9fcc0d2bc9df3db8ec336df60b306e951f4836f62e6a3731957335dcabf7
+    - file: lib/phpseclib/Crypt/EC/BaseCurves/Prime.php
+      size: 21332
+      sha256: a822a0c954097f84a978214d4e39a3a38ef63f6c5fee00b2fed8a94c05e8c768
+    - file: lib/phpseclib/Crypt/EC/BaseCurves/TwistedEdwards.php
+      size: 5406
+      sha256: 2f7b5e84ee8282f3eb53fba80956a78bfd89d8857f6bde3af6ab94b4cc7610a2
+    - file: lib/phpseclib/Crypt/EC/Curves/Curve25519.php
+      size: 2377
+      sha256: 66aea6351428280f09b431749f1252a265bbd3790a2923bffcf05d1b477c4cb7
+    - file: lib/phpseclib/Crypt/EC/Curves/Curve448.php
+      size: 2693
+      sha256: 052c1a0e6fc62e6ef54dd7e402d678647c33e5cd0138f5f493422f2469008917
+    - file: lib/phpseclib/Crypt/EC/Curves/Ed25519.php
+      size: 10184
+      sha256: 2e6f6c4caa794610464e1bd2da64d25e8f881fca413a57f6c70332550285109c
+    - file: lib/phpseclib/Crypt/EC/Curves/Ed448.php
+      size: 7848
+      sha256: 5708a5202578ac69cd1112e31abbd3afc10cab5afa47fc8b5425dc3175357069
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP160r1.php
+      size: 1047
+      sha256: deb62c121f838e9cda37d003f497686007f8a39a9f09176bf62ef8f4b7759be8
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP160t1.php
+      size: 1771
+      sha256: 09eaa2c9efdea72a207dd7c5144a8088701d032dfd9375a005a1047650ddb7ec
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP192r1.php
+      size: 1095
+      sha256: f18e3a45760b1e3b81e682f94e94b5c1dbcda744ba255d59b7c9b2f627052289
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP192t1.php
+      size: 1105
+      sha256: de27d624f56943fa38696ba85a2c2d1978ba2bec9b673631dbbf3165e23f450a
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP224r1.php
+      size: 1143
+      sha256: db0183501dc9c6639cf9c7b8c347164f67c3dddd5fc071d8c89ecb9e222178a2
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP224t1.php
+      size: 1153
+      sha256: cc6b1202e1339afa64ca1e67fe8d31020dc282a11d84a08e884ca213a4a003c5
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP256r1.php
+      size: 1191
+      sha256: 3c68c00151a944a3c15bc01aea71261d940227a1166715b3be5668301a0f1e75
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP256t1.php
+      size: 1201
+      sha256: f9216e935933e78f7d7fa2f7b62c996c6a69eeeefeccadb66a0815348b261990
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP320r1.php
+      size: 1504
+      sha256: 64f7ea3286c7ce5e7c60f2e659eb65d5ce81e1db2f744f5c56479f8f8f445297
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP320t1.php
+      size: 1514
+      sha256: 41eb6b0ee51d1bbebd9a62b2ac19e77bfe313d383e4981d82a8bf3aee8171424
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP384r1.php
+      size: 1752
+      sha256: 557a7cbd3da206577ceae6321355bbbad2abe383307eb70708da6abf42c1cb67
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP384t1.php
+      size: 1763
+      sha256: 2fa97b4fd32cfc035edeb6d9551273288ec00dad1765a2656f27f90cff389b81
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP512r1.php
+      size: 1945
+      sha256: 5d68e308d315bf211f9fa1dddce3dfc107f78f0e43b6896edfec8a4d9d463bbe
+    - file: lib/phpseclib/Crypt/EC/Curves/brainpoolP512t1.php
+      size: 1955
+      sha256: bcc3e23986a6c8bf8235f3a14893204199630006d9392b210c09ac86b8649a11
+    - file: lib/phpseclib/Crypt/EC/Curves/nistb233.php
+      size: 358
+      sha256: 601b1a83d293028b8e4ed17fb4a3bcc25184d0e49182e359308fed94fb32de95
+    - file: lib/phpseclib/Crypt/EC/Curves/nistb409.php
+      size: 358
+      sha256: 31ac91d439b73ed3614431935a250135e9e54ee6e8a1048b0ea2f48e23b0ddd8
+    - file: lib/phpseclib/Crypt/EC/Curves/nistk163.php
+      size: 358
+      sha256: a48b0530f3a4c9af4c3b1ac6703fb55f5edfe526d40093d78a7a43bda0df5969
+    - file: lib/phpseclib/Crypt/EC/Curves/nistk233.php
+      size: 358
+      sha256: 9534812df61acdd9cf5ce10daca24db377585491b81505e09def2b2f068fef5c
+    - file: lib/phpseclib/Crypt/EC/Curves/nistk283.php
+      size: 359
+      sha256: a9aded4400f549fb9c57c4f402900a6d8141be3817a27c915786ef0eebaf6d18
+    - file: lib/phpseclib/Crypt/EC/Curves/nistk409.php
+      size: 358
+      sha256: e4ded06f6fb75b64dc3ded56f1a2a2aea4e381bf2e249975a85a60cae14e9b60
+    - file: lib/phpseclib/Crypt/EC/Curves/nistp192.php
+      size: 358
+      sha256: 2de9dd468a87c7639d83ad49356d1860a1953a7688ffc8bcd1b3a0e46e49837e
+    - file: lib/phpseclib/Crypt/EC/Curves/nistp224.php
+      size: 358
+      sha256: 0c2e38edf0da740f6b1f6be4f20779e6b5ebec4f917857f7abf0ca5b0696095f
+    - file: lib/phpseclib/Crypt/EC/Curves/nistp256.php
+      size: 358
+      sha256: 30f9ed39b57bcdacd15c8c0622362c3c7af170f76953f84736b92b7ee0dac457
+    - file: lib/phpseclib/Crypt/EC/Curves/nistp384.php
+      size: 358
+      sha256: 38888a4454bb31b4b9b422ba1d7497fb074dd7504179ea3268dce73cc73d7f61
+    - file: lib/phpseclib/Crypt/EC/Curves/nistp521.php
+      size: 358
+      sha256: 841bdcbadbe1c616c6b7adc92f8e94f263fc40c386bdbbc10967944494c30cda
+    - file: lib/phpseclib/Crypt/EC/Curves/nistt571.php
+      size: 358
+      sha256: f529bdcda437d677129cebaa179df0e080fc73ba46602d6da68a84e45fb25bff
+    - file: lib/phpseclib/Crypt/EC/Curves/prime192v1.php
+      size: 362
+      sha256: 34a11208a433f60b42c9dc40eacbc614f2f2d2026a592b2942f68c1358ad8798
+    - file: lib/phpseclib/Crypt/EC/Curves/prime192v2.php
+      size: 1085
+      sha256: 714ef2262c1ef75d725de46b8570a320de6835bcc4222018aff1e534ca168645
+    - file: lib/phpseclib/Crypt/EC/Curves/prime192v3.php
+      size: 1085
+      sha256: 9811bf08b26f28447060249316d126783369c3bdb6fa4d3818e1bb46fd5fa420
+    - file: lib/phpseclib/Crypt/EC/Curves/prime239v1.php
+      size: 1157
+      sha256: 5568e8a03e05c4606f61862eb46af7ddddb155d163d707f15f3090eb0eb7f405
+    - file: lib/phpseclib/Crypt/EC/Curves/prime239v2.php
+      size: 1157
+      sha256: 10e631338812b69e805c7406f6d218544f65d59c3a491ef102c9e54290c37164
+    - file: lib/phpseclib/Crypt/EC/Curves/prime239v3.php
+      size: 1157
+      sha256: bce52bf0f3090d3ebd3cef0f6a638c027b4cec9980258681db2d7e0026c6e0ca
+    - file: lib/phpseclib/Crypt/EC/Curves/prime256v1.php
+      size: 362
+      sha256: edb3478957437b8dc012faebb67ded74a919efa35239d178a963521520b1b98e
+    - file: lib/phpseclib/Crypt/EC/Curves/secp112r1.php
+      size: 963
+      sha256: 0a8d20bab7dd92e39d254e127926bdde98a3b0d512cecd360682149cda31b8a1
+    - file: lib/phpseclib/Crypt/EC/Curves/secp112r2.php
+      size: 999
+      sha256: 3be7da395e3b14326e69aa7ab76d2dd6973d352302dd9c03751188f14f81d006
+    - file: lib/phpseclib/Crypt/EC/Curves/secp128r1.php
+      size: 987
+      sha256: 2a392a1e64450779a4017292e686e23585e7ff2244aa00676ceb9f090e58a8c4
+    - file: lib/phpseclib/Crypt/EC/Curves/secp128r2.php
+      size: 1016
+      sha256: f669bc5bb69bc08be1516e8670e372d9227d9075fbfccdeaf0da2391651a6cd2
+    - file: lib/phpseclib/Crypt/EC/Curves/secp160k1.php
+      size: 1559
+      sha256: e92b92ecbc07e800be6938a47190a27e975836b5e9d2a3afeee7de4803f925f6
+    - file: lib/phpseclib/Crypt/EC/Curves/secp160r1.php
+      size: 1037
+      sha256: 3ad0275b14a4af9fc37bcf00b00539b05fb509c493b54e236fa75f362849a147
+    - file: lib/phpseclib/Crypt/EC/Curves/secp160r2.php
+      size: 1066
+      sha256: 8f72af2eb8456f28df8dbc7ef4fc2d5c5d1204effa2206d398c48a6f2ee23aaf
+    - file: lib/phpseclib/Crypt/EC/Curves/secp192k1.php
+      size: 1598
+      sha256: 5411a81549e805a9f55b871e098b5838bf563068b5325b9782c2f515f4be3851
+    - file: lib/phpseclib/Crypt/EC/Curves/secp192r1.php
+      size: 3034
+      sha256: 7bdd1d5c4c72647e65f92164bf9a5f80355d8b03fc8aa27e2e1592fc0e42347c
+    - file: lib/phpseclib/Crypt/EC/Curves/secp224k1.php
+      size: 1672
+      sha256: 15197b14153575b8d9865d58d017ca1a989f9f464b8869c316246afd718b6f82
+    - file: lib/phpseclib/Crypt/EC/Curves/secp224r1.php
+      size: 1131
+      sha256: 0aa2d5e2f1cffe1237b47fae5ac75fdd8c25c0edff5d6be9cd2593a15e6ebbea
+    - file: lib/phpseclib/Crypt/EC/Curves/secp256k1.php
+      size: 1857
+      sha256: ecd5080c4ed165ac396f4cab6098b9681a8145ff1f79eb31c307affc48c7fb4a
+    - file: lib/phpseclib/Crypt/EC/Curves/secp256r1.php
+      size: 1179
+      sha256: c242d1b289c8635d32dccf65b47994964d1f0030b738b36cd4432d5bd796ab8f
+    - file: lib/phpseclib/Crypt/EC/Curves/secp384r1.php
+      size: 1623
+      sha256: 30f3ed0ad3f70755a81e6abb6cda1435df8eac239273d81b1f898f7235b759b1
+    - file: lib/phpseclib/Crypt/EC/Curves/secp521r1.php
+      size: 2021
+      sha256: 0649a3203e0d2d09c3a29abfb7fc679a1453b6ecb3781995bd7dfe9c4b08d42a
+    - file: lib/phpseclib/Crypt/EC/Curves/sect113r1.php
+      size: 854
+      sha256: 0e36f476ce7000cbf950baf4c38a9ed125667e2d8f073afa451a465ae071beae
+    - file: lib/phpseclib/Crypt/EC/Curves/sect113r2.php
+      size: 854
+      sha256: 483a68703c99b53f2c3e5006df66002a9addd676607f6d27172f1abe15fa3cc7
+    - file: lib/phpseclib/Crypt/EC/Curves/sect131r1.php
+      size: 880
+      sha256: 506af4cebc3c6b7cbb6348c19924ba5abf81a461aa34e476fea5cc46147ab064
+    - file: lib/phpseclib/Crypt/EC/Curves/sect131r2.php
+      size: 880
+      sha256: e1ef1da5f6b069b17d89ee7f9cb811c0b840c0242ae7dbf1367cea95723b0824
+    - file: lib/phpseclib/Crypt/EC/Curves/sect163k1.php
+      size: 920
+      sha256: acbb8882e53b249536e5d970d90065dfc5b2c968956ca79e281c0794b812e567
+    - file: lib/phpseclib/Crypt/EC/Curves/sect163r1.php
+      size: 920
+      sha256: 2be92eaccc410eb0808e10d1fb532e5908dd1bea55ae1c344413972144367a9c
+    - file: lib/phpseclib/Crypt/EC/Curves/sect163r2.php
+      size: 920
+      sha256: 71a5e03300130cb43f0598e4e1b164c950c7f72b17d2caab989a3e0a3d35020a
+    - file: lib/phpseclib/Crypt/EC/Curves/sect193r1.php
+      size: 955
+      sha256: 2a3abdd2bae6d79459630e2bb698aa6f3f7cb3631f52d88ac51a3753f8865f60
+    - file: lib/phpseclib/Crypt/EC/Curves/sect193r2.php
+      size: 955
+      sha256: 02767dd11ca7ef4f85655d125ca1c4783d695066bbc97f4a9dc426da45369a6f
+    - file: lib/phpseclib/Crypt/EC/Curves/sect233k1.php
+      size: 1003
+      sha256: d34d3c028be6fdc5d687836932a76ae5a63f31ce6fd8dd5340736ad7a0a1ebc5
+    - file: lib/phpseclib/Crypt/EC/Curves/sect233r1.php
+      size: 1005
+      sha256: 8c431a9434ad1b5788030c4107d4428e5fc1a6116e944a20abd5b2691a54ddca
+    - file: lib/phpseclib/Crypt/EC/Curves/sect239k1.php
+      size: 1008
+      sha256: db410efe3db1e17f09a6d521e1f22efd66e05f0d36779c5dd3437c598cafef0d
+    - file: lib/phpseclib/Crypt/EC/Curves/sect283k1.php
+      size: 1073
+      sha256: 81567b11405bfa6f9d22dff320d3300f2d63bffb715b80ff4964c71544608231
+    - file: lib/phpseclib/Crypt/EC/Curves/sect283r1.php
+      size: 1073
+      sha256: c2f0bba615103994ba9b7de709b24be6ed3d05f171a1a6b0a9ad23308945770e
+    - file: lib/phpseclib/Crypt/EC/Curves/sect409k1.php
+      size: 1276
+      sha256: 6cdc2976948148175ee2e5a56dce94ad80f21913ec0484999d2d2b3fb4183237
+    - file: lib/phpseclib/Crypt/EC/Curves/sect409r1.php
+      size: 1278
+      sha256: bc20f0877c474b5c3dc58171f70b205be95438b4a171a95101a3a9bdd42da5ea
+    - file: lib/phpseclib/Crypt/EC/Curves/sect571k1.php
+      size: 1552
+      sha256: f9ee4109aba29f623f0bdc262f547dedf0e8e1b8ed103acce1f01f4273eafb8b
+    - file: lib/phpseclib/Crypt/EC/Curves/sect571r1.php
+      size: 1552
+      sha256: 3a1810284928196fc4799eef40edf3b212741c394c7ff661c0714faaa7262965
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/Common.php
+      size: 26103
+      sha256: 9f01f4ece97d1f50b8dae1c6921105adb3a51f4b277f02115feb8d9b1b417e8c
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/JWK.php
+      size: 6224
+      sha256: 9bb542e0e7a4bd33a7918976dae2c0e429a25765f6671bdb5cf40e7f574b3769
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/MontgomeryPrivate.php
+      size: 3134
+      sha256: 46f2af92fb03b9d31dfc07eb3ca342b8d6933c4b0568e1d556eb6575eee250f3
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/MontgomeryPublic.php
+      size: 1820
+      sha256: 2c201da17f1f9c3abcc79afcefc1f8d84c32d5add483e92f7d54182740786bae
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/OpenSSH.php
+      size: 6987
+      sha256: 6490b2098cd75693cfe33f966be1cb3bd005a61f003f56071931638bc5fbe91e
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/PKCS1.php
+      size: 7268
+      sha256: a93596ab555c2a194058a6add514785a0b02456ae2ce45733f87d218c8b66114
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/PKCS8.php
+      size: 10307
+      sha256: ce522c16e75b2f929ceeed162c0f9d2211eaa3293197c983e74c105ea5420c3c
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/PuTTY.php
+      size: 4421
+      sha256: c1ac9e5da48b82bda3be321c9ec02c050def9eaf80545f08a89725a0c450d627
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/XML.php
+      size: 17753
+      sha256: 9d5b122b8f30be39243fe4b6efeb542958200476842a6ff906737e8461fd51ee
+    - file: lib/phpseclib/Crypt/EC/Formats/Keys/libsodium.php
+      size: 3586
+      sha256: f581311513e0475ff0ca1530fceac46105f1debe249143aca238593c52e4cb32
+    - file: lib/phpseclib/Crypt/EC/Formats/Signature/ASN1.php
+      size: 1382
+      sha256: 4aba2ae809c8a0ec001eab776e9aa39f0290319e91d9c90e84655092b810fcee
+    - file: lib/phpseclib/Crypt/EC/Formats/Signature/IEEE.php
+      size: 1607
+      sha256: a80052c395cc66ad94b462f0ec3aba6b7a3c29263c5cda4d38aa7de9978eae57
+    - file: lib/phpseclib/Crypt/EC/Formats/Signature/Raw.php
+      size: 520
+      sha256: 097ce05334f703c848fc6656beed32594a45beb1f55b9061d11e04f918798d7f
+    - file: lib/phpseclib/Crypt/EC/Formats/Signature/SSH2.php
+      size: 2183
+      sha256: d2690a48c8a2ea24d2417ff35eaa8ea24481ba2f41c931cb60e5fc1cf7d373b0
+    - file: lib/phpseclib/Crypt/EC/Parameters.php
+      size: 770
+      sha256: 36a44329fec27be044bcdbbefaa606d132cfde583d823abf70a72e9f17b3f0f6
+    - file: lib/phpseclib/Crypt/EC/PrivateKey.php
+      size: 14890
+      sha256: 94ddefa798fec9b0a66e425d8c30723e9c747bcae9cb4ef70363ba1b0f418dfe
+    - file: lib/phpseclib/Crypt/EC/PublicKey.php
+      size: 8965
+      sha256: 925d35c181dd682d27eee34e33e23603700947f9bcca50eb3e3cabc5ef6437a7
+    - file: lib/phpseclib/Crypt/Hash.php
+      size: 62724
+      sha256: 4c6e607b49465d9685b962086418347281445c4cfe07e445fde324f427888064
+    - file: lib/phpseclib/Crypt/PublicKeyLoader.php
+      size: 2761
+      sha256: cebe354686e80f58253b0c8e5d1529b98bf0e5a5165cdd7c6cd84be01f19290e
+    - file: lib/phpseclib/Crypt/RC2.php
+      size: 21449
+      sha256: e219a20aef79cbe2585da29dd6f110dc7bbffff2d1f0ce4cb75640961518e7d1
+    - file: lib/phpseclib/Crypt/RC4.php
+      size: 7211
+      sha256: d94c92f67181e9f95a0697e9a026d90c0158e4efc9d25cc2b28b74b5f07b7810
+    - file: lib/phpseclib/Crypt/RSA.php
+      size: 43889
+      sha256: dcf9234a567288e28a2c9ae94dfe9f0309be8d48d67fb2591d284bf2416bb38f
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/JWK.php
+      size: 4530
+      sha256: 84ed293a957836f55909bf05100087a5c8c3147e1830f2a5433cf9d2715cf410
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/MSBLOB.php
+      size: 7454
+      sha256: c5260cf2e0cce87de39e6188ba228131b0946478a8f0187fb06d657dad8043af
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/OpenSSH.php
+      size: 4004
+      sha256: 31354121da901f378b345a61beaf0c7034b1613daf96531566ad5834850955fd
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/PKCS1.php
+      size: 5834
+      sha256: 6f196c3c447668da50d5f337c6c089a9ec2d6b3831345223a8725be4d22c1435
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/PKCS8.php
+      size: 3296
+      sha256: a9f7794147d17f24f0278db2b7a1d66f3c2ab2e75ee45c8be09d106a467f869b
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/PSS.php
+      size: 7626
+      sha256: 8471a53341642aa603bfd1faf45e649b64ba032237c6d67eafea207b62c2ea10
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/PuTTY.php
+      size: 3720
+      sha256: af48b1412302461f88d99f501c2ca7586dff713460c8d7b491f6be4b03e7758e
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/Raw.php
+      size: 5622
+      sha256: fb1ff0b6244b55bf59b80b0f5f2a2dc6fa6239f8c70d58233a97dfe045337d1f
+    - file: lib/phpseclib/Crypt/RSA/Formats/Keys/XML.php
+      size: 6000
+      sha256: f01a5797e7fd733c1e6c3c1f420a89470574e6c13bc2e7147e88a30875767cee
+    - file: lib/phpseclib/Crypt/RSA/PrivateKey.php
+      size: 16326
+      sha256: 03f6f1cfc9e4d2c24dafb7873ebd0e3d7334401cc2eac78d2dbf8b308aad9e82
+    - file: lib/phpseclib/Crypt/RSA/PublicKey.php
+      size: 15947
+      sha256: 901b207b03df193bc772e68afb806bf846a18ad1dd92209262eba262cd17fe0d
+    - file: lib/phpseclib/Crypt/Random.php
+      size: 9521
+      sha256: 8ef896c67f8a3aeebe58c3709a86c323c6e5bcddaf942caeff65a7a2103942c6
+    - file: lib/phpseclib/Crypt/Rijndael.php
+      size: 44654
+      sha256: 609fa9e6e51b4de45ad159877bb60086f446c15deeb1bb24a79dc03eba5a06fa
+    - file: lib/phpseclib/Crypt/Salsa20.php
+      size: 14754
+      sha256: b495eed427a738727dd8087e6e6e16585cc54a31df7ea212e9590f7879edb2af
+    - file: lib/phpseclib/Crypt/TripleDES.php
+      size: 13160
+      sha256: 162f8edf1185bcf7c6d0fb12959ffa35aad2d3e41035bd320d24841132e3137f
+    - file: lib/phpseclib/Crypt/Twofish.php
+      size: 37272
+      sha256: 8dd8a69814915f930252d1ea1714b4db34a8571e6f59e5a1b7d4f74b493b3bbd
+    - file: lib/phpseclib/Exception/BadConfigurationException.php
+      size: 458
+      sha256: 729516fe62664fcf3b0b09420f80949837be1bf72cf595b0a008940d6eb71f42
+    - file: lib/phpseclib/Exception/BadDecryptionException.php
+      size: 449
+      sha256: fdfdc9dac446335e935bbe21c13c6dedf531fefa603f9431cbdd5380264fd528
+    - file: lib/phpseclib/Exception/BadModeException.php
+      size: 431
+      sha256: 5c6c7b789ce3504b433036e51701f8f95365c2ac0506105ad80f318b77b25d73
+    - file: lib/phpseclib/Exception/ConnectionClosedException.php
+      size: 458
+      sha256: 004705647bc710bfcb7368dbc9e44849b272afed9c4b77d1b6bd64dfe23f5eba
+    - file: lib/phpseclib/Exception/FileNotFoundException.php
+      size: 446
+      sha256: d6a1fc03161dfe2a9350de1c0b93c8726ecef9a7c8911304a044859aa796dfb1
+    - file: lib/phpseclib/Exception/InconsistentSetupException.php
+      size: 461
+      sha256: 576a8f0df4fe51fedd7a07691ff45c1111606720756b25c4eefc4809bf51fb01
+    - file: lib/phpseclib/Exception/InsufficientSetupException.php
+      size: 461
+      sha256: c183d1a6bb330fb72f4a9d3ee9333f0f9ad46c9de939117b19ae9cebda4b27ce
+    - file: lib/phpseclib/Exception/InvalidPacketLengthException.php
+      size: 178
+      sha256: 79e6b1d631af7b1d78f7a04c91d97a82bb0fcda062280cfa8ecbe327d3a5275d
+    - file: lib/phpseclib/Exception/NoKeyLoadedException.php
+      size: 443
+      sha256: dd37e03e6ebe7403003414779a4412be15421ad8f6e9e6557b194e1b355f5cc9
+    - file: lib/phpseclib/Exception/NoSupportedAlgorithmsException.php
+      size: 473
+      sha256: 4da491b657c0da4106a172226d7bfa9da8f647ba3fbed429c8a0bcceea68f524
+    - file: lib/phpseclib/Exception/TimeoutException.php
+      size: 149
+      sha256: cada47d9e0d020169e41b5b9a30b297668add43cc3178b7a8b233ffe04963b40
+    - file: lib/phpseclib/Exception/UnableToConnectException.php
+      size: 455
+      sha256: 17b8ce804d837174e8a8e038d35999203ab0eac8db25df83913c903f6b399d58
+    - file: lib/phpseclib/Exception/UnsupportedAlgorithmException.php
+      size: 470
+      sha256: 277f631842051cdd276469dae2a184516b85d1e410b9d736173a8a179a24d8f7
+    - file: lib/phpseclib/Exception/UnsupportedCurveException.php
+      size: 458
+      sha256: de2b767cbf30f01ba6d721f3888bad5b0b0c2acdc5b8fe3253b67dcf1e1425e4
+    - file: lib/phpseclib/Exception/UnsupportedFormatException.php
+      size: 461
+      sha256: eccd55f057b40c116a3e6ed1fa086574e329633ab6676748e23fb77f276b7f0b
+    - file: lib/phpseclib/Exception/UnsupportedOperationException.php
+      size: 470
+      sha256: 6ef188582d103662f86995dd8e9b18e2d2993ceba24e237584b785e67d32d1a4
+    - file: lib/phpseclib/File/ANSI.php
+      size: 19978
+      sha256: 4223280585b6658852b5256df21ce47a5d84d3dab9eade5e259788a1bd1f3389
+    - file: lib/phpseclib/File/ASN1.php
+      size: 65187
+      sha256: f69cc4614d9819c779383d7472fa34f27376b2627f2cad9fca515c2b6eb2d91e
+    - file: lib/phpseclib/File/ASN1/Element.php
+      size: 820
+      sha256: 7d8bc5229bec57535f6e3f427d47f7efddb6d65c2de0a0f8d83f8966d9ebdd97
+    - file: lib/phpseclib/File/ASN1/Maps/AccessDescription.php
+      size: 668
+      sha256: 98a992842d009956bd337f924244060c86e84fbcdf1a98e59a4f08a1fa28c01b
+    - file: lib/phpseclib/File/ASN1/Maps/AdministrationDomainName.php
+      size: 939
+      sha256: 3d7fbdc2336ee07f9d323d0f7754c2a05dbd666926197c175eca60094992ee7a
+    - file: lib/phpseclib/File/ASN1/Maps/AlgorithmIdentifier.php
+      size: 743
+      sha256: 0572cf3c018f7c2281166fd794ef45888c1e07d6cb641d303f196ec8499ae057
+    - file: lib/phpseclib/File/ASN1/Maps/AnotherName.php
+      size: 781
+      sha256: d2887b4fde3db274dd444aad7115d3901728b08d5f0c9adde68f550716dc3efc
+    - file: lib/phpseclib/File/ASN1/Maps/Attribute.php
+      size: 753
+      sha256: 1f00fe37f28aa512350f86cae77a7fe08a156e8dda2157d9c61f4158cbd93c01
+    - file: lib/phpseclib/File/ASN1/Maps/AttributeType.php
+      size: 495
+      sha256: 6dedfe483f742a6a32502b727029d72826bcbc933143798dd67aa574020fa873
+    - file: lib/phpseclib/File/ASN1/Maps/AttributeTypeAndValue.php
+      size: 644
+      sha256: ed9c7d9ed14f951ded3e782a5340dd7f8f4122952e2be1cb97af5c6612bec337
+    - file: lib/phpseclib/File/ASN1/Maps/AttributeValue.php
+      size: 484
+      sha256: b536e91ced774add8512e6c114f6af1ce12259880b0a75bed03ca28718675b98
+    - file: lib/phpseclib/File/ASN1/Maps/Attributes.php
+      size: 565
+      sha256: 03738a056612d04876deb6ef98775c76c060083ebc34c30ecf999a3f44b6a364
+    - file: lib/phpseclib/File/ASN1/Maps/AuthorityInfoAccessSyntax.php
+      size: 623
+      sha256: 1515c953ff77d15e37b9ca168a2d75bfc06135a8229dc0ec412a02a8e16a92d3
+    - file: lib/phpseclib/File/ASN1/Maps/AuthorityKeyIdentifier.php
+      size: 1107
+      sha256: 4ca9a12255d94314870587e9ea0be559bf07f58ca640ba7906d5ddd11bd92eab
+    - file: lib/phpseclib/File/ASN1/Maps/BaseDistance.php
+      size: 482
+      sha256: 3d72ec36102a3cfd21cf6c4776435b5ea21f70ed79dc5246afe7aaa2443ba971
+    - file: lib/phpseclib/File/ASN1/Maps/BasicConstraints.php
+      size: 830
+      sha256: dc5acc749985a58289ce8f53a190b1b6336020d9209bbdc76aa75c9b02cf3450
+    - file: lib/phpseclib/File/ASN1/Maps/BuiltInDomainDefinedAttribute.php
+      size: 709
+      sha256: ccccc1c92ec2b60b7a6d3b9ed3f48d6d558336c130ff4e60cc1c675a4af51dd7
+    - file: lib/phpseclib/File/ASN1/Maps/BuiltInDomainDefinedAttributes.php
+      size: 681
+      sha256: 8cd73d883f2346aa92330ddd8e36868995c6725df8c07ef5a0f8e6229abb2b4a
+    - file: lib/phpseclib/File/ASN1/Maps/BuiltInStandardAttributes.php
+      size: 2020
+      sha256: c9e048575e79fbe1935954052ea00db9ba2a1ef358997f49a8318798d7075a6d
+    - file: lib/phpseclib/File/ASN1/Maps/CPSuri.php
+      size: 467
+      sha256: af8c1e6f3db615c7fb859018641dbc7b5daa9075d8f1d3df839f2bbbf3e50418
+    - file: lib/phpseclib/File/ASN1/Maps/CRLDistributionPoints.php
+      size: 611
+      sha256: 91b90fe3fa30258d7d7bb86fa61bca35c0119c05dba850601026e43e8c4c3564
+    - file: lib/phpseclib/File/ASN1/Maps/CRLNumber.php
+      size: 473
+      sha256: 5b8921bbc4ba9fdcdb2357d1c4d0d053203af6ed786caf0cec1fc3eaed63d68c
+    - file: lib/phpseclib/File/ASN1/Maps/CRLReason.php
+      size: 866
+      sha256: c96967be8e7e190d0846ce8176aabf280a82b8c0aa79a4d3566c95d977a0b4d6
+    - file: lib/phpseclib/File/ASN1/Maps/CertPolicyId.php
+      size: 492
+      sha256: 36192710babc58663151a770acecbb2a3732d51d30d2a06e4aa2735270898941
+    - file: lib/phpseclib/File/ASN1/Maps/Certificate.php
+      size: 705
+      sha256: b267393794e3fc3c3b828648ec48f438abe7b28368e399fa18117c1b1c394bff
+    - file: lib/phpseclib/File/ASN1/Maps/CertificateIssuer.php
+      size: 457
+      sha256: 7ba749c4a79d6d451fa770df5ccfbdf936f42fc8bdfb420012d7e4e1318d0e02
+    - file: lib/phpseclib/File/ASN1/Maps/CertificateList.php
+      size: 711
+      sha256: 852bcf312645bf6cf3c8dc7fed283d7161a1e99e63b9b7d5be7d54367838ea4f
+    - file: lib/phpseclib/File/ASN1/Maps/CertificatePolicies.php
+      size: 605
+      sha256: e30b62e4c4eac15c209f1a30d8e946f7f60523f03387d326e34b60db571795c4
+    - file: lib/phpseclib/File/ASN1/Maps/CertificateSerialNumber.php
+      size: 515
+      sha256: bff3ad5177bb75ae7e21da941d264c6fce3a45913c4f6f427b60bf5f0d47a77e
+    - file: lib/phpseclib/File/ASN1/Maps/CertificationRequest.php
+      size: 752
+      sha256: b1d986bbcd912e8789fced1e4d830365b99c789b2724f96014adeb5f62ae6e80
+    - file: lib/phpseclib/File/ASN1/Maps/CertificationRequestInfo.php
+      size: 953
+      sha256: 0ce471a8c1b9955f5be061452169f16139894ad6dd3417bf3590f1ea5de57158
+    - file: lib/phpseclib/File/ASN1/Maps/Characteristic_two.php
+      size: 806
+      sha256: 34b4e0bc53ded06a18a29d35f88a59cad1ef8a87c3ee2aec18e693ae133864a4
+    - file: lib/phpseclib/File/ASN1/Maps/CountryName.php
+      size: 917
+      sha256: 565e0450e765e4a3c675d7cadfede4e90bad758ad3a4f6af37d06e0eed2ed035
+    - file: lib/phpseclib/File/ASN1/Maps/Curve.php
+      size: 709
+      sha256: 92d38342eed1a5071f93e8b987013aa11e4f04c8832f75b5dd57b3000029b340
+    - file: lib/phpseclib/File/ASN1/Maps/DHParameter.php
+      size: 854
+      sha256: cec74a2872bca947d841ae6cdf8deac64605a633f553d689d5ecae47f5d38268
+    - file: lib/phpseclib/File/ASN1/Maps/DSAParams.php
+      size: 675
+      sha256: 86c9f1c525250c784ea5b4d3f42fe61d0e113362fbd27026102791b69f66b0d5
+    - file: lib/phpseclib/File/ASN1/Maps/DSAPrivateKey.php
+      size: 846
+      sha256: 026e2dc0f35514f7554b72335430b54c22f5bfb7696c290140955acafa72748c
+    - file: lib/phpseclib/File/ASN1/Maps/DSAPublicKey.php
+      size: 482
+      sha256: 4a4047949aed76c5775a9b27c3d02d654cfbc3f67691b9b6d263005306b5109d
+    - file: lib/phpseclib/File/ASN1/Maps/DigestInfo.php
+      size: 705
+      sha256: e8309b206e3e7b2469fcfc52c3fb3946398697fc403ea09e1d879ddef75fa72d
+    - file: lib/phpseclib/File/ASN1/Maps/DirectoryString.php
+      size: 882
+      sha256: 4eff97734b9349e6bcf16fe9193ff6db303f0930e41a33761ffd53ea44455ca7
+    - file: lib/phpseclib/File/ASN1/Maps/DisplayText.php
+      size: 784
+      sha256: 435a2ad0fccd0c6a2333ec1ec2f49e189b2745e08bddf8a7e60aa41af644f513
+    - file: lib/phpseclib/File/ASN1/Maps/DistributionPoint.php
+      size: 1064
+      sha256: 4110442d92b8ebf6643168d4783f1f2730bb4d782cc76ed9bb1e9d7fd5c1d6b3
+    - file: lib/phpseclib/File/ASN1/Maps/DistributionPointName.php
+      size: 918
+      sha256: 419906f904bc3ee79ae96cfcbe3b58db4adfe71755d07656c01d6c3eff3f834f
+    - file: lib/phpseclib/File/ASN1/Maps/DssSigValue.php
+      size: 630
+      sha256: 92f4e5c2c6e39ff8e330da66a3a972d5c34bc803fded51a789a602aa86a3b8ab
+    - file: lib/phpseclib/File/ASN1/Maps/ECParameters.php
+      size: 1140
+      sha256: 6f548e628f3a977d2436c48e1b09000c51dfd23a7a8a8ac1e00482917c2c5572
+    - file: lib/phpseclib/File/ASN1/Maps/ECPoint.php
+      size: 472
+      sha256: a341f986c57e538ee4243591b0f867e63163bab2debd864baa2fc46ad65c22ce
+    - file: lib/phpseclib/File/ASN1/Maps/ECPrivateKey.php
+      size: 1150
+      sha256: a6828a4195d1e4edc4a8994dcc90248201e7e1abe9120c0358d0c0f0bf3cf084
+    - file: lib/phpseclib/File/ASN1/Maps/EDIPartyName.php
+      size: 1074
+      sha256: 1067a61ca70116d71487e1404ef68c59913caf2a8563745c2eb1c2f8d59ae88c
+    - file: lib/phpseclib/File/ASN1/Maps/EcdsaSigValue.php
+      size: 636
+      sha256: eede66801a02ea8690c2e0cec6aaaad65a2a40dbcd5fd0cb946f9b818e999835
+    - file: lib/phpseclib/File/ASN1/Maps/EncryptedData.php
+      size: 490
+      sha256: 50d6e377466a6583a53594295bddedee7c9e6b6ffce21f1552ec7f81aac158b7
+    - file: lib/phpseclib/File/ASN1/Maps/EncryptedPrivateKeyInfo.php
+      size: 678
+      sha256: d0dbc2098d49223e1e9cef71c90ee5295c0289d77ee52ba5552c1ae62c93c17c
+    - file: lib/phpseclib/File/ASN1/Maps/ExtKeyUsageSyntax.php
+      size: 594
+      sha256: 4fbd62e6dbe9331bc18088f8c1aad35b2cb3abba896650dcb45647f1a7ac24ac
+    - file: lib/phpseclib/File/ASN1/Maps/Extension.php
+      size: 1067
+      sha256: fd6608b3c1c1e347f2f1c3f456aa6d449a196840f2f0e867a9eb3bdec7b31c22
+    - file: lib/phpseclib/File/ASN1/Maps/ExtensionAttribute.php
+      size: 973
+      sha256: aa7eed5d873c10cdd5cacadfd36f1413b5c7dfa177de42f210be380d6c98095d
+    - file: lib/phpseclib/File/ASN1/Maps/ExtensionAttributes.php
+      size: 629
+      sha256: 7f87cfdf9f6e3beb8a44eedda594f780122e1889ad3dea209806b480c012362e
+    - file: lib/phpseclib/File/ASN1/Maps/Extensions.php
+      size: 718
+      sha256: 7f4951e40ff1c06d9211213a7f615ab433dd2481b9756535dd8377297558e87a
+    - file: lib/phpseclib/File/ASN1/Maps/FieldElement.php
+      size: 487
+      sha256: a61ea066b9334c7a62ff9bfd08007b102f7904dbd2035e7397f76020ec825622
+    - file: lib/phpseclib/File/ASN1/Maps/FieldID.php
+      size: 707
+      sha256: 5c91e025ff18ee8a18258784ab236ad5c0036a7541ae32d9b35599892805723d
+    - file: lib/phpseclib/File/ASN1/Maps/GeneralName.php
+      size: 2207
+      sha256: aaf6a58483a5232d48f95cac7507f4712a60b738d4249fed43ac9d9dad2f60b2
+    - file: lib/phpseclib/File/ASN1/Maps/GeneralNames.php
+      size: 578
+      sha256: d9ec4d76a5c700a935f1eedb974aa4e31d39e353f19689950f158d9943cbc26e
+    - file: lib/phpseclib/File/ASN1/Maps/GeneralSubtree.php
+      size: 944
+      sha256: c6bef323cff9d887575839065f996c771112257b18dd08896831d079d49c180a
+    - file: lib/phpseclib/File/ASN1/Maps/GeneralSubtrees.php
+      size: 590
+      sha256: b360cf060cb17e7cdfcb886ed00b7c9e342b6dc25156801fa0c47cfd5f57ec65
+    - file: lib/phpseclib/File/ASN1/Maps/HashAlgorithm.php
+      size: 452
+      sha256: 42105cc1d79a64776613120a5bb1bc49d6e05f9d49df5c2d204db33c49042a53
+    - file: lib/phpseclib/File/ASN1/Maps/HoldInstructionCode.php
+      size: 513
+      sha256: c8405c51ad033f74e4d96124c0dc4d62e07e1352a1ac9bbe3e34108c11ee48af
+    - file: lib/phpseclib/File/ASN1/Maps/InvalidityDate.php
+      size: 497
+      sha256: a5158d812bfbfb55b65b2820c3568044a55360fde7ebde9a700ae476ed90115a
+    - file: lib/phpseclib/File/ASN1/Maps/IssuerAltName.php
+      size: 445
+      sha256: ba96680f336221a4f0f60249db392da4be75bebfd500dbbdc8dd87fa4d8878eb
+    - file: lib/phpseclib/File/ASN1/Maps/IssuingDistributionPoint.php
+      size: 1886
+      sha256: 2d06e34285af0cdea0390901b7615974cdaa2cd89ce3ec9d4504597d65523ff1
+    - file: lib/phpseclib/File/ASN1/Maps/KeyIdentifier.php
+      size: 490
+      sha256: cf44b6e25e4e404e04041164f550c7477881d55652f6631ccc8ac71477c5981b
+    - file: lib/phpseclib/File/ASN1/Maps/KeyPurposeId.php
+      size: 492
+      sha256: 68b1d541108322a107564daba990dddf72f9221cc0650b24f53521a10f6d8e44
+    - file: lib/phpseclib/File/ASN1/Maps/KeyUsage.php
+      size: 779
+      sha256: 8e8204c068a8f1061165a2feb54bd5f07941c3e18248cdf07a2eea24b997459a
+    - file: lib/phpseclib/File/ASN1/Maps/MaskGenAlgorithm.php
+      size: 461
+      sha256: 03ce6a80473750c8dd92a7d696275b07da004c3bae9fb76121fd37a5a0c6c097
+    - file: lib/phpseclib/File/ASN1/Maps/Name.php
+      size: 552
+      sha256: b95749f42658e39996f6d13ca9c4e447447128dbaf48c679172ecdfa5626ad0f
+    - file: lib/phpseclib/File/ASN1/Maps/NameConstraints.php
+      size: 897
+      sha256: f6ed2e0489b1b4482176069f2e4673ccc0f462eb4bbd3c32b726bbbebb7b6c63
+    - file: lib/phpseclib/File/ASN1/Maps/NetworkAddress.php
+      size: 495
+      sha256: 8902868cf5db26e6a9ffe24552f8ab3353c961665f73dd705731bd74e77df3fe
+    - file: lib/phpseclib/File/ASN1/Maps/NoticeReference.php
+      size: 802
+      sha256: 4a74612ffe3668984ffd3c0282bb0be3381a63324a1e9ad8f61a403faf96b0f9
+    - file: lib/phpseclib/File/ASN1/Maps/NumericUserIdentifier.php
+      size: 516
+      sha256: 9f3b576d43c841e9ccfb0cde754bc7a9021af301417422d281c0205abf789ddd
+    - file: lib/phpseclib/File/ASN1/Maps/ORAddress.php
+      size: 799
+      sha256: d97db0cbeb5193763bec62d3b5a2ea678bfbe66420c341e0d791909079f4fc1d
+    - file: lib/phpseclib/File/ASN1/Maps/OneAsymmetricKey.php
+      size: 1159
+      sha256: 8d2bf645b04bbde3c7dc87c38371ca5e2d51cec03d81555f620f51478fbb5e44
+    - file: lib/phpseclib/File/ASN1/Maps/OrganizationName.php
+      size: 503
+      sha256: 6f7dddb690a425a8e24be54748627d8c9be6a081b6c607a3a24cbe54236a74fd
+    - file: lib/phpseclib/File/ASN1/Maps/OrganizationalUnitNames.php
+      size: 660
+      sha256: 7c112c9fc22a0c10bd82ff96a06b163ea5c73cd292ce5a19a4b4ed8806f5523a
+    - file: lib/phpseclib/File/ASN1/Maps/OtherPrimeInfo.php
+      size: 792
+      sha256: 1eceeebe0ae00631e5d1600715a71477757369a3cb49642fdc6656a15ad9651e
+    - file: lib/phpseclib/File/ASN1/Maps/OtherPrimeInfos.php
+      size: 646
+      sha256: 05049be3a9a0183c1b71ec37fcba088ccf7378a6f8eb915e9701ab3cfdd980fb
+    - file: lib/phpseclib/File/ASN1/Maps/PBEParameter.php
+      size: 714
+      sha256: b18f3a7e90b1de3a47d425175d0000064de029893b981e47152a2aababd40a64
+    - file: lib/phpseclib/File/ASN1/Maps/PBES2params.php
+      size: 709
+      sha256: cf822618e6b04faaf211e76f4715bb24eeb46be4052d2d52a83664db88446b2e
+    - file: lib/phpseclib/File/ASN1/Maps/PBKDF2params.php
+      size: 1051
+      sha256: 1fb1ced3d947fd6d04c580f289fd0888d2eb5e3f74c4d2e1164431270d67ccd1
+    - file: lib/phpseclib/File/ASN1/Maps/PBMAC1params.php
+      size: 713
+      sha256: 21257902b7e12d083d65397e187e7c650d9f7bf1a95c95143ebf73eff74c3cb4
+    - file: lib/phpseclib/File/ASN1/Maps/PKCS9String.php
+      size: 643
+      sha256: 14b72937c1d192be7a2527e6b22790781d9e8d71a8729cdd4937f3efa14fb643
+    - file: lib/phpseclib/File/ASN1/Maps/Pentanomial.php
+      size: 717
+      sha256: 134c9a38bb9b9eedfd4cc4316f30cde66dcabb24ca41b3174e72f94a65de06f3
+    - file: lib/phpseclib/File/ASN1/Maps/PersonalName.php
+      size: 1347
+      sha256: 83b0902bd5181b1b7c2a80acc5a10754016ad3e7b449edfaacd54f6a2b8a738b
+    - file: lib/phpseclib/File/ASN1/Maps/PolicyInformation.php
+      size: 845
+      sha256: 170856123af50c5ed053bc3026e276f370de9231a995a17a92b7c2bac8b4de22
+    - file: lib/phpseclib/File/ASN1/Maps/PolicyMappings.php
+      size: 782
+      sha256: 150ed86f4199101a75b4948492b7bd94330157d1b6239a00acf3c5e28b57f5b7
+    - file: lib/phpseclib/File/ASN1/Maps/PolicyQualifierId.php
+      size: 507
+      sha256: 2dd6d6ca32de75e6874065acc901e0c6046dc82e9a34f9b962a857151d8fb607
+    - file: lib/phpseclib/File/ASN1/Maps/PolicyQualifierInfo.php
+      size: 666
+      sha256: d5924bb1ea961994d98783a3551e352e4a004bec90bef25b4a3a6a4492df2033
+    - file: lib/phpseclib/File/ASN1/Maps/PostalAddress.php
+      size: 613
+      sha256: bb54565902570e1c3c2fdca6a03833d5b3a140c9579b38602b95177a3fb9b7b0
+    - file: lib/phpseclib/File/ASN1/Maps/Prime_p.php
+      size: 467
+      sha256: 356ec1d24e2bdb4fa14305c6e5621108bbc9e860dd906b3f6380a5dab0eb26ba
+    - file: lib/phpseclib/File/ASN1/Maps/PrivateDomainName.php
+      size: 676
+      sha256: 9752ec6c827c214a13be9dc53b453d775a95c9577e92ef0dce0238ecbee6082e
+    - file: lib/phpseclib/File/ASN1/Maps/PrivateKey.php
+      size: 481
+      sha256: cf6bd38cf8e0b42aa12a96704ba6a88e596bf1ad8d40038d9e2f2590e2e659c1
+    - file: lib/phpseclib/File/ASN1/Maps/PrivateKeyInfo.php
+      size: 936
+      sha256: 5bbf79c562ee447c8d03b9ccaeb7e4896c32c3534528ae02ff47c7be2d06c6a7
+    - file: lib/phpseclib/File/ASN1/Maps/PrivateKeyUsagePeriod.php
+      size: 937
+      sha256: 15f19e87008d48a7f6a8370cfb2de70d44ce9fd5c7aca28b719467d77a25af88
+    - file: lib/phpseclib/File/ASN1/Maps/PublicKey.php
+      size: 476
+      sha256: 4828e35744a3dfe5d5ef300053d6b1fd07982253ff995bc36ba55f4196439516
+    - file: lib/phpseclib/File/ASN1/Maps/PublicKeyAndChallenge.php
+      size: 669
+      sha256: c9be9da988134103899bf6d04ce914f750a0c48081698b250e7b2622b201e454
+    - file: lib/phpseclib/File/ASN1/Maps/PublicKeyInfo.php
+      size: 813
+      sha256: 5dd19d0e6bda097ab5d28678262821de217e407aeb9379015be8bd95681d662c
+    - file: lib/phpseclib/File/ASN1/Maps/RC2CBCParameter.php
+      size: 793
+      sha256: 775712ffbbb69fc36569a6f306cef91e32e8b368130b491849fa779ceac2ff06
+    - file: lib/phpseclib/File/ASN1/Maps/RDNSequence.php
+      size: 1032
+      sha256: e92f6c5793290d9e8bbdaa3dc5d012e3245652c63fde74d5e486974a61fcdb77
+    - file: lib/phpseclib/File/ASN1/Maps/RSAPrivateKey.php
+      size: 1407
+      sha256: bd966c6310ac7ad6adb6c77633f1a6c68af65b83885cd8c957e2e27b4d0dbf5d
+    - file: lib/phpseclib/File/ASN1/Maps/RSAPublicKey.php
+      size: 652
+      sha256: b20a133710ae3b494084bdbea171f3f9d8155e9188027575db3aab8e2ee06bbf
+    - file: lib/phpseclib/File/ASN1/Maps/RSASSA_PSS_params.php
+      size: 1527
+      sha256: aff72739de9f4612df8bc54f2b0bd7a6df0c18351da870b6764e9d765be17693
+    - file: lib/phpseclib/File/ASN1/Maps/ReasonFlags.php
+      size: 797
+      sha256: e007e74c17a70db556bbd0775a7927a94d81c6a604bf4fbdf5ccd93000daa05a
+    - file: lib/phpseclib/File/ASN1/Maps/RelativeDistinguishedName.php
+      size: 978
+      sha256: bf5f9566fa9a27a15b64916f6160e33095c741f20592668f0720cce0c0983eee
+    - file: lib/phpseclib/File/ASN1/Maps/RevokedCertificate.php
+      size: 761
+      sha256: 2f88df151d6ce5e7675077754bcf07216fd5faa7339bc0a3ace528bd54a6a67d
+    - file: lib/phpseclib/File/ASN1/Maps/SignedPublicKeyAndChallenge.php
+      size: 767
+      sha256: c9a33f11c303dc14034684e603821e5e21556cedb843e806271715bf1369e40f
+    - file: lib/phpseclib/File/ASN1/Maps/SpecifiedECDomain.php
+      size: 1112
+      sha256: 8463e187cb0572f4b21ef95cfadca58b3fd906d298f78b3c9358d773311c6d94
+    - file: lib/phpseclib/File/ASN1/Maps/SubjectAltName.php
+      size: 448
+      sha256: fa1ed38e57c8729d02f2c1c4c960b57ea711c6f523437838c265dccacc9d1203
+    - file: lib/phpseclib/File/ASN1/Maps/SubjectDirectoryAttributes.php
+      size: 618
+      sha256: fa788987893dafe6d22606af2d2e491cfb7c2c9e1211e00052d3270559e94534
+    - file: lib/phpseclib/File/ASN1/Maps/SubjectInfoAccessSyntax.php
+      size: 617
+      sha256: 957c7c70b76474261c01f5b5e6bfe61c1da9984eec9a468d732411644c150b7a
+    - file: lib/phpseclib/File/ASN1/Maps/SubjectPublicKeyInfo.php
+      size: 677
+      sha256: d046a9c9da54f78cb258362bcda8c95d2eff17e0fc43a1f52ad6000925940b7c
+    - file: lib/phpseclib/File/ASN1/Maps/TBSCertList.php
+      size: 1366
+      sha256: 5da5686dc38e9fef5f432b9f494ea66a418ece8928841882341b8492bb7f1583
+    - file: lib/phpseclib/File/ASN1/Maps/TBSCertificate.php
+      size: 2135
+      sha256: 81e166d02eaadcfce3c05d903047607726ddb1cd6c3013630ab663d02170ec01
+    - file: lib/phpseclib/File/ASN1/Maps/TerminalIdentifier.php
+      size: 509
+      sha256: 9e2080bd084e2a7f77a077c933c3dca9ffebaa7f8062d719999b59af853aff4f
+    - file: lib/phpseclib/File/ASN1/Maps/Time.php
+      size: 633
+      sha256: 644cadcd588cfd208353957a57132d01cf19143363607b088a8f369309fa1c4a
+    - file: lib/phpseclib/File/ASN1/Maps/Trinomial.php
+      size: 473
+      sha256: 8c9896584bf552e1082bc26d1f1c9a955fd8e09bd9a28e30eb14bd92e956a484
+    - file: lib/phpseclib/File/ASN1/Maps/UniqueIdentifier.php
+      size: 497
+      sha256: 015dc65b2cd05daea1f6253c3aaa26c650946983e8f0689456d4b1477160c60d
+    - file: lib/phpseclib/File/ASN1/Maps/UserNotice.php
+      size: 800
+      sha256: d7d7e0238f86da1fd7b7ec228e70721f17070846ab0591be1b2fe76026acdb03
+    - file: lib/phpseclib/File/ASN1/Maps/Validity.php
+      size: 594
+      sha256: 4f5a9d1585094742fea6254edb847123badf7e0fc2a69c0234a7ac2798220946
+    - file: lib/phpseclib/File/ASN1/Maps/netscape_ca_policy_url.php
+      size: 515
+      sha256: b77a13b5e85255572184314f431a15422aa366acdf8d8548131a1e9baed8b94a
+    - file: lib/phpseclib/File/ASN1/Maps/netscape_cert_type.php
+      size: 842
+      sha256: 4b1da37e2ee837249d0580002106720c9a85e229c67674f5fb838e8e43b69c82
+    - file: lib/phpseclib/File/ASN1/Maps/netscape_comment.php
+      size: 497
+      sha256: c5546ae3837433db068289a0bb5049cfb38cef9dbc85c6da55de91826efe4597
+    - file: lib/phpseclib/File/X509.php
+      size: 146942
+      sha256: 1dc04e576eaf9d1d2f1cc0dca792ce71b36ff3d59fb795461def5a771c0b2f36
+    - file: lib/phpseclib/LICENSE
+      size: 1081
+      sha256: fa986c1ac53f7bd83e30fe296f8dced7003ab0a05ec11945b5aea4a4ebd626dd
+    - file: lib/phpseclib/Math/BigInteger.php
+      size: 23310
+      sha256: a449a3332d28e81d1cd1ed1e5b7d30803d26f83c3d1f227654fa787e700c23e2
+    - file: lib/phpseclib/Math/BigInteger/Engines/BCMath.php
+      size: 18193
+      sha256: fd7ab15b60cc5629f201d61d3058b6bf32d1790d96de6073ae457aec6e772321
+    - file: lib/phpseclib/Math/BigInteger/Engines/BCMath/Base.php
+      size: 2413
+      sha256: 6bbcba50543d8cc5c936e00b636bf8c9bed92c96deb7f7e6338b97ee651dfcc6
+    - file: lib/phpseclib/Math/BigInteger/Engines/BCMath/BuiltIn.php
+      size: 946
+      sha256: 2549d002c14beaaf127d8ea559f7f134891d2e7207ce2bc6df963825b2ffd08c
+    - file: lib/phpseclib/Math/BigInteger/Engines/BCMath/DefaultEngine.php
+      size: 585
+      sha256: 685f2526ffa61b1d56e0f634c9a4bc78adf9ecefaff07f13b53a4b9bb5f63d7a
+    - file: lib/phpseclib/Math/BigInteger/Engines/BCMath/OpenSSL.php
+      size: 567
+      sha256: f6a669580c6a5f352274eaa94d5ac22e10f26e65f5c513655a7441ada180cda6
+    - file: lib/phpseclib/Math/BigInteger/Engines/Engine.php
+      size: 40540
+      sha256: aedffb7ff6a0d8db2717221df7b8c50ce75b56afbb1ef94fe4ef28df3ce87c3b
+    - file: lib/phpseclib/Math/BigInteger/Engines/GMP.php
+      size: 16685
+      sha256: a1227b2ac6ec6deaf853437e7c2063fce62e3fd4ff485213493d3b363ed7a576
+    - file: lib/phpseclib/Math/BigInteger/Engines/GMP/DefaultEngine.php
+      size: 892
+      sha256: 2bb314313ecb6faea11bfae4a0ec69b35c5bb813c459060e939dbde4080966c5
+    - file: lib/phpseclib/Math/BigInteger/Engines/OpenSSL.php
+      size: 1995
+      sha256: 5f5b01018764a0011646c7e81e62dbb560f09bbdb5b1a512a6289aa1c5d6fd83
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP.php
+      size: 39750
+      sha256: ff426c2ee2afd4c147e00087965c5698d4ec19e716501f733d8576fb7610739a
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP/Base.php
+      size: 4594
+      sha256: b8a3a755aa988cddaf177da90caf964612bc649e228d6d97811b224e67741796
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP/DefaultEngine.php
+      size: 584
+      sha256: efacca0e8c8bd469da16cbe6eee4fd2715070ba3fd39097ed2c08b9c75f5cf84
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP/Montgomery.php
+      size: 2399
+      sha256: 72f0d4f2942bd3d224a3d025efea1421d64c1a24dc47f6be56fe0f541055260f
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP/OpenSSL.php
+      size: 564
+      sha256: ad26f53b691eec4986fef366c0f355bf3b5cf5c0ac2ff82a75940124426515e6
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP32.php
+      size: 9081
+      sha256: 20475fdcfdd910789e0c0d256bb1ab26ff92e134111b6656d276f904f275da61
+    - file: lib/phpseclib/Math/BigInteger/Engines/PHP64.php
+      size: 9173
+      sha256: a9a3fd02cc026be8c399c228b646a0d564c1243b728ade97a0358d7d42f6ec31
+    - file: lib/phpseclib/Math/BinaryField.php
+      size: 5859
+      sha256: 935057fee23e93d0649fd54443eeeb24649fba83dac5e0bb60164075bbc1e69d
+    - file: lib/phpseclib/Math/BinaryField/Integer.php
+      size: 13774
+      sha256: c17d4eb2bddfc6b548fc0c517f21ec6deb8aa81e2914d98104d4dcde0c5c1341
+    - file: lib/phpseclib/Math/Common/FiniteField.php
+      size: 375
+      sha256: ae112fdff79f97b2c37887c389d8985ca5091ca44db40dd5ccb0c556e510f841
+    - file: lib/phpseclib/Math/Common/FiniteField/Integer.php
+      size: 1024
+      sha256: 8b3342645cfed8a2beb7b61fecd6425be6f9275db2ff447164bc87e39a2d3c6d
+    - file: lib/phpseclib/Math/PrimeField.php
+      size: 2646
+      sha256: 5b39928ec1e12399ead7d5690733c9a0c1b23add32466a009f948ddac225c98e
+    - file: lib/phpseclib/Math/PrimeField/Integer.php
+      size: 11364
+      sha256: c5e5f74cd1449024c73a7042dfc7204766a7af1adf18f39404b48e576e7d5e62
+    - file: lib/phpseclib/Net/SCP.php
+      size: 9545
+      sha256: 506a53b1d65c51344eaa372b6d8fca796b8df802caafb83fd80b8f1bed02d5f4
+    - file: lib/phpseclib/Net/SFTP.php
+      size: 134838
+      sha256: 0c46014ef9b5756c45db295ff91a8bb5bc7e16dd40687e05f929bde198c23a3e
+    - file: lib/phpseclib/Net/SFTP/Stream.php
+      size: 21561
+      sha256: de2e62776eabacd32e026b8c81e1fc775779d14636ac2b67d7f68c6fbbe97e49
+    - file: lib/phpseclib/Net/SSH2.php
+      size: 203304
+      sha256: 48f36d11d38ed0929665b2e7c0910edcd5b5707490394a508e28f54762ad0229
+    - file: lib/phpseclib/System/SSH/Agent.php
+      size: 8980
+      sha256: a78d624f3f7f9fa9fc8810ee4f9fa4d48605e63efeaeceb9d9f2d717a6f46997
+    - file: lib/phpseclib/System/SSH/Agent/Identity.php
+      size: 9007
+      sha256: 20b02062f5f467cb8c7da954f3b8781a8eafedcdc9892642d1fe533921181f9e
+    - file: lib/phpseclib/System/SSH/Common/Traits/ReadBytes.php
+      size: 789
+      sha256: 86b1da1f0485e3c0197bd45bfff548120490e535f5f8b511d087c4798dec0c96
+    - file: lib/phpseclib/bootstrap.php
+      size: 741
+      sha256: 1675799e193c5c71d2f0215098993a228a20ef5a2a8ac0192f7dfd0f21c85060
+    - file: lib/phpseclib/openssl.cnf
+      size: 283
+      sha256: 5fc389d338ce885bf2f174798fd97925b580cd9f2a6cfc7343652ff75f103c99
+    - file: manifest.json
+      size: 976
+      sha256: 0139821d32e48a38a40afe48958c054a223247bb34b255d5948bf1732190cacb
+    - file: scripts/Dockerfile.frontend-example
+      size: 500
+      sha256: 0962de4d200c63296a93cc9beeb2a2e3b7ca237677e3ac20a1bc5835f2314c71
+    - file: scripts/install-in-docker.sh
+      size: 1305
+      sha256: 6f2a684847aec894c6008b75e887197ba48e831e62fcaf6073cd1aca1daf352a
+    - file: scripts/install-php-cli.sh
+      size: 3968
+      sha256: 94c8c44424568b5ca044b86e3761c9a61635fcd8efb654e06236500847088937
+    - file: views/admintools.ssh.terminal.php
+      size: 8861
+      sha256: 7b751a48dd20dd2344b851f34ce537c5febafb7f1f9ddc1f750d426d2d75bde2
+- directory: AdminToolsTemplates
+  manifest:
+    id: admin.tools.templates
+    name: Ferramentas Administrativas - Templates
+    version: 2.0.0
+    namespace: AdminToolsTemplates
+  files_count: 15
+  files:
+    - file: CHANGELOG.md
+      size: 1380
+      sha256: eb49d9c7e274924aeb50f6d6f91002ed91227181af01db290410e1fdebbc33f4
+    - file: Module.php
+      size: 941
+      sha256: 9003097a0c37c08e981de1407db2630627834800f142d5b637ee02d1c38525f9
+    - file: README.md
+      size: 6655
+      sha256: e2305a2314839757636bc2c85bc02e160ffd811ea8c861b5999707ab247e1231
+    - file: SECURITY_PROTOCOL.md
+      size: 2604
+      sha256: 3be8fe02843d76fffdc081fb9bcad14395920ea99e8fead62725a0ca449956b3
+    - file: actions/TagPatternService.php
+      size: 24040
+      sha256: 9131ff1797558e9df3f3e1bdf33c9a5dadd6766e7fd25488a52ceaf5474245cb
+    - file: actions/TemplateEditorAction.php
+      size: 141147
+      sha256: 0154ce026c9dc25ccfbd22904cf0602d5783091610ccaa6cd42a1d766aa46ab4
+    - file: actions/TemplateImporterAction.php
+      size: 101650
+      sha256: 56f543e69bca996b663e81ad06a51a28a217dd2c567eab99c71bd4cbd02e3a48
+    - file: actions/TemplateMassUpdateAction.php
+      size: 17295
+      sha256: dd082c50ae78a1036f8050890a39f5d4901b4e8b24e58b519ab451864bef9407
+    - file: actions/TemplateTaggerAction.php
+      size: 16651
+      sha256: 79b93bbc58fb1323312b2b258c7fe763aeda9e1e2167307c4a12283f61cf2677
+    - file: actions/TemplateTrashAction.php
+      size: 24077
+      sha256: 3c354f206aebbb4bd743b29dcd41709be842b5821013bf7f2406b7da923be9ed
+    - file: manifest.json
+      size: 1178
+      sha256: f591ffbeb07c226450589a0b977e47d08230fa02b6bc467de1747180086d0ee0
+    - file: views/admintools.template.editor.php
+      size: 213530
+      sha256: bff72cd8584a59133d10e0a633cad1a4cc781bfc2e20cc030fd3cb3cc12449fd
+    - file: views/admintools.template.importer.php
+      size: 36199
+      sha256: 1aa69796a420259a7377bdee6531b0d9966bbb21fc3145cf26f558840679cc00
+    - file: views/admintools.template.tagger.php
+      size: 32495
+      sha256: 0d6343c4bdd936677cccda11eb69320a079bab153814955bead120cbeec0b100
+    - file: views/admintools.template.trash.php
+      size: 39508
+      sha256: c7678134b548ba52544dd44199a2388ce42ffe32cb81a1400fac00b0cb419491
+- directory: AdminToolsTriggerReview
+  manifest:
+    id: admin.tools.trigger.review
+    name: Ferramentas Administrativas - Revisão de Triggers
+    version: 2.0.0
+    namespace: AdminToolsTriggerReview
+  files_count: 19
+  files:
+    - file: CHANGELOG.md
+      size: 1365
+      sha256: fa049b141a2ffd72d05993bad86518e7712e99fcc347a995ac80e6d101ef63e5
+    - file: Module.php
+      size: 961
+      sha256: 98b316cf4439c273e9d10742d740740d3a75f1718f468cd0502be89f8862ce5a
+    - file: README.md
+      size: 5850
+      sha256: d34ee87b46032e7378c082db2263fcfe7a4b3ad37cd311accd3e67250aec8c7c
+    - file: SECURITY_PROTOCOL.md
+      size: 2382
+      sha256: be3231edfc899b8c6e46522bb2df583a310e951e3b1704034c0e096486edfad2
+    - file: actions/PopupTriggerEdit.php
+      size: 14128
+      sha256: 9f5806578e2f8da6801b8465b1aad215c00b8afe5c2efb3677e3953c964143b6
+    - file: actions/SaveTriggerHost.php
+      size: 11279
+      sha256: 0d88dac8d17e886ea633982fb0f1cde9c51d05f71b787dc6c25fb8bc03a9b8fc
+    - file: actions/TriggerAnalysisAction.php
+      size: 11634
+      sha256: 8aaf0b57b19a6facbc6a210b8249c800e07054ca3145b90ef9702198e4caa172
+    - file: actions/TriggerAnalysisBulkAction.php
+      size: 6113
+      sha256: feaaf5f7c8b9149bd51a3e9255c390ce1f83985c51732367fbcee9b313ed9a19
+    - file: actions/TriggerEditAction.php
+      size: 1324
+      sha256: f480e56f92c24fc1e06b4c6ffb4231a9ba1ff3e49ba508749741de08de3cd959
+    - file: actions/TriggerRemoveAnalysisAction.php
+      size: 4220
+      sha256: 40dc2394ac22c53701e2e66b16f3861b2ca6563a9c05b2c9177cb5232db919eb
+    - file: actions/TriggerRemoveAnalysisBulkAction.php
+      size: 4230
+      sha256: f91ecfd7740b2660161cd144d4431d98f3cd7c85598bbbc46b505863b75b3afd
+    - file: actions/TriggerReviewAction.php
+      size: 6216
+      sha256: 5e4ba7b4f250ab504bb89e6d3b462a910b96db8070b56d268f84d74ae3114fed
+    - file: actions/TriggerReviewList.php
+      size: 2812
+      sha256: a419809ee2f371c8c3b1d7367ac1eda26dfd93109eb8155554a4dc10fb4c12b6
+    - file: manifest.json
+      size: 1372
+      sha256: cc426bd04051bd5cc1898db5203102f1381004b88dd7124d8404957f179326ef
+    - file: views/admintools.trigger.analysis.php
+      size: 761
+      sha256: 0dd9459c3ed2a8bf7ac34c0f2d7eae42e172e0db49edecbd390662e6fb0c4ce3
+    - file: views/admintools.trigger.edit.php
+      size: 10917
+      sha256: d72cc365931b6b4011e0ecd5e243a029c982de2c48077abfa7936f9eabb982bb
+    - file: views/admintools.trigger.review.php
+      size: 11748
+      sha256: d96e472d380df9f6da6b6ff82e22ec373a1df43b881389f32653154588e88cd6
+    - file: views/triggers.analysis.php
+      size: 761
+      sha256: 0dd9459c3ed2a8bf7ac34c0f2d7eae42e172e0db49edecbd390662e6fb0c4ce3
+    - file: views/triggers.review.php
+      size: 1720
+      sha256: 038e36200fd4f8055db39c9359930dff489352ce524663f2372cfc4660952e54
+- directory: AdminToolsUserControl
+  manifest:
+    id: admin.tools.user.control
+    name: Ferramentas Administrativas - Controle de Usuários
+    version: 2.0.0
+    namespace: AdminToolsUserControl
+  files_count: 9
+  files:
+    - file: CHANGELOG.md
+      size: 1371
+      sha256: 317ed4fba9a427ca404eb633c1f59fb08a8a031cb43cd09eddfc862519bfc129
+    - file: Module.php
+      size: 958
+      sha256: 70c5e07c8e73bf05d04872b9c9332dd4ea11c9f1ecb08e58eb9912152c1ad6b9
+    - file: README.md
+      size: 4652
+      sha256: 229ee826065211d3a942c8d84be6e44d46f9ac7eb9d98250f89b38b2c6cef5ba
+    - file: SECURITY_PROTOCOL.md
+      size: 2316
+      sha256: 3a12a4ece132d077f2e31493a429addb471968365e8a679505f3bcaecba5fb6a
+    - file: actions/UserControlAction.php
+      size: 4178
+      sha256: 43f4fc83f5d7765f3eeadd9b920ad9ea165b34e692efe4d57e0b0ae0fa2f89ea
+    - file: actions/UserControlService.php
+      size: 12373
+      sha256: 12702529b5b8b58861041d50957b22f0ff36fba12913fdc5a57462975d8e896b
+    - file: actions/UserControlUpdateAction.php
+      size: 2627
+      sha256: 06b41b6808a265cde6f4040f92ca3a9b2f198a3ead7234d2fd0f15dfc95d824b
+    - file: manifest.json
+      size: 754
+      sha256: 17ddaffec9566a00a08f278dfe6cc62f01e5bc6679729392d25a5e642bdb329a
+    - file: views/admintools.user.control.php
+      size: 11894
+      sha256: d68cda5cf16f3ea31a0e2249df3c390ef15e7e82146f4a198b41578411d3ba70
+- directory: AiAssistant
+  manifest:
+    id: ai.assistant
+    name: AI Assistant (MCP)
+    version: 2.7.0
+    namespace: AiAssistant
+  files_count: 23
+  files:
+    - file: CHANGELOG.md
+      size: 20275
+      sha256: 8763b03c3fc10a19cd73ac5defc2e1bb7a6f72fc2e398ac6b0f4fbeacb2c48cb
+    - file: FAQ.md
+      size: 27694
+      sha256: eb6fd746a7f40a185eae3a616de67bf76d94097c0c1385d353c35f423786bf4d
+    - file: Module.php
+      size: 2115
+      sha256: e1f54566b0046960263218299bbcc762a51ac2be04205983c0dc5938f72581ba
+    - file: README.md
+      size: 29544
+      sha256: 6df8b8f263db000c429c98caa7ac9c18be773daaa387c72d98fba6a896f1f4c9
+    - file: SECURITY_PROTOCOL.md
+      size: 6162
+      sha256: e4f1e5a587f5b26001732fb3da51b298c4190e1b94aeb8dc4a1f094e25fb54cd
+    - file: TUTORIAL_MCP_SETUP.md
+      size: 15534
+      sha256: 880bf233f89ae9cd80036e3644cfb133e329c5ad843449c965cb033bdfdaf3d1
+    - file: actions/AccessControlHelper.php
+      size: 8880
+      sha256: 91d451aeee22f592441412a52a0777913df9721f2eb7ef27ffa6185e779820a8
+    - file: actions/AlertsAction.php
+      size: 31894
+      sha256: eab16b557025b9988e735ea3f0f2594f9f061fe4b1ea4647d3eba668237e440e
+    - file: actions/ChatAction.php
+      size: 88102
+      sha256: aec881d6e07bd43133ca24c869417a4c8e53a98f1274bb27e149849721994a8b
+    - file: actions/ConfigHelper.php
+      size: 14263
+      sha256: 272e64237fbadcdd778e55fa4ffc79a5c380482ef23c23ddaa11df5ed7f397f8
+    - file: actions/ModulesDb.php
+      size: 23951
+      sha256: 8a79bf006efe6258fb6d62beea8ecb30098df0b763ba04d0ca421ae41510c12b
+    - file: actions/SettingsAction.php
+      size: 3268
+      sha256: cc32efaa2ab1fb69f3529f62d43df584ce2c7c9011773dfc7e6a2e37d9b57dbf
+    - file: actions/SettingsSaveAction.php
+      size: 6869
+      sha256: e2dbb17d36da012699c175a5b88f613902ae80dc03bd2cc3c32f0bcd3a65d14c
+    - file: actions/StatusAction.php
+      size: 12447
+      sha256: 6d06faf7c2d9f19b4f9a0769f81ad50dbe3c830c8e9f7a1d4e1e38ef89bb1325
+    - file: assets/css/ai-chat.css
+      size: 21290
+      sha256: 9141b7f8048437a02245aa2bc15676a60f2c6dbff2780336e258a32bc1dfc474
+    - file: assets/js/ai-chat.js
+      size: 45027
+      sha256: d448c1489ee96ff696f6bc49f91ce4a44bdd291b2563a4c34f3c4fdd2c3bcad0
+    - file: data/config.example.json
+      size: 950
+      sha256: b281f4a82c14537d93553f86fb5572a3ea93d578ca8237428dbaaba9fc3f269d
+    - file: manifest.json
+      size: 1240
+      sha256: bf5cf7faf686ff147e49016280d93758daafce1bec151fcc03da00492113631c
+    - file: mcp-server/.env.example
+      size: 1301
+      sha256: bbdbec0dd172dc8e95963d9e84ea364e1846fd42c3123dbe85c6f32c007bd6b8
+    - file: mcp-server/Dockerfile
+      size: 401
+      sha256: 6e347942705216e7e09bc41c9f2fc4125be910abb942e58120cb162069a8d20b
+    - file: mcp-server/docker-compose.mcp.yml
+      size: 544
+      sha256: 39c85a21c9fd585cc16799261b92570074c2700482042634ba1901b04a50a8a4
+    - file: mcp-server/mcp_server.py
+      size: 45957
+      sha256: 6c30e340e17055b149aa9e3c9a110436e27c52f809971eea058c62f3580f5db3
+    - file: views/ai.assistant.settings.php
+      size: 52099
+      sha256: b05bb28195792e2f8b69c8428d56d8384e017e1f64c07c95026432fc595e0f76
+- directory: AuditPlus
+  manifest:
+    id: auditplus
+    name: Audit Plus
+    version: '1.0'
+    namespace: AuditPlus
+  files_count: 36
+  files:
+    - file: Module.php
+      size: 2000
+      sha256: 9c5e986965f66bfade123c92e943e13a32869c6c06f59e38902e819cd72e79fe
+    - file: actions/Anomalias.php
+      size: 2520
+      sha256: a7cc25cc6c93e71836b2af9e39ccc2819109f9ad9ef36a409101e47c974f0859
+    - file: actions/Atividades.php
+      size: 9159
+      sha256: 22bd6b5854f38bec0d5d9c3f509620bf0cbca3c056cbb6580242a3fedeeb7df1
+    - file: actions/AtividadesExport.php
+      size: 2232
+      sha256: dc1cd6ac7acb9a8093297a5ed22fc702b4c5283c4d7f00ec7d825494806f726a
+    - file: actions/Comparar.php
+      size: 4176
+      sha256: bae1443048212096ba92d2c7f199ea0d736fda324409d7b0265fffc05362ca73
+    - file: actions/Configuracao.php
+      size: 3489
+      sha256: 5cd80f64f12185b9306d8bfa29ed4fc32916323767cead20dc46e3dbf2e08fa2
+    - file: actions/Dashboard.php
+      size: 14637
+      sha256: 8fdfa1b858e74c25ba29ae9f0bf66b2ac3538baf2cc9be5b011586928550620a
+    - file: actions/Eventos.php
+      size: 2412
+      sha256: 588ed744bb30b10001817416c3f28dbbe52f53ac7ed931a523191cd767724eaf
+    - file: actions/Relatorios.php
+      size: 7361
+      sha256: 9c53979cd2ea5bb0df6e9165d786c0e300726618b1817b6e42ff3ce866a0a86e
+    - file: actions/RelatoriosExport.php
+      size: 3108
+      sha256: 683c920c338c8fd0eae910e30d7964582ec483f664cc076e73634e8ae8541442
+    - file: actions/Timeline.php
+      size: 5847
+      sha256: bf4ce1393b693658f48a97a941718342c38a477dc91f74bf5fed6bb4b39988c2
+    - file: actions/Usuarios.php
+      size: 7540
+      sha256: 322d33dc9083d69a177ee71578a753bc7911df39d5def1d84f444fd70c5af774
+    - file: assets/css/auditplus.css
+      size: 15018
+      sha256: f4c1f628922ea287f3bf1780582cac3c6c409cd5bc2e8fce0a172ce83587d610
+    - file: assets/js/auditplus.js
+      size: 1306
+      sha256: 012d96a7c0e5d2d649c95ad16dc6b802851bc21c0cee6b948b5a41c6be33d7b4
+    - file: assets/js/dashboard.js
+      size: 1784
+      sha256: e08b247d3cca89e1f49ee1a7dd6591af737aacb83a59a82c93b4f9a71f5992ec
+    - file: config.php
+      size: 1548
+      sha256: b5c07a8cfc3377a4866bc9012b0c7fbc3bed76ddbb540c80b58c5d671ab98b96
+    - file: includes/AuditPlusAnomaliasService.php
+      size: 11500
+      sha256: 721aa753505c7b4dbf44b319aef93bda437843fea1bb08db5501854032aab41f
+    - file: includes/AuditPlusApiService.php
+      size: 4328
+      sha256: a30a061c0b3c02740606b347b04b20a36cb3067488106a30e3f14d5da910c663
+    - file: includes/AuditPlusAtividadesService.php
+      size: 16829
+      sha256: 13bb8379619b63357d3825aff77f1cc57c9374dfde2352292295a1f1c4589b7a
+    - file: includes/AuditPlusDiffHelper.php
+      size: 2228
+      sha256: 925457ae0f7261dc52f49811ffdffb63047cb6e7fa410a5a6f7778bee3f70eb4
+    - file: includes/AuditPlusEventosService.php
+      size: 5391
+      sha256: be059d4bf836e4a3747befa3f5dcf5c7b86500a42d91ab32d3dd8bec2691209f
+    - file: includes/AuditPlusExportHelper.php
+      size: 4481
+      sha256: 3dc4acd4d9797e1efcab01430f7d2758a64a11c1312d88628d0b0557b73577c0
+    - file: includes/AuditPlusMenuTabs.php
+      size: 1665
+      sha256: 3eb9c34e5095d2334cffe3de132a7af65bbe9db519cd3f49e3a80fdf6e2cc878
+    - file: includes/AuditPlusPlaceholder.php
+      size: 884
+      sha256: cace3e8008a3ff6ab3c55902af30690b0c71deed8ea41d6247d4d867b2ec771c
+    - file: includes/AuditPlusResourceMap.php
+      size: 2597
+      sha256: 177b10faf9a4d3d6907ceb4b526aee09cc52a310b31a80087965f7733b1c23ee
+    - file: includes/AuditPlusScheduleHelper.php
+      size: 1045
+      sha256: b2a5bf71b71fd4b14baf210d48911ccc99e81a2a8795b1e0f3e44495c56f0a96
+    - file: manifest.json
+      size: 1381
+      sha256: 0a7e14e4a8e5f30c3f30b9d9a85f968234d31e9daf2becf383f51f149ee6996b
+    - file: views/anomalias/anomalias.view.php
+      size: 4337
+      sha256: 43a2b67ced9eada7b8e9b0cc6a958454113d9ddee6a86f8072b0a3e6483a1339
+    - file: views/atividades/atividades.view.php
+      size: 8087
+      sha256: 6a9866d96312189c0bb3e2d9bb7263d75a12278584eb71b6c8cfde48814e36d0
+    - file: views/comparacao/comparacao.view.php
+      size: 5768
+      sha256: b9a8f0723281bbb509e5033b3e45d856841732350ddaec010b553dbe35c7f465
+    - file: views/configuracao/configuracao.view.php
+      size: 2487
+      sha256: 56206ab37bda24344131eee50edb2b7a51fa1bf7fcc098aa65abf39a35a3d264
+    - file: views/dashboard/dashboard.view.php
+      size: 5747
+      sha256: 16b195cdbdfc53f1913de4bebfa01d901ad78a124a67e47e40f4e20e7098ce51
+    - file: views/eventos/eventos.view.php
+      size: 3306
+      sha256: ae1bf1afd8b8d87805dbb28e5dbc236d72322338544dc681b0ed5c19adc140d9
+    - file: views/relatorios/relatorios.view.php
+      size: 8383
+      sha256: e2964aff83950f66d1de4a5f422174eece6bd8fdb3ba3fd7a18aec4996ed1c24
+    - file: views/timeline/timeline.view.php
+      size: 5133
+      sha256: 31857136eaaddfa06684e6117a9f9ccb92213df03843402314874c0bdacb0f18
+    - file: views/usuarios/usuarios.view.php
+      size: 6618
+      sha256: e5e15de997d812bdad1e2bc07343cd86673732e0a5ecc91f30f1b80d30209046
+- directory: CentroOperacoes
+  manifest:
+    id: centrooperacoes
+    name: Centro de Operações
+    version: '1.0'
+    namespace: CentroOperacoes
+  files_count: 7
+  files:
+    - file: .gitignore
+      size: 23
+      sha256: ad76d9f4a7e8cbac6d40283357f5c828204ac7995dfcdbc327472a9e60d803ed
+    - file: Module.php
+      size: 601
+      sha256: 9964dd8c73128678fe1fa62448de484aae6957ea50497acfb2473e02d7dc6e87
+    - file: README.md
+      size: 932
+      sha256: 4e5a962cca3df4dd9184c61e69e47dfb3542b246345980e06256b80c19eb1a63
+    - file: actions/CentroOperacoesViewer.php
+      size: 853
+      sha256: 7953609be0d6e5c231564e80ec2ca5cbd74dcd60ff73c4e9093cfb194281d69e
+    - file: assets/css/centrooperacoes.css
+      size: 1743
+      sha256: 319e9e7a8e6e1be9c3590bfd1ac077193f91bb2d7be73e57ff9cd9b8919499b6
+    - file: manifest.json
+      size: 526
+      sha256: 2488f60b9939ce3b10fffe21c653e7fdc8264bf9b9d8955c544e6fb8b12232b2
+    - file: views/centrooperacoesviewer.view.php
+      size: 1714
+      sha256: b482aa74f5105277ca36661a4324b8fec986b8ecd42a828f1417869860ba3a7b
+- directory: Explorer
+  manifest:
+    id: explorer
+    name: Explorer
+    version: '1.0'
+    namespace: Explorer
+  files_count: 45
+  files:
+    - file: DOCS/00_COMECE_AQUI.md
+      size: 6061
+      sha256: c4d5d9e2909d9d5e51d4e84fa26a28313ca274c2f2fb4351d759a801d305b1e1
+    - file: DOCS/ACAO_IMEDIATA.txt
+      size: 3141
+      sha256: e7055765d3193b4400b4ce17edf912fb79746c985160b1fa78bcc470ef4a6bec
+    - file: DOCS/ARQUITETURA_TECNICA.md
+      size: 15855
+      sha256: 5606910436cf5658c814192e04402df789c088c4a72158b6664e366faf86a658
+    - file: DOCS/ARVORE_DECISAO_PERMISSOES.md
+      size: 9599
+      sha256: 577f46adacc54e423cc5d50fa8a7e3d53be580656e6dabc89caa6293615adc67
+    - file: DOCS/CASO_REAL_DIAGNOSTICO.md
+      size: 5425
+      sha256: aaa1c7bd094ba18b3102f8a8d84cb33327aa314fef6a91aa7f7f0ce94be018ea
+    - file: DOCS/CHANGELOG_v1.1.md
+      size: 5506
+      sha256: cf908b005cd67371deaa8abcf76e234378e2eefc72e4e60bbbbee2fffa52be0d
+    - file: DOCS/DATABASE_MIGRATION.md
+      size: 2548
+      sha256: 4accd2a2035c9dc51a7f20d141cf6374dea38998a37713a2f5f108422b2d9848
+    - file: DOCS/DIAGNOSTICO_AVANCADO.md
+      size: 5644
+      sha256: e9dd73af8e4024f884470ca35f1cefdb01c3aef005ce64bd420abc99ebbb4844
+    - file: DOCS/INDEX.md
+      size: 6142
+      sha256: 2cf9741452c5223dcc881f5c13af623e96e925c75af3478e06713b6de7396523
+    - file: DOCS/LEIA_ME.txt
+      size: 7905
+      sha256: 941996bfd073f15ebcd61837f46a6dfe2a825f764eee82c0606400703a415b11
+    - file: DOCS/MIGRATION_v1.1.md
+      size: 4488
+      sha256: 21ae8d74e563de30b48304474ed98ff42452d94d1a21efcb74d974ed900a6df4
+    - file: DOCS/PHP_FPM_COMO_ROOT.md
+      size: 3631
+      sha256: e9c2731a3caa18a0645b106ae8ab703506082523de263d552669d063856ba3a0
+    - file: DOCS/PROXIMOS_PASSOS.md
+      size: 5773
+      sha256: b106c8cdbae0074843809ec97994d5d5b1745c6607456f6b7cce3ba58f06f806
+    - file: DOCS/README_RAPIDO.md
+      size: 1506
+      sha256: 92866a4ab686c43d56286c59f20c1590202a64d26a072b5edeb68de30b5de3e8
+    - file: DOCS/RELATORIO_FINAL.md
+      size: 9381
+      sha256: 5aedce494d1ea2e1549e3580406570ed04d1953ccea4290fcd6af51657c8c61b
+    - file: DOCS/SELINUX_BLOQUEANDO.md
+      size: 4536
+      sha256: f71789d2137f095c0b7a8bff40b619f92608465b5b2da03ce87587b675c68039
+    - file: DOCS/SOLUCAO_IMEDIATA_USR_T.md
+      size: 2089
+      sha256: 1fb2f9406711e665b942ca08521deea97dd794430e657aa5a176688b15c94c28
+    - file: DOCS/SOLUCAO_ROOT_PROPRIETARIO.md
+      size: 4096
+      sha256: d009aa83db77e703e1dc890f410800eb7dd2de19efb5a59e9f4ef93c34958e34
+    - file: DOCS/SUMARIO_DOCUMENTACAO.md
+      size: 8211
+      sha256: c801b89d953bdd233356c2af918e1584ee5cd46a6c00507b4a5c40a9d63f5645
+    - file: DOCS/SUMARIO_VISUAL.md
+      size: 9348
+      sha256: d690a11fa1a8cc6ea65aa9e11d62c92f7a954f512f43ed7a1835c416f1653411
+    - file: DOCS/TROUBLESHOOTING_PRODUCAO.md
+      size: 4517
+      sha256: b191e4237f1104078d355f4d5c78470033f40961c928226f7b72959c49207abe
+    - file: DOCS/check_explorer_permissions.sh
+      size: 3440
+      sha256: 928514049934623c04cf0823542c0a5459593e3995874db5d69e14af3ef29707
+    - file: DOCS/corrigir_permissoes.sh
+      size: 3972
+      sha256: 36084b24e3a4515f513d81fe991063f9ab3800b94846a81202cd2ce1927d7a21
+    - file: DOCS/fix_root_owner.sh
+      size: 1654
+      sha256: d559dfd98d073f7a36b0d35e5b40fe5b103bdd688d8a5754d6b862e1aea151c4
+    - file: DOCS/fix_selinux.sh
+      size: 2581
+      sha256: 0260006e2f0c3bf3d66a0ec473fa692bae410d01faaab4a5b7e8712f8b962b04
+    - file: DOCS/fix_selinux_definitivo.sh
+      size: 4414
+      sha256: 66b6ef8e0bebf499c8c7d3c43fcb8c36302e9816ad6a07584417e67423ce13c0
+    - file: DOCS/migrate_data.sh
+      size: 745
+      sha256: bfeecdbd5ea68a4ad29fc901ca3d39a1ad462ce0384f76eade31986da4f5aa6c
+    - file: DOCS/setup.sh
+      size: 1108
+      sha256: 18fa7e03b2eddebe6657f093cfdc42ab74c28b934e4631cb6d0733948b49ba82
+    - file: DOCS/setup.sql
+      size: 941
+      sha256: 30d339e5ece515f4d7deb6d51df94af802fb4c9363ed6d310896b591e176b7a9
+    - file: DOCS/test_permissions.sh
+      size: 5498
+      sha256: 41db3c5086bbb318e48bf4a56c54d0382e80d63da43dc5e8ccae2a0bcb65f699
+    - file: Module.php
+      size: 1062
+      sha256: 15e52fdc9c98f1023b6dba2896e24904db8f29a4afdb74206442b1d684001835
+    - file: README.md
+      size: 7747
+      sha256: e3d052fca8db91062ae29f20a8e3a662adec7cfe5bae13bf3ee66a94f9c96ead
+    - file: actions/ExplorerView.php
+      size: 3885
+      sha256: e9b99dc7029c85f263a7357b1c7999baa79ed0f6f4039a5e8857bb236bcac444
+    - file: actions/GetHostStatus.php
+      size: 4648
+      sha256: b102567793dedef69124102a230b52ca077a2691945fc1f37829bb9795f422f7
+    - file: actions/GetTree.php
+      size: 1484
+      sha256: 56f4c3ddee2a53584162258b0f3a0216fd647240f433e334805f898b4dd5cf07
+    - file: actions/SaveTree.php
+      size: 6029
+      sha256: 89e93bb5a5b9013dae16f970c372d8dcb400fdb89152d0d31425ada8dd78a2a5
+    - file: actions/SearchHosts.php
+      size: 2544
+      sha256: 77addf2aae04320c7eabcc8bd58ea4437b9d6ffbb148a42b572dce7cfb20b6a0
+    - file: assets/css/explorer.css
+      size: 32553
+      sha256: 55272e88c3710bcf48906fb6b891eca6273ba7937bc8857bc5a160d3b8739b6c
+    - file: assets/js/explorer.js
+      size: 54963
+      sha256: bb08d590296cd31da0034f9e42713210e8e8caaa0b64cb9d40a4914971b7583a
+    - file: config.php
+      size: 1666
+      sha256: 0121fbc63899b04171cdb0ca465e1b59a7a7777b8685cd17b00a3b16bb89d670
+    - file: manifest.json
+      size: 594
+      sha256: cf1c6b6de87c222956592c099d31235b7b90977ea32ac97a5df0066a746e6daa
+    - file: migrations/001_create_explorer_tree_table.php
+      size: 673
+      sha256: 27be9a7b01501def7399ab19487ee607e81db6681b3df1c6f8fb085d16856315
+    - file: tree_data.json
+      size: 679
+      sha256: 2b56e3294ff47134dfebcae617091eb592edc52516fa91cad1146dfce5574f56
+    - file: tree_data_backup.json
+      size: 473
+      sha256: e0418728c696632d5ac25a570db594c7f94c1fae130bafaffc11af70571510a4
+    - file: views/explorer.view.php
+      size: 8889
+      sha256: cccc6ffbc3c23b30493ef3029afca6f6da174d8101b9d73821b1a29ba367ed09
+- directory: GeoMap2
+  manifest:
+    id: geomap2
+    name: GeoMap 2 - Links
+    version: '1.0'
+    namespace: GeoMap2
+  files_count: 9
+  files:
+    - file: README.md
+      size: 2476
+      sha256: 035066279f3d6722e6bc583fefad51c9023ccd36864b90fe3f082ced497cf80b
+    - file: Widget.php
+      size: 832
+      sha256: bb8b93aace0bfd06d080b83f15764f7fd0056ba7a56280c7d203e6ac49885008
+    - file: actions/WidgetView.php
+      size: 12891
+      sha256: de933eb2bc8213c83c37486a173d84b71b322e99a6a33e5e10e1512ff2226173
+    - file: assets/css/widget.css
+      size: 4172
+      sha256: ef7302d5fabd48e139aa2a12245685bfe53bf4e1f2ac6f0dfbec4d2151226932
+    - file: assets/js/class.widget.js
+      size: 26532
+      sha256: 0ebaf58d80a6919fec9b4f65e6e9710abf32bcb459dc09f78053c15edd344510
+    - file: includes/WidgetForm.php
+      size: 1512
+      sha256: ffcc97e74009595e1657aeea02b95bd13de85d7caae138db4a10e877e75a8014
+    - file: manifest.json
+      size: 659
+      sha256: 287473191be6a8143f3f50f2b12cb3c5644a0cec2999fc87997b617046447209
+    - file: views/widget.edit.php
+      size: 1392
+      sha256: ec24ca79883f5d947294d4af0c10c8e3f330681f25934e3d8a9f9b63a44c13ea
+    - file: views/widget.view.php
+      size: 384
+      sha256: 0b36f45b5f409cd480b4d4b47e7174b66f62485982a16e4e1e9301eab2acac33
+- directory: GitOpsVersionamento
+  manifest:
+    id: gitops.versionamento
+    name: GITOps & Versionamento
+    version: 1.2.0
+    namespace: GitOpsVersionamento
+  files_count: 38
+  files:
+    - file: DATABASE_SECURITY.md
+      size: 10056
+      sha256: 5dcace7c9c43cea11bb098bda51155f2ad96068c7b05d54d0520342319c77b40
+    - file: Module.php
+      size: 1625
+      sha256: f44b8fcc350658db921c0eeb56dab3384c1098cb13e1bfd31905fffcdb759859
+    - file: README.md
+      size: 18800
+      sha256: 939e215b5759c510af78e11c95d1266779490978602d7d750c5f408f5b39d8f7
+    - file: actions/AccessControlHelper.php
+      size: 6388
+      sha256: 794bb2787042e1864f2e0d62d2bbd949cbca89b3ae10972daa579fec2bfdc241
+    - file: actions/AutoSyncTickAction.php
+      size: 5367
+      sha256: b7e0efa02fb345ec02c6298a56f54e11b848fa961096dcac77abf6b13285459c
+    - file: actions/BaseJsonAction.php
+      size: 19627
+      sha256: c9fc1897aa494138b67c3e02dca5295125200fa1f11d10a9df5c3a198fd5180a
+    - file: actions/CommitDetailAction.php
+      size: 1399
+      sha256: cab1fc98371fd9678e4244450a99d27d64282c06aa29627b90676ef563396a28
+    - file: actions/CommitViewAction.php
+      size: 2201
+      sha256: 307fb4a99c1d123ea7c14dd4d7ed130c5651d0e7e105b4dfdec716d2a5d65665
+    - file: actions/CommitsListAction.php
+      size: 2198
+      sha256: 7c3e5b5c6250c82f0495d1c072b4bc662296a9b248f87cf8566af28fcab084c8
+    - file: actions/DashboardAction.php
+      size: 1676
+      sha256: e3e25f7aed8923bb29f73af502b8f55260e3c4d052defb06d64ff52c02a77954
+    - file: actions/DbSetupAction.php
+      size: 5217
+      sha256: bace2b06ba8a1af8362169ccf9791a0c3379fd1f5c80f9f2ae80dcb1a1c712d3
+    - file: actions/GitConnector.php
+      size: 85891
+      sha256: bbbfdf7778360dfd03584d1406eae2606759a97835709c78d2cb931723b52965
+    - file: actions/GitOpsDb.php
+      size: 77496
+      sha256: 98257528b00a6107befcb8c4f49d158e46b7703c9d235376f5cdf38356914330
+    - file: actions/InfraScanAction.php
+      size: 1513
+      sha256: 2a600ff51ea9c69e1387537f2ec5cf2bebe16da2e869e210345f527250246efa
+    - file: actions/InfraSecurityMapper.php
+      size: 58447
+      sha256: 26c7478d8129ad599e49d484ba2cff0f6359eaf8a39ae319132e6a78e0e2dc47
+    - file: actions/LocalFsCollector.php
+      size: 32769
+      sha256: c07694c7279c40ab7d5001ea3f26a3dd67db0fb64a122db4a8a9ae4729a664e0
+    - file: actions/OverviewApiAction.php
+      size: 1609
+      sha256: f42aa814b184af123ba3c8afebe128715d96667e8752eb54dc53f010a99773e6
+    - file: actions/RepoDeleteAction.php
+      size: 934
+      sha256: 475c7bdad81e31ce29985083e09b0cc9922fe1bcdceaedb8cd0b18a383030a19
+    - file: actions/RepoSaveAction.php
+      size: 785
+      sha256: 46fa1abf7bff34414cf145835a7b22f673b28d7d9f874b56207ab17dd683108d
+    - file: actions/RepoTestAction.php
+      size: 2356
+      sha256: 7b17cad5471e9392438bbf365b363e4fd4ace1b5e2ff721c190853c360972353
+    - file: actions/RollbackAction.php
+      size: 9116
+      sha256: fcdb94e56685a1dcd4f7cdb0af41cfc813000411afa0861c1524e25fbb399618
+    - file: actions/SettingsAction.php
+      size: 2197
+      sha256: a9904fa07464a597346cd6007f834d68616e967a44bf305a4e6205fdeb972ee9
+    - file: actions/SettingsSaveAction.php
+      size: 3503
+      sha256: 1119d824775b630200d1054970ded1fbd6250bb8bed4919a5c73e367760f4407
+    - file: actions/SshGitConnector.php
+      size: 28280
+      sha256: 6017e4d5420b36aef2c11f4be704587bc3670c95c759db3c6572a7382b393e76
+    - file: actions/SshKeyAction.php
+      size: 2175
+      sha256: b2b4a46955f794b7744d83dfb5d4f088e7dbbea770ae7cb42438fd795418357a
+    - file: actions/SshKeyManager.php
+      size: 9574
+      sha256: 1e1003a45486e33ad0137431b45efc79a7bdd90f848387c3fecaf7b9fb091abc
+    - file: actions/SyncRunAction.php
+      size: 2206
+      sha256: 1089107718afab782e0f74c7b3e06048e112ee3317e3a4182c76110190a0bd72
+    - file: actions/ZabbixExporter.php
+      size: 48805
+      sha256: 244a13e99b161c8d814e0e3209abf6d50441f0dfbf8128e7198df8a5a981295b
+    - file: assets/css/gitops.css
+      size: 18373
+      sha256: ffc02cc6e39c9dc7b37505e95e5d9325220a50ff79fbd1d9631dd57038a105b1
+    - file: assets/js/gitops-autosync.js
+      size: 2459
+      sha256: 779e3130cbce7c3e38ab1b978997cce94e84f66c851fb61fdbb5724eba0475bc
+    - file: manifest.json
+      size: 2606
+      sha256: 6a077bdb1b5eda2ce977e5e638ac6e0f7141b5062a36ab049410efac4c5e5076
+    - file: sql/01_provision_pgsql_role_and_db.sql
+      size: 1811
+      sha256: 47c852e95e5b8e5a5a6f878849e029d8451e38112e8e72c8da8a7d972a3cea1b
+    - file: sql/schema_mysql.sql
+      size: 3238
+      sha256: e7d13230def77250127fa4a762134fb0ddfaa88f139fc531a31302be8c271667
+    - file: sql/schema_pgsql.sql
+      size: 3328
+      sha256: 4d48e615cd3ad73613a380aef2c338006d02403e232147ca7b9ba6ec13dc909a
+    - file: sql/schema_sqlite.sql
+      size: 2823
+      sha256: 6eb5fd110add7ae19bce5b255069b48c455f08f6bb293a7d5837b33634deb27c
+    - file: views/gitops.commit.view.php
+      size: 26023
+      sha256: 4a6e5a73d052dd625446d784f63a6fee43ab3c63db980998f6164a17b97ae4da
+    - file: views/gitops.dashboard.php
+      size: 22098
+      sha256: 3228a0a0836aec5506b50a5676616cb428f7aa752b7f1ffc49b85fc0247ff0d1
+    - file: views/gitops.settings.php
+      size: 89379
+      sha256: 9b42e2c62e67707bc5eaebe27b7f56cdb4ad89abb61c0e153927830dc011fc9f
+- directory: MultiItemValues
+  manifest:
+    id: multiitemvalues
+    name: Item values (table)
+    version: 1.4.0
+    namespace: MultiItemValues
+  files_count: 20
+  files:
+    - file: README.md
+      size: 8463
+      sha256: 1731d42a98b36bd8d87f9b3324f46e58d48305a4ea5cbb199e8200dab8ce633d
+    - file: README.txt
+      size: 8181
+      sha256: 5dd1194aad236659eff38188a30815c1a1ed99d2a27466dc07d5ff34e885c9ab
+    - file: SECURITY_PROTOCOL.md
+      size: 2266
+      sha256: 271bd01b8d1a20e68bfeff9c5fcf60ecf37f72988fc26cdd9aa167f20b231cc7
+    - file: Widget.php
+      size: 495
+      sha256: f7ee51e58a566e66c65b48147b287fd4269cc0b5a0dc0218ec1f727120ea3fc8
+    - file: actions/WidgetView.php
+      size: 1019
+      sha256: 034be715d91b5e547ee8d64ae17aded5779c6db0b75d530d61831e54d1907109
+    - file: assets/css/widget.css
+      size: 1460
+      sha256: edaf6a9044f3bdd2dcddbd942c1f120a2782e98047a9dab9f1b0a5b8df927b1a
+    - file: assets/js/class.widget.js
+      size: 10889
+      sha256: a20a3adc71a85f65ea6b87f6acaca605203c52fcbe16e28812a5d202edca7660
+    - file: includes/CertificateTableService.php
+      size: 5191
+      sha256: f8ecbf89486ce0d711fd5fbe767fcd11e624bbb5edc809763f8f57a5d5abfaa7
+    - file: includes/ColumnsField.php
+      size: 3582
+      sha256: c6ec10e5c7851637b2f1a6d0c86172810ebcdc39ed7ed4e6c41fe903424d3907
+    - file: includes/ColumnsFieldView.php
+      size: 9178
+      sha256: 3b9ad8bf7a2645d26fab2a641dad6886b6e39c1156e06223d4d085847fa1abf9
+    - file: includes/ItemValuesService.php
+      size: 4325
+      sha256: 69bb0f5ca8c6686f36572db221b43dd8e6229b87b45face18609a178e480226f
+    - file: includes/ThresholdColor.php
+      size: 1288
+      sha256: 2b83727c26849844db574fd3fc191cbc7a2ca5b43d9423c0fcad726e05dbaa10
+    - file: includes/WidgetForm.php
+      size: 2022
+      sha256: 036ed190171e4f4b2497a396f26e83eb62fc7bfed0fb5911bdd0e84cc55aaf77
+    - file: manifest.json
+      size: 727
+      sha256: b104ab34a8e12d980334a59ef4ece41dc63929641ca8715b0b78a3fbeeda4320
+    - file: tests/columns.php
+      size: 4198
+      sha256: 2eae07cd07e466d7f07a7e490d634da2d62462c4fcbcbbd682203c3e50f8d375
+    - file: tests/expiration.php
+      size: 4581
+      sha256: fde1769239507a30d93bc4eef4a6d09d8b95b108adcf5567f87df4831633c539
+    - file: tests/service.php
+      size: 8254
+      sha256: f8ad6884815e43b15de54a2dc8294d5fd7e7b65c56b28499fdd120c180a861c4
+    - file: tests/thresholds.php
+      size: 3138
+      sha256: 70d01952f668f553ef3dbc7a486ea0d682e194b794e141aefa1ff1e8af53fe59
+    - file: views/widget.edit.php
+      size: 2151
+      sha256: c0f1e69ef69856ae5a269e7d334d8731725cab7cf0681326219f8318540ae8c0
+    - file: views/widget.view.php
+      size: 4430
+      sha256: 9151e6ab4b5b050d4928605db1938bbc14e616d2e444781617f3e739a7bce97e
+- directory: SLA
+  manifest:
+    id: sla
+    name: SLA
+    version: '1.0'
+    namespace: SLA
+  files_count: 20
+  files:
+    - file: .gitignore
+      size: 6
+      sha256: 09396c3a043e0e3bed76a97baac032571e4115dcbc17c4d4f78c1258aa8bc8a4
+    - file: DOCS/EXAMPLES.md
+      size: 11527
+      sha256: 17cbadec5261d22b962c234896d87177bb095b18937ba251cb36a3f131269b24
+    - file: DOCS/INSTALL.md
+      size: 6160
+      sha256: aa1022f3c7c01cde8930cadf96b68107329102c3e169adc90eca2b4c9e7176a3
+    - file: DOCS/README.md
+      size: 5920
+      sha256: 06561615fb795c75dc8701954f326caac1d48c10b2d8117e4f64d804b0cca024
+    - file: DOCS/REINICIAR_APACHE.sh
+      size: 640
+      sha256: b2fae9ec7e31267bf98ed2e94620b9569c72deedda468f86c247aaec2614490b
+    - file: DOCS/diagnostico.sh
+      size: 1569
+      sha256: f7ae3a63841badd96b699ca6e720dc955aef3e3192625f1db667ee0f475bb29a
+    - file: Module.php
+      size: 1168
+      sha256: 82a2d3bbed4580e17e24e501ca63a26817b9ec2d403b1dfb7b9f5513c7b31a0f
+    - file: actions/CheckHousekeeping.php
+      size: 5234
+      sha256: d1dfa2ee5fcff036b6878673e3dd667c4dfe95851bdf6dcf9b5e1cbab19f8d3b
+    - file: actions/SlaHistory.php
+      size: 9267
+      sha256: fe0975882bdb1c3f12f41a7e1ca3ad11cdfbb566afc3c9d9938f698fb732546e
+    - file: actions/SlaHistoryReport.php
+      size: 10072
+      sha256: 3f453d885ccf03114ffa9bb1c20210f819fe3612c741578153e03e42cc83b63a
+    - file: actions/SlaReport.php
+      size: 4457
+      sha256: 5210fef45daf15e3e0e9f9dc8a6c867194b597179cb7cfc1da1438967e364a61
+    - file: actions/SlaView.php
+      size: 13871
+      sha256: eeac42e59e6e9e02fc1ac29b84f165dbac35ca61c71baf23aa41be0f533ddb18
+    - file: assets/css/sla.css
+      size: 66273
+      sha256: 17be33683472968cab3333c5aa8118b0757229eaa08bd2bcdabe701c2ef4a6d6
+    - file: includes/SlaHelper.php
+      size: 32268
+      sha256: c53a2ae821f507afe8872273854c59e1d93dd2e6b37c2a9ed0788a9a2a059ab2
+    - file: manifest.json
+      size: 694
+      sha256: a5a08838a461e273986d94a49fef78931b0ba5b088c0ad44163dd2c12aed1b47
+    - file: views/sla.history.report.php
+      size: 11833
+      sha256: 4abd43716f33a344a429ac26fc92caee4e79b2403ed9af1c9936eab75e77ae2a
+    - file: views/sla.report.php
+      size: 19677
+      sha256: 167a4cf417f97bec542a5c16ef36f62d62ffef7a0cc882b4d56993f631f52a2a
+    - file: views/sla.report.php.backup
+      size: 25922
+      sha256: 37999dbfe085b3185f2a4b47b2a8195588fcb7cdca0aa0925c259dcaf454f0d9
+    - file: views/sla.view.js.php
+      size: 3586
+      sha256: d905158c448f8a4b05c43fb5b5b2622fb7da61ab851286da2de72719f8de72c8
+    - file: views/sla.view.php
+      size: 74547
+      sha256: 3274d60a06540ceb2bd035586a4bba4a57f5b0e9fa1fe55cd55105d8be880c07
+- directory: SalaControle
+  manifest:
+    id: salacontrole
+    name: SalaControle
+    version: '1.0'
+    namespace: SalaControle
+  files_count: 55
+  files:
+    - file: .gitignore
+      size: 23
+      sha256: ad76d9f4a7e8cbac6d40283357f5c828204ac7995dfcdbc327472a9e60d803ed
+    - file: Module.php
+      size: 759
+      sha256: 8de5455c3186655e4de86bde07ba36de2940db762a9aa7f275cdf87a3cdc0e7a
+    - file: TECNICO.MD
+      size: 30624
+      sha256: e1102d468d59e02abb1843cde31e73117a277bccbb6cfac33655f8fa0ee90178
+    - file: actions/BmcIncidentes.php
+      size: 4023
+      sha256: a2c3118281a3ea9be9afe3a17b4a707429362f769aebb74e398df1311c98fd71
+    - file: actions/CallPIAAPI.php
+      size: 8888
+      sha256: 989ebea20507c9d738a1ae792ec9785a6bc441695ac608f20fa2531a34795406
+    - file: actions/CongelarProblema.php
+      size: 80400
+      sha256: 9b582079ba46050163e625ffacbfe4b2762edfdbafd3619efe4a8497e2b587c6
+    - file: actions/DescongelarProblema.php
+      size: 8826
+      sha256: 5b15f92d08382779203896d39a69dc1d6ab50c6e85dfa3c10b3af8bcd95e45cc
+    - file: actions/DesreconhecerProblema.php
+      size: 2363
+      sha256: b3b5c99e2b40571cafe4d7d059e8f9d8b4b8b049a28ce4c4195cfabea8667d41
+    - file: actions/ExecutarScript.php
+      size: 6592
+      sha256: 11d2b81f1849cc76035154703a7f6cd5d902f43d1901f8cef24e8321ae7632c0
+    - file: actions/FecharProblema.php
+      size: 3412
+      sha256: d3fedf7f55df3ec52c3f39149b9ca821e8f87add54c9abf6ef873d8a1002cb73
+    - file: actions/FreezeItemTrait.php
+      size: 35712
+      sha256: e4a2b60eb2e7e590bab1d8bf136e55cb5bda808b9cb57f641e03002b3270518f
+    - file: actions/GetModuleConfig.php
+      size: 2331
+      sha256: 63a548296c5df1139f9d17ebd8ac76748fe87f7dd718c3c202c25af6b8426ae2
+    - file: actions/GetPIAConfig.php
+      size: 2950
+      sha256: e7850da0a35b635e956a149eae12ae81a9e9fb35b00b771394b7d554b2e2aece
+    - file: actions/HistoricoProblemaIA.php
+      size: 10072
+      sha256: 24386f8d90988e38afc02d4ff24eddbd23cd10814088e3fe71565638c7802d54
+    - file: actions/MaintenanceScheduleTrait.php
+      size: 12499
+      sha256: 952679e6ceccfc862c9f1bf3e57490e426c815ec4e4bae9f5032021015304a13
+    - file: actions/ManutencoesDoDia.php
+      size: 1333
+      sha256: e511af6e91f2ebf42c7b68602ef9fa1415975cd4b804b968296cf8f7c0c95567
+    - file: actions/MarcarComoCausa.php
+      size: 4035
+      sha256: 0a23f11c732bd54c9c6ed44d6847fd68889a03f28727f0a981b335cf4657fb44
+    - file: actions/MarcarComoSintoma.php
+      size: 5036
+      sha256: de3af844e665a40f60a28ca32a64c7b7229d8af9f3db1611d650a3840d204533
+    - file: actions/ObterScripts.php
+      size: 1726
+      sha256: 9ecaa155f8737d84764e0a61b0517c52ceae71c84f18c4d97b966e645a77bfeb
+    - file: actions/ProblemasAtivos.php
+      size: 53488
+      sha256: 7ad52dd2d4cd89212e9c12d08dcd4ac8db7b91559b94b9e9170692b9c528b5eb
+    - file: actions/ProblemasAtivosJson.php
+      size: 1591
+      sha256: 0e9ba5bf74f5d8d19c536574316a01ceacfaa68645d34a1b187d0e553c2df902
+    - file: actions/ReconhecerProblema.php
+      size: 5513
+      sha256: 97d0dfde8e62cac44e55cb90092af916a1bccbcd0c332f80775a29115a138d0a
+    - file: actions/SalaControleLogger.php
+      size: 486
+      sha256: 1801ced626f284beeb1e4baa28bb0fbd2d57f75b22d79186a223c7605f597cbc
+    - file: actions/ScriptExecutionTrait.php
+      size: 1177
+      sha256: d5d7e571d989c467d42fe9f09496c723c1ab9c5fa11e17abf6d705fb5fde8506
+    - file: actions/UsdConfig.php
+      size: 4113
+      sha256: d1d2ecf1051925cac410b20fe10ff16dba32f36185f6119e2a82533a38e80663
+    - file: actions/UsdProxy.php
+      size: 13928
+      sha256: f8ab94215a0a12a0eeab9ffd1dadde431a7b02821908d81c0ddff586e1b3a4e8
+    - file: assets/css/bootstrap-icons.min.css
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - file: assets/css/bootstrap-scoped.css
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - file: assets/css/bootstrap.min.css
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - file: assets/css/estilos.css
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - file: assets/css/font-awesome.css
+      size: 102721
+      sha256: 058b778bdb77031678050675c282aa806c08aae99264dacffc44a3bbfe9db7fe
+    - file: assets/css/fontawesome-all.min.css
+      size: 102025
+      sha256: 1edb1725a9ea8ca4dcf2f5508cee183218aa1685e47c1b23056717f754f58ebf
+    - file: assets/css/problemas-ativos.css
+      size: 144351
+      sha256: 3fb5c760b0a0c8d0a90a78405703c926cfea03fca01b5776df8458d59a0dcda4
+    - file: assets/css/style.css
+      size: 729
+      sha256: 64bc65dce4ebd7a2a1d2f14f561ed24916c6dfec6d6fbd83991409ed8000b334
+    - file: assets/js/GUIA_DEBUG_CONSOLE.py
+      size: 9683
+      sha256: 28ee3d955512e0609a5d7b395d3593db6627381f9c79adb55e6452b3079ad283
+    - file: assets/js/add_browser_debug.py
+      size: 7015
+      sha256: f470abecba5a39703f29da0de136a788931d02dc9da51f4c886e447727c49f01
+    - file: assets/js/bootstrap.js
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - file: assets/js/problemas-ativos.js
+      size: 247996
+      sha256: f8c2d45677f59c57a4bf6fb40d159068ef9d0a00be26c696daeaf1ac3c58eee4
+    - file: assets/js/scripts.js
+      size: 0
+      sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    - file: assets/webfonts/bootstrap-icons.woff
+      size: 180288
+      sha256: f55513b7b591cb84a3b87ff0e34ea24d4831d6fedc22e54b911ca64b5b544a15
+    - file: assets/webfonts/bootstrap-icons.woff2
+      size: 134044
+      sha256: 6c75710364a1ca5604267716f6d28997b26319fdb078cf11e0b42ab66ff2ea61
+    - file: assets/webfonts/fa-brands-400.ttf
+      size: 187208
+      sha256: 20c4a58bc9d1d69e935d06f1528923646a715be5e218665655cade8f5f1b8c00
+    - file: assets/webfonts/fa-brands-400.woff2
+      size: 108020
+      sha256: 748332090c4b8e20f95d0ff59f0be20fa9c889359d3b36d4b886d73376054207
+    - file: assets/webfonts/fa-regular-400.ttf
+      size: 63952
+      sha256: 528d022dce6725f8a0811fd91d8e6513445c81ef33353a5c3234eab932551abf
+    - file: assets/webfonts/fa-regular-400.woff2
+      size: 24948
+      sha256: 8e7e5ea1b15f62ab14dbd41768e8fbcd21cc859a4ea5da812457ee714299fb35
+    - file: assets/webfonts/fa-solid-900.ttf
+      size: 394628
+      sha256: 67a65763c7f80903d81603bbeb9049fc2bf28508479b83ed011fe24c71fa950a
+    - file: assets/webfonts/fa-solid-900.woff2
+      size: 150124
+      sha256: 7152a6933ee3d690ec2af3d09da9d701723d16aa3410a6d80f28ff8866f3b880
+    - file: assets/webfonts/fa-v4compatibility.ttf
+      size: 10172
+      sha256: 0515a423f828ce4e6accf92a2ea0b03d19d31cc86d9af0373291e1fd4db5f348
+    - file: assets/webfonts/fa-v4compatibility.woff2
+      size: 4564
+      sha256: 694a17c3d9d6c05f8aac63c544615552a4b220e9a4de863d87341a6bcfc1bc8d
+    - file: config.php
+      size: 4689
+      sha256: fd5cf6cd6b41515b75994f8a6765d5e1b6826567ee7ad9a01b388e0f76338bef
+    - file: manifest.json
+      size: 1580
+      sha256: 4049cb97e58ee68ca237e63b1df233fef3be94615c9fa436f3973cc40fb243ff
+    - file: views/problemas.ativos.php
+      size: 105928
+      sha256: 55cc7551d4ba8f867ecd37d745790339d87a3639e45d5f21eae1f6b32017f57c
+    - file: views/problemas.ativos.php.backup
+      size: 34125
+      sha256: bf7e6b55bd23ad5dc279f832b1a906e05610cf1550e83d961bf47e36645784b3
+    - file: views/problemas.reconhecer.php
+      size: 331
+      sha256: a7740f2b3b26205f838c170a9cca386994de811fd21a96da4f355bfa1d345d01
+    - file: views/usd_configuracao.php
+      size: 8719
+      sha256: 0f7259b8754731b5e8c88c74183d19a72aeb8937f408175dcd6c1f4e32c8da12
+- directory: _ModuloBase_Zabbix7.x
+  manifest: null
+  files_count: 1
+  files:
+    - file: README.md
+      size: 2868
+      sha256: e91f2fffef34a053fc19d82f9e6843cdbd8b3840bd1a0475127e0997662e076e
+- directory: _ModuloBase_Zabbix8.x
+  manifest: null
+  files_count: 1
+  files:
+    - file: README.md
+      size: 2868
+      sha256: 543d65c218be0f8031a6ada6d803d80e4ed523587cc4b9098b06d098b0d374e9

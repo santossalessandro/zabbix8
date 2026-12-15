@@ -1,0 +1,11 @@
+# Macros Globais (macros secretas mascaradas)
+- globalmacroid: '2'
+  macro: '{$SNMP_COMMUNITY}'
+  value: public
+  description: ''
+  type: '0'
+- globalmacroid: '3'
+  macro: '{$TRAPPER.ALLOWED_HOSTS}'
+  value: 127.0.0.1,::1
+  description: ''
+  type: '0'

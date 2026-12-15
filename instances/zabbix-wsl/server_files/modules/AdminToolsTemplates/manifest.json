@@ -1,0 +1,31 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.templates",
+    "name": "Ferramentas Administrativas - Templates",
+    "namespace": "AdminToolsTemplates",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Gerenciamento completo de templates: editor com abas, importador com análise de similaridade, lixeira com restauração e tagger em massa.",
+    "actions": {
+        "admintools.template.editor": {
+            "class": "TemplateEditorAction",
+            "view": "admintools.template.editor"
+        },
+        "admintools.template.trash": {
+            "class": "TemplateTrashAction",
+            "view": "admintools.template.trash"
+        },
+        "admintools.template.massupdate": {
+            "class": "TemplateMassUpdateAction"
+        },
+        "admintools.template.tagger": {
+            "class": "TemplateTaggerAction",
+            "view": "admintools.template.tagger"
+        },
+        "admintools.template.importer": {
+            "class": "TemplateImporterAction",
+            "view": "admintools.template.importer"
+        }
+    }
+}

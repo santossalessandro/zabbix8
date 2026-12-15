@@ -1,0 +1,123 @@
+# Auditoria de Segurança & Hardening (Protocolo P0 -> P3)
+score: 15
+risk_level: Crítico
+vulnerabilities_count: 11
+critical_count: 1
+high_count: 4
+medium_count: 5
+low_count: 1
+passed_count: 5
+total_checks: 16
+findings:
+  - id: P1-03
+    phase: P1
+    severity: critico
+    status: fail
+    title: Macros sensíveis armazenadas em Texto Claro (em vez de Secret Text / Vault)
+    finding: 'Detectadas 2 macro(s) sensíveis como Text: Global {$SNMP_COMMUNITY}, Host(10328) {$ORACLE.EXPIRE.PASSWORD.MIN.WARN}.'
+    remediation: Converta essas macros para Secret text (type=1) ou integre com HashiCorp Vault / CyberArk (type=2).
+  - id: P0-01
+    phase: P0
+    severity: alto
+    status: fail
+    title: Frontend Zabbix operando sem HTTPS/TLS (HTTP puro)
+    finding: Acesso atual em HTTP sem certificado TLS ativo detectado em /etc/zabbix/nginx_ssl.conf, expondo sessões, cookies e tokens Bearer na rede.
+    remediation: Habilite TLS 1.2/1.3 no Nginx ou em um Reverse Proxy com redirecionamento 301 HTTP→HTTPS e cabeçalhos HSTS/CSP/X-Frame-Options.
+  - id: P0-03
+    phase: P0
+    severity: alto
+    status: warn
+    title: Permissões amplas em arquivos/diretórios críticos do Zabbix
+    finding: 'Problemas detectados no filesystem: /etc/zabbix/web/zabbix.conf.php legível por todos os usuários do SO (mode 0664).'
+    remediation: Restrinja zabbix.conf.php e zabbix_server.conf para 0640 (dono zabbix/root) e garanta 0755 (sem escrita para outros) nos diretórios de scripts.
+  - id: P0-05
+    phase: P0
+    severity: alto
+    status: fail
+    title: Sessões sem expiração automática (autologout=0) ou autologin ativo
+    finding: 'Contas ativas com risco de sequestro de sessão: sessão sem expiração (autologout=0) em: Admin.'
+    remediation: Defina autologout entre 15m e 1h e desative autologin em todas as contas administrativas.
+  - id: P1-02
+    phase: P1
+    severity: alto
+    status: fail
+    title: Política de senhas do Zabbix abaixo do padrão corporativo
+    finding: 'Fraquezas detectadas: tamanho mínimo atual é 8 caracteres (recomendado >= 12); regras de complexidade incompletas (passwd_check_rules=8).'
+    remediation: Em Users → Authentication, configure Minimum password length >= 12 e ative todas as regras de complexidade (maiúsculas, minúsculas, dígitos, símbolos e bloqueio de senhas fáceis).
+  - id: P0-02
+    phase: P0
+    severity: medio
+    status: warn
+    title: Hardening de diretivas PHP abaixo do recomendado
+    finding: 'Apontamentos em php.ini / php-fpm: expose_php=On (expõe cabeçalho X-Powered-By: PHP/8.5.13); session.cookie_httponly desativado.'
+    remediation: Configure expose_php=Off, display_errors=Off, session.cookie_httponly=On (e session.cookie_secure=On quando HTTPS estiver ativo) em /etc/php*/conf.d/99-hardening.ini.
+  - id: P1-01
+    phase: P1
+    severity: medio
+    status: warn
+    title: Conta padrão 'Admin' (Super Admin) ativa
+    finding: 'A conta padrão Admin está ativa (Super Admins ativos: 1 — Admin).'
+    remediation: Crie contas nominais individuais com MFA/LDAP/SAML para rastreabilidade e restrinja/desabilite a conta genérica Admin em produção.
+  - id: P1-04
+    phase: P1
+    severity: medio
+    status: warn
+    title: Tokens de API Zabbix sem data de expiração definida
+    finding: '2 token(s) ativo(s) sem expiração (expires_at=0): Zabbix Hub, zabbix-mcp-server.'
+    remediation: Configure rotação periódica (90 ou 180 dias) em Users → API tokens.
+  - id: P1-05
+    phase: P1
+    severity: medio
+    status: warn
+    title: Conexão Frontend → PostgreSQL sem criptografia TLS habilitada
+    finding: $DB["ENCRYPTION"] está desativado em /etc/zabbix/web/zabbix.conf.php.
+    remediation: Habilite TLS no PostgreSQL e configure $DB["ENCRYPTION"] = true com certificados CA em zabbix.conf.php para ambientes de produção.
+  - id: P2-02
+    phase: P2
+    severity: medio
+    status: warn
+    title: Hosts monitorados sem criptografia Agent TLS/PSK
+    finding: '1 de 1 host(s) ativo(s) comunicam em texto claro (tls_connect=1): Zabbix server.'
+    remediation: Configure TLSConnect=psk e TLSAccept=psk (ou certificados) nos Zabbix Agents e nos hosts.
+  - id: P2-03
+    phase: P2
+    severity: baixo
+    status: warn
+    title: Servidor Zabbix em modo Standalone (sem redundância HA)
+    finding: Apenas 0 nó ativo e 0 nó standby detectado(s).
+    remediation: Para produção crítica, adicione um segundo nó zabbix-server com HANodeName apontando para o mesmo PostgreSQL altamente disponível.
+  - id: P0-04
+    phase: P0
+    severity: ok
+    status: pass
+    title: Conta anônima 'guest' desabilitada
+    finding: Usuário guest encontra-se desativado ou restrito pelo grupo Guests.
+    remediation: Manter o grupo Guests sempre desabilitado.
+  - id: P2-01
+    phase: P2
+    severity: ok
+    status: pass
+    title: Comunicação com Proxies protegida (ou sem proxies abertos)
+    finding: 'Proxies registrados: 0 (nenhum em comunicação aberta sem criptografia).'
+    remediation: Ao adicionar novos proxies, configurar PSK ou TLS obrigatório desde o início.
+  - id: P3-01
+    phase: P3
+    severity: ok
+    status: pass
+    title: Audit Log nativo do Zabbix habilitado
+    finding: Trilha de auditoria ativa no Zabbix (auditlog_enabled=1).
+    remediation: Manter retenção adequada de auditoria no Housekeeping.
+  - id: P3-02
+    phase: P3
+    severity: ok
+    status: pass
+    title: Housekeeping de histórico e auditoria ativo
+    finding: Retenção automática configurada (hk_audit_mode=1, hk_history_mode=1).
+    remediation: Revisar periodicamente o crescimento de disco do banco.
+  - id: P3-03
+    phase: P3
+    severity: ok
+    status: pass
+    title: Versionamento & Disaster Recovery GitOps automático ativo
+    finding: 1 repositório(s) Git ativo(s) com sincronização automática a cada 15 min.
+    remediation: Realize testes periódicos de Dry-Run (importCompare) para validar a recuperabilidade.

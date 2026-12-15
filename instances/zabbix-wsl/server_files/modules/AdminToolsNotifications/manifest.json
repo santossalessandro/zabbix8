@@ -1,0 +1,21 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.notifications",
+    "name": "Ferramentas Administrativas - Central de Notificações",
+    "namespace": "AdminToolsNotifications",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Central de mensagens e notificações entre usuários: receber, enviar, marcar como lido e excluir notificações com badge de contador.",
+    "actions": {
+        "admintools.notifications": {
+            "class": "NotificationsAction",
+            "view": "admintools.notifications"
+        },
+        "admintools.notification.message": {
+            "class": "NewMessageAction",
+            "view": "admintools.notification.message",
+            "layout": "layout.json"
+        }
+    }
+}

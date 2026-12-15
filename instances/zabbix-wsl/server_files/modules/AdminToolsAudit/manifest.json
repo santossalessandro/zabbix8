@@ -1,0 +1,28 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.audit",
+    "name": "Ferramentas Administrativas - Auditoria",
+    "namespace": "AdminToolsAudit",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Auditoria detalhada das ações no Zabbix: lista de registros, relatórios gerais com filtros avançados e exportação CSV para compliance.",
+    "actions": {
+        "admintools.audit.list": {
+            "class": "AuditList",
+            "view": "admintools.audit.list"
+        },
+        "admintools.audit.general": {
+            "class": "AuditGeneralAction",
+            "view": "admintools.audit.general"
+        },
+        "admintools.audit.reports": {
+            "class": "AuditReportsAction",
+            "view": "admintools.audit.reports"
+        },
+        "admintools.audit.reports.export": {
+            "class": "AuditReportsExportAction",
+            "layout": "layout.json"
+        }
+    }
+}

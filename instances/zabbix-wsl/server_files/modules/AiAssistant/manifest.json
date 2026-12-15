@@ -1,0 +1,42 @@
+{
+    "manifest_version": 2.0,
+    "id": "ai.assistant",
+    "type": "module",
+    "name": "AI Assistant (MCP)",
+    "namespace": "AiAssistant",
+    "version": "2.7.0",
+    "author": "Alessandro Santos",
+    "url": "",
+    "description": "Chat flutuante com IA integrado ao Zabbix, MCP Server com 3 níveis opcionais de interação da IA (Diagnóstico/Watchlist, Remediação com aprovação e Webhook 24/7), janela redimensionável e suporte a múltiplos LLMs.",
+    "actions": {
+        "ai.assistant.settings": {
+            "class": "SettingsAction",
+            "view": "ai.assistant.settings"
+        },
+        "ai.assistant.settings.save": {
+            "class": "SettingsSaveAction",
+            "layout": "layout.json"
+        },
+        "ai.assistant.chat": {
+            "class": "ChatAction",
+            "layout": "layout.json"
+        },
+        "ai.assistant.status": {
+            "class": "StatusAction",
+            "layout": "layout.json"
+        },
+        "ai.assistant.alerts": {
+            "class": "AlertsAction",
+            "layout": "layout.json"
+        }
+    },
+    "assets": {
+        "css": [
+            "ai-chat.css"
+        ],
+        "js": [
+            "ai-chat.js"
+        ]
+    },
+    "config": {}
+}

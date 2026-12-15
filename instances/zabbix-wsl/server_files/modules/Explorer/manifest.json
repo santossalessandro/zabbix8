@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2.0,
+  "id": "explorer",
+  "name": "Explorer",
+  "version": "1.0",
+  "namespace": "Explorer",
+  "description": "Módulo de Visualização de Hosts em Árvore",
+  "author": "PROCERGS",
+  "actions": {
+    "explorer.view": {
+      "class": "ExplorerView",
+      "view": "explorer.view"
+    },
+    "explorer.get_tree": {
+      "class": "GetTree"
+    },
+    "explorer.save_tree": {
+      "class": "SaveTree"
+    },
+    "explorer.get_host_status": {
+      "class": "GetHostStatus"
+    },
+    "explorer.search_hosts": {
+      "class": "SearchHosts"
+    }
+  },
+  "assets": {}
+}

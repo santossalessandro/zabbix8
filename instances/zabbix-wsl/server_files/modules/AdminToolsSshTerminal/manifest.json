@@ -1,0 +1,29 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.ssh.terminal",
+    "name": "Ferramentas Administrativas - Terminal SSH",
+    "namespace": "AdminToolsSshTerminal",
+    "version": "2.4.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Terminal SSH web com controle granular de permissões por usuário, emulação xterm.js completa, painel oculto até conectar, servidores salvos (sem senhas), limite de 5 sessões, TOFU e auditoria.",
+    "actions": {
+        "admintools.ssh.terminal": {
+            "class": "SshTerminalAction",
+            "view": "admintools.ssh.terminal"
+        },
+        "admintools.ssh.terminal.api": {
+            "class": "SshTerminalApiAction",
+            "layout": "layout.json"
+        }
+    },
+    "assets": {
+        "css": [
+            "terminal.css"
+        ],
+        "js": [
+            "terminal.js"
+        ]
+    },
+    "config": {}
+}

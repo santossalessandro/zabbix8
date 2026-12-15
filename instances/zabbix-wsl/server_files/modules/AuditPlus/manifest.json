@@ -1,0 +1,54 @@
+{
+  "manifest_version": 2.0,
+  "id": "auditplus",
+  "name": "Audit Plus",
+  "version": "1.0",
+  "namespace": "AuditPlus",
+  "description": "Auditoria avançada do Zabbix: quem alterou o quê, quando, e o que mudou",
+  "author": "PROCERGS",
+  "actions": {
+    "auditplus.dashboard": {
+      "class": "Dashboard",
+      "view": "dashboard/dashboard.view"
+    },
+    "auditplus.atividades": {
+      "class": "Atividades",
+      "view": "atividades/atividades.view"
+    },
+    "auditplus.atividades.export": {
+      "class": "AtividadesExport"
+    },
+    "auditplus.eventos": {
+      "class": "Eventos",
+      "view": "eventos/eventos.view"
+    },
+    "auditplus.configuracao": {
+      "class": "Configuracao",
+      "view": "configuracao/configuracao.view"
+    },
+    "auditplus.usuarios": {
+      "class": "Usuarios",
+      "view": "usuarios/usuarios.view"
+    },
+    "auditplus.timeline": {
+      "class": "Timeline",
+      "view": "timeline/timeline.view"
+    },
+    "auditplus.comparar": {
+      "class": "Comparar",
+      "view": "comparacao/comparacao.view"
+    },
+    "auditplus.anomalias": {
+      "class": "Anomalias",
+      "view": "anomalias/anomalias.view"
+    },
+    "auditplus.relatorios": {
+      "class": "Relatorios",
+      "view": "relatorios/relatorios.view"
+    },
+    "auditplus.relatorios.export": {
+      "class": "RelatoriosExport"
+    }
+  },
+  "assets": {}
+}

@@ -1,0 +1,38 @@
+{
+	"manifest_version": 2.0,
+	"id": "geomap2",
+	"type": "widget",
+	"name": "GeoMap 2 - Links",
+	"namespace": "GeoMap2",
+	"version": "1.0",
+	"author": "PROCERGS",
+	"description": "Displays hosts as markers on a geographical map with link lines between hosts based on items.",
+	"widget": {
+		"js_class": "CWidgetGeoMap2",
+		"in": {
+			"hostids": {
+				"type": "_hostids"
+			},
+			"groupids": {
+				"type": "_hostgroupids"
+			}
+		},
+		"out": [
+			{
+				"type": "_hostid"
+			},
+			{
+				"type": "_hostids"
+			}
+		]
+	},
+	"actions": {
+		"widget.geomap2.view": {
+			"class": "WidgetView"
+		}
+	},
+	"assets": {
+		"css": ["widget.css"],
+		"js": ["class.widget.js"]
+	}
+}

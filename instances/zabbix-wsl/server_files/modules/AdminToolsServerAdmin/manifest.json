@@ -1,0 +1,32 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.server.admin",
+    "name": "Ferramentas Administrativas - Administração do Servidor",
+    "namespace": "AdminToolsServerAdmin",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Administração do Zabbix Server: health monitoring com métricas de desempenho, edição do zabbix_server.conf e gerenciamento de HA Cluster.",
+    "actions": {
+        "admintools.server.admin": {
+            "class": "ServerAdminAction",
+            "view": "admintools.server.admin"
+        },
+        "admintools.server.admin.save": {
+            "class": "ServerAdminSaveAction",
+            "layout": "layout.json"
+        },
+        "admintools.server.admin.ha": {
+            "class": "ServerAdminHaAction",
+            "layout": "layout.json"
+        }
+    },
+    "assets": {
+        "css": [
+            "server-admin.css"
+        ],
+        "js": [
+            "server-admin.js"
+        ]
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools",
+    "type": "module",
+    "name": "Ferramentas Administrativas",
+    "namespace": "AdminTools",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "Módulo núcleo de Ferramentas Administrativas (AdminTools): dashboard central, configurações unificadas, controle granular de permissões, sistema de badges em tempo real e 12 submódulos especializados. Obrigatório habilitar este módulo para utilizar qualquer submódulo associado.",
+    "actions": {
+        "admintools.home": {
+            "class": "HomeAction",
+            "view": "admintools.home"
+        },
+        "admintools.hosts.delete": {
+            "class": "DeleteHostsAction"
+        },
+        "admintools.host.edit": {
+            "class": "PopupHostEdit",
+            "view": "admintools.host.edit",
+            "layout": "layout.json"
+        },
+        "admintools.table.preferences": {
+            "class": "TablePreferencesAction",
+            "layout": "layout.json"
+        },
+        "admintools.settings": {
+            "class": "SettingsAction",
+            "view": "admintools.settings"
+        },
+        "admintools.db.wizard": {
+            "class": "DbWizardAction",
+            "layout": "layout.json"
+        }
+    },
+    "assets": {
+        "css": [
+            "admintools-badges.css"
+        ],
+        "js": [
+            "admintools-badges.js"
+        ]
+    },
+    "config": {}
+}

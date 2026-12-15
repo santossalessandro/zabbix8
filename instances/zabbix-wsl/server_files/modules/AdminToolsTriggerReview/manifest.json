@@ -1,0 +1,38 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.trigger.review",
+    "name": "Ferramentas Administrativas - Revisão de Triggers",
+    "namespace": "AdminToolsTriggerReview",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Análise e revisão de triggers: workflow de quarentena, Top 100 problemas do Zabbix, edição rápida e ações em massa.",
+    "actions": {
+        "trigger.analysis": {
+            "class": "TriggerAnalysisAction",
+            "view": "admintools.trigger.analysis"
+        },
+        "trigger.analysis.bulk": {
+            "class": "TriggerAnalysisBulkAction"
+        },
+        "trigger.remove.analysis.bulk": {
+            "class": "TriggerRemoveAnalysisBulkAction"
+        },
+        "trigger.remove.analysis": {
+            "class": "TriggerRemoveAnalysisAction"
+        },
+        "admintools.trigger.edit": {
+            "class": "PopupTriggerEdit",
+            "view": "admintools.trigger.edit",
+            "layout": "layout.json"
+        },
+        "admintools.trigger.save": {
+            "class": "SaveTriggerHost",
+            "layout": "layout.json"
+        },
+        "admintools.trigger.review": {
+            "class": "TriggerReviewAction",
+            "view": "admintools.trigger.review"
+        }
+    }
+}

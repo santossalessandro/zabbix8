@@ -1,0 +1,70 @@
+{
+  "manifest_version": 2.0,
+  "id": "salacontrole",
+  "name": "SalaControle",
+  "version": "1.0",
+  "namespace": "SalaControle",
+  "description": "Módulo Centro de Operações",
+  "author": "PROCERGS",
+  "actions": {
+    "problemas.ativos": {
+      "class": "ProblemasAtivos",
+      "view": "problemas.ativos"
+    },
+    "problemas.ativos.json": {
+      "class": "ProblemasAtivosJson"
+    },
+    "problemas.reconhecer": {
+      "class": "ReconhecerProblema"
+    },
+    "problemas.unacknowledge": {
+      "class": "DesreconhecerProblema"
+    },
+    "problemas.marcar_como_causa": {
+      "class": "MarcarComoCausa"
+    },
+    "problemas.marcar_como_sintoma": {
+      "class": "MarcarComoSintoma"
+    },
+    "problemas.historico_ia": {
+      "class": "HistoricoProblemaIA"
+    },
+    "problemas.executar_script": {
+      "class": "ExecutarScript"
+    },
+    "problemas.bmc_incidentes": {
+      "class": "BmcIncidentes"
+    },
+    "problemas.obter_scripts": {
+      "class": "ObterScripts"
+    },
+    "usd.config": {
+      "class": "UsdConfig"
+    },
+    "usd.proxy": {
+      "class": "UsdProxy"
+    },
+    "module.config": {
+      "class": "GetModuleConfig"
+    },
+    "pia.config": {
+      "class": "GetPIAConfig"
+    },
+    "problemas.fechar": {
+      "class": "FecharProblema"
+    },
+    "problemas.congelar": {
+      "class": "CongelarProblema"
+    },
+    "problemas.descongelar": {
+      "class": "DescongelarProblema"
+    },
+    "pia.call": {
+      "class": "CallPIAAPI"
+    },
+    "problemas.manutencoes_dia": {
+      "class": "ManutencoesDoDia"
+    }
+  },
+  "assets": {}
+}

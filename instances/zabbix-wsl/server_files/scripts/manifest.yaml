@@ -1,0 +1,6 @@
+# AlertScripts & ExternalScripts no Servidor Zabbix (0 arquivo(s))
+directories:
+  alertscripts: /usr/lib/zabbix/alertscripts
+  externalscripts: /usr/lib/zabbix/externalscripts
+total: 0
+files: []

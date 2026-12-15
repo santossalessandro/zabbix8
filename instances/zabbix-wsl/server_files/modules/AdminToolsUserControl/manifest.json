@@ -1,0 +1,19 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.user.control",
+    "name": "Ferramentas Administrativas - Controle de Usuários",
+    "namespace": "AdminToolsUserControl",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Controle e monitoramento de usuários: listagem com filtros por status (ativo/inativo/desabilitado), resumo estatístico e atualização em massa.",
+    "actions": {
+        "admintools.user.control": {
+            "class": "UserControlAction",
+            "view": "admintools.user.control"
+        },
+        "admintools.user.control.update": {
+            "class": "UserControlUpdateAction"
+        }
+    }
+}

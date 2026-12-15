@@ -1,0 +1,80 @@
+zabbix_export:
+  version: '8.0'
+  images:
+    - name: Zabbix_server_3D_(128)
+      imagetype: '1'
+      encodedImage: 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
+  maps:
+    - name: 'Local network'
+      width: '680'
+      height: '200'
+      label_type: '0'
+      label_location: '0'
+      highlight: '1'
+      expandproblem: '1'
+      markelements: '1'
+      show_unack: '0'
+      severity_min: '0'
+      show_suppressed: '0'
+      grid_size: '50'
+      grid_show: '1'
+      grid_align: '1'
+      label_format: '0'
+      label_type_host: '2'
+      label_type_hostgroup: '2'
+      label_type_trigger: '2'
+      label_type_map: '2'
+      label_type_image: '2'
+      label_string_host: ''
+      label_string_hostgroup: ''
+      label_string_trigger: ''
+      label_string_map: ''
+      label_string_image: ''
+      expand_macros: '1'
+      background: {  }
+      iconmap: {  }
+      urls: {  }
+      selements:
+        - elementtype: '0'
+          elements:
+            - host: 'Zabbix server'
+          label: |
+            {HOST.NAME}
+            {HOST.CONN}
+          label_location: '0'
+          x: '111'
+          'y': '75'
+          elementsubtype: '0'
+          areatype: '0'
+          width: '200'
+          height: '200'
+          viewtype: '0'
+          use_iconmap: '0'
+          selementid: '1'
+          icon_off:
+            name: Zabbix_server_3D_(128)
+          icon_on: {  }
+          icon_disabled: {  }
+          icon_maintenance: {  }
+          urls: {  }
+          evaltype: '0'
+          zindex: '0'
+      shapes:
+        - type: '0'
+          x: '0'
+          'y': '0'
+          width: '680'
+          height: '15'
+          text: '{MAP.NAME}'
+          font: '9'
+          font_size: '11'
+          font_color: '000000'
+          text_halign: '0'
+          text_valign: '0'
+          border_type: '0'
+          border_width: '0'
+          border_color: '000000'
+          background_color: ''
+          zindex: '0'
+      lines: {  }
+      links: {  }

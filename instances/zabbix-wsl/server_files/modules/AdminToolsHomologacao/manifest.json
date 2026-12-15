@@ -1,0 +1,19 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.homologacao",
+    "name": "Ferramentas Administrativas - Hosts em Homologação",
+    "namespace": "AdminToolsHomologacao",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Gestão de hosts em quarentena e homologação: listagem, filtros avançados e promoção de hosts de homologação para produção.",
+    "actions": {
+        "admintools.homologacao": {
+            "class": "HomologacaoAction",
+            "view": "admintools.homologacao"
+        },
+        "admintools.hosts.promote": {
+            "class": "PromoteHostsAction"
+        }
+    }
+}

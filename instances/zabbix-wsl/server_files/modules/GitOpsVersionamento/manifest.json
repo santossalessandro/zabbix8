@@ -1,0 +1,86 @@
+{
+    "manifest_version": 2.0,
+    "id": "gitops.versionamento",
+    "type": "module",
+    "name": "GITOps & Versionamento",
+    "namespace": "GitOpsVersionamento",
+    "version": "1.2.0",
+    "author": "Alessandro Santos / PROCERGS",
+    "url": "",
+    "description": "Conector GitOps & Versionamento nativo para Zabbix 8.0: sincroniza alterações sanitizadas com GitHub, GitLab, Azure DevOps ou Gitea/Forgejo por APIs HTTPS/PAT ou Git sobre SSH, no padrão DD.MM.AAAA-NNNNN, com histórico, diff, Dry-Run e Rollback.",
+    "actions": {
+        "gitops.dashboard": {
+            "class": "DashboardAction",
+            "view": "gitops.dashboard"
+        },
+        "gitops.settings": {
+            "class": "SettingsAction",
+            "view": "gitops.settings"
+        },
+        "gitops.commit.view": {
+            "class": "CommitViewAction",
+            "view": "gitops.commit.view"
+        },
+        "gitops.overview.get": {
+            "class": "OverviewApiAction",
+            "layout": "layout.json"
+        },
+        "gitops.repo.save": {
+            "class": "RepoSaveAction",
+            "layout": "layout.json"
+        },
+        "gitops.repo.delete": {
+            "class": "RepoDeleteAction",
+            "layout": "layout.json"
+        },
+        "gitops.repo.test": {
+            "class": "RepoTestAction",
+            "layout": "layout.json"
+        },
+        "gitops.ssh.key": {
+            "class": "SshKeyAction",
+            "layout": "layout.json"
+        },
+        "gitops.settings.save": {
+            "class": "SettingsSaveAction",
+            "layout": "layout.json"
+        },
+        "gitops.sync.run": {
+            "class": "SyncRunAction",
+            "layout": "layout.json"
+        },
+        "gitops.autosync.tick": {
+            "class": "AutoSyncTickAction",
+            "layout": "layout.json"
+        },
+        "gitops.commits.list": {
+            "class": "CommitsListAction",
+            "layout": "layout.json"
+        },
+        "gitops.commit.detail": {
+            "class": "CommitDetailAction",
+            "layout": "layout.json"
+        },
+        "gitops.rollback.run": {
+            "class": "RollbackAction",
+            "layout": "layout.json"
+        },
+        "gitops.infra.scan": {
+            "class": "InfraScanAction",
+            "layout": "layout.json"
+        },
+        "gitops.db.setup": {
+            "class": "DbSetupAction",
+            "layout": "layout.json"
+        }
+    },
+    "assets": {
+        "css": [
+            "gitops.css"
+        ],
+        "js": [
+            "gitops-autosync.js"
+        ]
+    },
+    "config": {}
+}

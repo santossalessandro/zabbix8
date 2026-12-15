@@ -1,0 +1,185 @@
+# Ações (Trigger / Discovery / Autoregistration / Internal)
+- actionid: '2'
+  name: Auto discovery. Linux servers.
+  eventsource: '1'
+  status: '1'
+  esc_period: '0'
+  pause_suppressed: '1'
+  notify_if_canceled: '1'
+  pause_symptoms: '1'
+  filter:
+    evaltype: '0'
+    formula: ''
+    eval_formula: A and B and C
+    conditions:
+      - conditiontype: '10'
+        operator: '0'
+        value: '0'
+        value2: ''
+        formulaid: A
+      - conditiontype: '12'
+        operator: '2'
+        value: Linux
+        value2: ''
+        formulaid: B
+      - conditiontype: '8'
+        operator: '0'
+        value: '9'
+        value2: ''
+        formulaid: C
+  operations:
+    - operationid: '1'
+      actionid: '2'
+      operationtype: '6'
+      esc_period: '0'
+      esc_step_from: '1'
+      esc_step_to: '1'
+      evaltype: '0'
+      opconditions: []
+      optemplate:
+        - templateid: '10001'
+    - operationid: '2'
+      actionid: '2'
+      operationtype: '4'
+      esc_period: '0'
+      esc_step_from: '1'
+      esc_step_to: '1'
+      evaltype: '0'
+      opconditions: []
+      opgroup:
+        - groupid: '2'
+- actionid: '4'
+  name: Report not supported items
+  eventsource: '3'
+  status: '1'
+  esc_period: 1h
+  pause_suppressed: '1'
+  notify_if_canceled: '1'
+  pause_symptoms: '1'
+  filter:
+    evaltype: '0'
+    formula: ''
+    eval_formula: A
+    conditions:
+      - conditiontype: '23'
+        operator: '0'
+        value: '0'
+        value2: ''
+        formulaid: A
+  operations:
+    - operationid: '4'
+      actionid: '4'
+      operationtype: '0'
+      esc_period: '0'
+      esc_step_from: '1'
+      esc_step_to: '1'
+      evaltype: '0'
+      opconditions: []
+      opmessage:
+        default_msg: '1'
+        subject: ''
+        message: ''
+        mediatypeid: '0'
+      opmessage_grp:
+        - usrgrpid: '7'
+      opmessage_usr: []
+- actionid: '5'
+  name: Report not supported low level discovery rules
+  eventsource: '3'
+  status: '1'
+  esc_period: 1h
+  pause_suppressed: '1'
+  notify_if_canceled: '1'
+  pause_symptoms: '1'
+  filter:
+    evaltype: '0'
+    formula: ''
+    eval_formula: A
+    conditions:
+      - conditiontype: '23'
+        operator: '0'
+        value: '2'
+        value2: ''
+        formulaid: A
+  operations:
+    - operationid: '5'
+      actionid: '5'
+      operationtype: '0'
+      esc_period: '0'
+      esc_step_from: '1'
+      esc_step_to: '1'
+      evaltype: '0'
+      opconditions: []
+      opmessage:
+        default_msg: '1'
+        subject: ''
+        message: ''
+        mediatypeid: '0'
+      opmessage_grp:
+        - usrgrpid: '7'
+      opmessage_usr: []
+- actionid: '3'
+  name: Report problems to Zabbix administrators
+  eventsource: '0'
+  status: '1'
+  esc_period: 1h
+  pause_suppressed: '1'
+  notify_if_canceled: '1'
+  pause_symptoms: '1'
+  filter:
+    evaltype: '0'
+    formula: ''
+    eval_formula: ''
+    conditions: []
+  operations:
+    - operationid: '3'
+      actionid: '3'
+      operationtype: '0'
+      esc_period: '0'
+      esc_step_from: '1'
+      esc_step_to: '1'
+      evaltype: '0'
+      opconditions: []
+      opmessage:
+        default_msg: '1'
+        subject: ''
+        message: ''
+        mediatypeid: '0'
+      opmessage_grp:
+        - usrgrpid: '7'
+      opmessage_usr: []
+- actionid: '6'
+  name: Report unknown triggers
+  eventsource: '3'
+  status: '1'
+  esc_period: 1h
+  pause_suppressed: '1'
+  notify_if_canceled: '1'
+  pause_symptoms: '1'
+  filter:
+    evaltype: '0'
+    formula: ''
+    eval_formula: A
+    conditions:
+      - conditiontype: '23'
+        operator: '0'
+        value: '4'
+        value2: ''
+        formulaid: A
+  operations:
+    - operationid: '6'
+      actionid: '6'
+      operationtype: '0'
+      esc_period: '0'
+      esc_step_from: '1'
+      esc_step_to: '1'
+      evaltype: '0'
+      opconditions: []
+      opmessage:
+        default_msg: '1'
+        subject: ''
+        message: ''
+        mediatypeid: '0'
+      opmessage_grp:
+        - usrgrpid: '7'
+      opmessage_usr: []

@@ -1,0 +1,6 @@
+# Índice de Hosts (1)
+- hostid: '10084'
+  host: Zabbix server
+  name: Zabbix server
+  status: enabled
+  file: hosts/zabbix_servers/zabbix_server.yaml

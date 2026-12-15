@@ -1,0 +1,30 @@
+# Runtime & Topologia Zabbix
+instance_name: Zabbix WSL
+instance_slug: zabbix-wsl
+zabbix_version: 8.0.0
+counts:
+  hosts: 1
+  templates: 390
+  items: 10289
+  triggers: 3664
+  users: 2
+  mediatypes: 40
+  discovery_rules: 1
+  maps: 1
+  modules: 55
+proxies: []
+proxy_groups: []
+ha_nodes: []
+settings:
+  default_theme: blue-theme
+  default_lang: en_US
+  default_timezone: system
+  auditlog_enabled: '1'
+  auditlog_mode: '1'
+  ha_failover_delay: 1m
+  max_in_table: '50'
+  search_limit: '1000'
+  history_period: 24h
+  period_default: 1h
+  max_overview_table_size: '50'
+  report_test_timeout: 60s

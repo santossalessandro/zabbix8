@@ -1,0 +1,15 @@
+# Metadados Estruturais do Banco de Dados (somente leitura, sem credenciais)
+zabbix_db:
+  type: POSTGRESQL
+  server: zbx-db
+  port: '5432'
+  database: zabbix8
+  schema: public
+  encryption: false
+  verify_host: true
+  vault: ''
+modules_db:
+  database: SQLite (gitops_versionamento.sqlite)
+  connected: true
+engine_version: SQLite 3.54.1
+extensions: []

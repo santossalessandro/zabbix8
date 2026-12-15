@@ -1,0 +1,32 @@
+{
+	"manifest_version": 2.0,
+	"id": "multiitemvalues",
+	"type": "widget",
+	"name": "Item values (table)",
+	"namespace": "MultiItemValues",
+	"version": "1.4.0",
+	"author": "Alessandro Santos",
+	"description": "Widget de tabela para exibição de valores de múltiplos itens com colunas dinâmicas, redimensionáveis, suporte a certificados/URLs e cálculo de dias restantes.",
+	"widget": {
+		"size": {
+			"width": 24,
+			"height": 5
+		},
+		"js_class": "CWidgetMultiItemValues",
+		"in": {
+			"override_hostid": {
+				"type": "_hostid",
+				"prevent_default": true
+			}
+		}
+	},
+	"actions": {
+		"widget.multiitemvalues.view": {
+			"class": "WidgetView"
+		}
+	},
+	"assets": {
+		"js": ["class.widget.js"],
+		"css": ["widget.css"]
+	}
+}

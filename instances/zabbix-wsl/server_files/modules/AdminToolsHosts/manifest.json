@@ -1,0 +1,27 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.hosts",
+    "name": "Ferramentas Administrativas - Hosts",
+    "namespace": "AdminToolsHosts",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Gerenciamento completo de hosts: editor com abas (items, triggers, macros, tags, discovery, web), importador YAML em batch e lixeira com restauração.",
+    "actions": {
+        "admintools.host.editor": {
+            "class": "HostEditorAction",
+            "view": "admintools.host.editor"
+        },
+        "admintools.host.importer": {
+            "class": "HostImporterAction",
+            "view": "admintools.host.importer"
+        },
+        "admintools.host.trash": {
+            "class": "HostTrashAction",
+            "view": "admintools.host.trash"
+        },
+        "admintools.host.massupdate": {
+            "class": "HostMassUpdateAction"
+        }
+    }
+}

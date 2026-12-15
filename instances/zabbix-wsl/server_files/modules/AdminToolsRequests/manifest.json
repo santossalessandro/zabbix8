@@ -1,0 +1,30 @@
+{
+    "manifest_version": 2.0,
+    "id": "admin.tools.requests",
+    "name": "Ferramentas Administrativas - Painel de Solicitações",
+    "namespace": "AdminToolsRequests",
+    "version": "2.0.0",
+    "author": "Alessandro Da Costa Santos",
+    "url": "",
+    "description": "[Requer o módulo \"Ferramentas Administrativas\" habilitado] Painel de solicitações e aprovações: fila de pendências, aprovar/rejeitar com motivo, rollback e histórico de todas as decisões.",
+    "actions": {
+        "admintools.solicitations": {
+            "class": "SolicitationsAction",
+            "view": "admintools.solicitations"
+        },
+        "admintools.approvals": {
+            "class": "SolicitationsAction",
+            "view": "admintools.solicitations"
+        },
+        "admintools.solicitation.reject": {
+            "class": "SolicitationRejectPopupAction",
+            "view": "admintools.solicitation.reject",
+            "layout": "layout.json"
+        },
+        "admintools.approval.reject": {
+            "class": "SolicitationRejectPopupAction",
+            "view": "admintools.solicitation.reject",
+            "layout": "layout.json"
+        }
+    }
+}

@@ -16,7 +16,7 @@
 
 | Recurso | Quantidade |
 | :--- | ---: |
-| Hosts Monitorados | 1 |
+| Hosts Monitorados | 2 |
 | Templates | 390 |
 | Itens Coletados | 10289 |
 | Triggers | 3664 |

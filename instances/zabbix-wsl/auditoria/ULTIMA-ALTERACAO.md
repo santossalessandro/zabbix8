@@ -1,20 +1,23 @@
-# Registro de Autoria da Última Alteração — `16.12.2026-00001`
+# Registro de Autoria da Última Alteração — `16.12.2026-00002`
 
 - **Instância:** `zabbix-wsl`
-- **Código do Commit:** `16.12.2026-00001`
-- **Autor Principal no Git:** `Zabbix Administrator (Admin) <admin@zabbix.local>`
+- **Código do Commit:** `16.12.2026-00002`
+- **Autor Principal no Git:** `Zabbix Administrator (Admin) <gitops@zabbix.local>`
 - **Todos os Usuários Zabbix Envolvidos (1):** Zabbix Administrator (Admin)
 - **Total de Eventos no Audit Log na Janela:** 1
-- **Resumo:** 16.12.2026-00001 - zabbix-wsl: atualizar templates (~1 arquivo(s)) [por Zabbix Administrator (Admin)]
+- **Resumo:** 16.12.2026-00002 - zabbix-wsl: atualizar fs_modules_code (~4 arquivo(s)) [por Zabbix Administrator (Admin)]
 
 ## 1. Alterações por Objeto / Arquivo e Usuários Responsáveis
 
 | Arquivo no Git | Escopo | Usuário(s) Responsável(is) (Zabbix / SO) | Cadeia Cronológica de Alterações |
 | :--- | :--- | :--- | :--- |
-| `templates/acronis_cyber_protect_cloud_by_http.yaml` | Zabbix (templates · 1 alt.) | **Zabbix Administrator (Admin) (IP: 172.19.0.1)** | [14:38:53 Alteração por Zabbix Administrator (Admin)] Template "Acronis Cyber Protect Cloud by HTTP" → Item "teste123" (item.key_: DE "***REDACTED***" → PARA "***REDACTED***") |
+| `server_files/modules/GitOpsVersionamento/Module.php` | Sistema / Servidor | **SO: uid=1000:gid=1000 (autor Git local: Alessandro da Costa Santos) \| Usuário Zabbix: Zabbix Administrator (Admin)** | Arquivo de configuração/script/módulo alterado no servidor |
+| `server_files/modules/GitOpsVersionamento/README.md` | Sistema / Servidor | **SO: uid=1000:gid=1000 (autor Git local: Alessandro da Costa Santos) \| Usuário Zabbix: Zabbix Administrator (Admin)** | Arquivo de configuração/script/módulo alterado no servidor |
+| `server_files/modules/GitOpsVersionamento/manifest.json` | Sistema / Servidor | **SO: uid=1000:gid=1000 (autor Git local: Alessandro da Costa Santos) \| Usuário Zabbix: Zabbix Administrator (Admin)** | Arquivo de configuração/script/módulo alterado no servidor |
+| `server_files/modules/inventory.yaml` | Sistema / Servidor | **Usuário Zabbix: Zabbix Administrator (Admin)** | Arquivo de configuração/script/módulo alterado no servidor |
 
 ## 2. Linha do Tempo Cronológica Completa (Zabbix Audit Log)
 
 | # | Horário | Usuário Zabbix | IP | Ação | Objeto Afetado | Detalhe (`DE → PARA`) |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | `2026-12-16T12:38:53Z` | **Zabbix Administrator (Admin)** | `172.19.0.1` | Alteração | Template "Acronis Cyber Protect Cloud by HTTP" → Item "teste123" | item.key_: DE "***REDACTED***" → PARA "***REDACTED***" |
+| 1 | `2026-12-16T13:25:56Z` | **Zabbix Administrator (Admin)** | `172.19.0.1` | Alteração | Host "Zabbix server" → Item "Available memory" | item.history: DE "31d" → PARA "1d" |

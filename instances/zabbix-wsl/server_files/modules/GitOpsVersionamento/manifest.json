@@ -21,6 +21,10 @@
             "class": "CommitViewAction",
             "view": "gitops.commit.view"
         },
+        "gitops.help": {
+            "class": "HelpAction",
+            "view": "gitops.help"
+        },
         "gitops.overview.get": {
             "class": "OverviewApiAction",
             "layout": "layout.json"

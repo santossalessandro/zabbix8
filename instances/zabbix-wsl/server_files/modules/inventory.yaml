@@ -1,4 +1,4 @@
-# Inventário SHA-256 de Módulos no Disco (24 módulo(s), 770 arquivo(s) monitorados)
+# Inventário SHA-256 de Módulos no Disco (24 módulo(s), 772 arquivo(s) monitorados)
 - directory: AdminTools
   manifest:
     id: admin.tools
@@ -2054,17 +2054,17 @@
     name: GITOps & Versionamento
     version: 1.2.0
     namespace: GitOpsVersionamento
-  files_count: 38
+  files_count: 40
   files:
     - file: DATABASE_SECURITY.md
       size: 10701
       sha256: 65cc3a3e9b7f1102b3195248bb44eceb42f46a06343ca811b5556af15f9d9095
     - file: Module.php
-      size: 1625
-      sha256: f44b8fcc350658db921c0eeb56dab3384c1098cb13e1bfd31905fffcdb759859
+      size: 1535
+      sha256: 0d76de30ebcd90085bf5ed7be6bb8ab5f6c069c553ac3deced55905fdbd64fe5
     - file: README.md
-      size: 19780
-      sha256: 48b25eaac9b5568fb3702aac1c6026d6cc71532185b8df10aa5838e2e0e1a4cc
+      size: 20286
+      sha256: 3d65b01eb56f8d7ead26132b11d2723f5ffe9c8c785aa167d39e299ea8d8be3e
     - file: actions/AccessControlHelper.php
       size: 19439
       sha256: 45233cacc7401b54cab6a36d14d69d145e4dfd55022ce946d4266e1a47db04a7
@@ -2095,6 +2095,9 @@
     - file: actions/GitOpsDb.php
       size: 98740
       sha256: 669f4aaabfd069f20e2ff5ab208f7e483116c5173007d927e0c68f09992ad9d2
+    - file: actions/HelpAction.php
+      size: 1340
+      sha256: 3cf1f08eaa4a20a5bcbd4bbd5759537b2f161c1fc1816cf63fb8444c0fefd92b
     - file: actions/InfraScanAction.php
       size: 1513
       sha256: 2a600ff51ea9c69e1387537f2ec5cf2bebe16da2e869e210345f527250246efa
@@ -2147,8 +2150,8 @@
       size: 2459
       sha256: 779e3130cbce7c3e38ab1b978997cce94e84f66c851fb61fdbb5724eba0475bc
     - file: manifest.json
-      size: 2606
-      sha256: 6a077bdb1b5eda2ce977e5e638ac6e0f7141b5062a36ab049410efac4c5e5076
+      size: 2711
+      sha256: 962b779aeb4b8f3e1fe6552363ac9e0c6f08c3ff187b47a798cfbc0103fa7fc6
     - file: sql/01_provision_pgsql_role_and_db.sql
       size: 1811
       sha256: 47c852e95e5b8e5a5a6f878849e029d8451e38112e8e72c8da8a7d972a3cea1b
@@ -2162,14 +2165,17 @@
       size: 2823
       sha256: 6eb5fd110add7ae19bce5b255069b48c455f08f6bb293a7d5837b33634deb27c
     - file: views/gitops.commit.view.php
-      size: 36706
-      sha256: 204367c7794798c9305e18c03a40c39a2d37b1a3717b937d3f50244fec93fd7c
+      size: 36836
+      sha256: a72e19d63536499b10d1a2a5e1f55d52e7782a1161e6521ba023ccb37f3e1996
     - file: views/gitops.dashboard.php
-      size: 22098
-      sha256: 3228a0a0836aec5506b50a5676616cb428f7aa752b7f1ffc49b85fc0247ff0d1
+      size: 22345
+      sha256: e99b06fb40b6c83ca2df5d2caa9aa9eaa701333051f36799252792a92d4b49a7
+    - file: views/gitops.help.php
+      size: 61598
+      sha256: ead87f960d198203535a93d55aaa2659ba487dc961138de3a8a50afdeef0e054
     - file: views/gitops.settings.php
-      size: 108969
-      sha256: 5b7ea0eb7ce539059a5b9f1f38785d23025c68e889de1722e17eecb37715adc1
+      size: 109069
+      sha256: e8bf7da3f7d458c4d4d9e67ed9252738371091211036b7855c2dc6e93bb951b5
 - directory: MultiItemValues
   manifest:
     id: multiitemvalues

@@ -24,7 +24,8 @@ GitOpsVersionamento/
 ├── views/                         # Views nativas do frontend Zabbix
 │   ├── gitops.dashboard.php
 │   ├── gitops.settings.php
-│   └── gitops.commit.view.php
+│   ├── gitops.commit.view.php
+│   └── gitops.help.php
 ├── assets/
 │   ├── css/
 │   │   └── gitops.css
@@ -92,6 +93,7 @@ Consulte [`DATABASE_SECURITY.md`](./DATABASE_SECURITY.md) para os controles de b
 
 - **Menu lateral nativo com ícone clássico do Git** (`GITOps & Versionamento`):
   - **Histórico de Commits** (`gitops.dashboard`): exibe exclusivamente o **Histórico de Commits & Alterações GitOps** filtrado apenas por commits efetivos (sem poluir com `NO_CHANGES`), com barra de busca/pesquisa em tempo real e abertura da alteração em **nova aba** (`gitops.commit.view`, com Diff Lado a Lado *Antes vs Depois* ou Unificado, árvore hierárquica de arquivos com coluna redimensionável, Dry-Run e Rollback).
+  - **Ajuda & FAQ** (`gitops.help`, acessível a **qualquer usuário com no mínimo permissão de visualização**, tanto pelo submenu lateral quanto pelo botão **❓ Ajuda & FAQ** no topo do *Histórico de Commits*): central pesquisável com toda a documentação do módulo, arquitetura, catálogo das 15 categorias e perguntas frequentes (incluindo orientação explícita de que **desfazer um commit ou retornar versão exige elevação de administrador do módulo**).
   - **Configurações** (`gitops.settings`, visibilidade controlada pelas **Roles + Grupos do Zabbix**): cadastro de repositórios Git (GitHub, GitLab, Azure DevOps e Gitea/Forgejo), agendamento automático (**a cada X minutos**), seleção das **15 categorias monitoradas**, matriz combinada de **Permissões (Roles & Grupos do Zabbix)**, **Infraestrutura & Segurança (P0–P3)** e **Logs de Execução**.
 - **Controle de Acesso em Duas Camadas (RBAC Combinado: Role + Grupo de Usuários do Zabbix)**:
   - **Condição 1 — Roles do Zabbix (`Users → User roles`):** controla quais Roles podem *Visualizar Histórico & Comparar*, acessar *Configurações & Sync / Dry-Run* e quais Roles do tipo `Super Admin` podem *Executar Rollback Real* (`type = 3`, bloqueado para `Admin` e `User`).

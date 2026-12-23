@@ -4,7 +4,7 @@
   name: Zabbix
   surname: Administrator
   url: ''
-  autologin: '0'
+  autologin: '1'
   autologout: '0'
   lang: default
   refresh: 30s

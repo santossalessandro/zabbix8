@@ -20,7 +20,7 @@
 | Templates | 390 |
 | Itens Coletados (Global) | 10289 |
 | Triggers (Global) | 3664 |
-| Usuários | 2 |
+| Usuários | 3 |
 | Media Types | 40 |
 | Regras de Network Discovery | 1 |
 | Mapas de Rede | 1 |

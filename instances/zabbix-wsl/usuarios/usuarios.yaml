@@ -26,6 +26,25 @@
     roleid: '3'
     name: Super admin role
     type: '3'
+- userid: '7'
+  username: Teste
+  name: ''
+  surname: ''
+  url: ''
+  autologin: '1'
+  autologout: '0'
+  lang: default
+  refresh: 30s
+  theme: default
+  rows_per_page: '50'
+  timezone: default
+  roleid: '1'
+  usrgrps: []
+  medias: []
+  role:
+    roleid: '1'
+    name: User role
+    type: '1'
 - userid: '2'
   username: guest
   name: ''

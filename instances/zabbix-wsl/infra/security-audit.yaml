@@ -35,7 +35,7 @@ findings:
     severity: alto
     status: fail
     title: Sessões sem expiração automática (autologout=0) ou autologin ativo
-    finding: 'Contas ativas com risco de sequestro de sessão: autologin ativo em: Admin; sessão sem expiração (autologout=0) em: Admin.'
+    finding: 'Contas ativas com risco de sequestro de sessão: autologin ativo em: Admin, Teste; sessão sem expiração (autologout=0) em: Admin, Teste.'
     remediation: Defina autologout entre 15m e 1h e desative autologin em todas as contas administrativas.
   - id: P1-02
     phase: P1

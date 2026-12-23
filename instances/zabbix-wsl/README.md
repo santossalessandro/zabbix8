@@ -60,7 +60,7 @@ flowchart LR
 | Diretório | Escopo | Resumo Atual | Documentação |
 | :--- | :--- | :--- | :--- |
 | [`modules/`](./modules/) | Módulos Frontend & Widgets (`:ro`) | **22** customizados (**11** ativos) + **33** widgets nativos | [`modules/README.md`](./modules/README.md) |
-| [`usuarios/`](./usuarios/) | Usuários, Grupos, Roles & Auditoria | **2** usuário(s) versionado(s) sem senhas | [`usuarios/README.md`](./usuarios/README.md) |
+| [`usuarios/`](./usuarios/) | Usuários, Grupos, Roles & Auditoria | **3** usuário(s) versionado(s) sem senhas | [`usuarios/README.md`](./usuarios/README.md) |
 | [`config/`](./config/) | Settings, Auth, Housekeeping, Macros & Proxies | Configurações globais sanitizadas | [`config/README.md`](./config/README.md) |
 | [`discovery/`](./discovery/) | Network Discovery & Actions | **6** regra(s)/ação(ões) | [`discovery/README.md`](./discovery/README.md) |
 | [`mediatypes/`](./mediatypes/) | Media Types & Webhooks | **40** canal(is) de alerta sanitizado(s) | [`mediatypes/README.md`](./mediatypes/README.md) |

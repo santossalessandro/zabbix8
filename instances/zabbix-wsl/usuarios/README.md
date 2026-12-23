@@ -6,7 +6,7 @@ Documentação determinística e 100% sanitizada de contas de usuários, grupos 
 
 | Recurso | Quantidade | Detalhamento |
 | :--- | ---: | :--- |
-| **Usuários Cadastrados** | **2** | Super Admins: `1` · Admins: `0` · Users: `1` |
+| **Usuários Cadastrados** | **3** | Super Admins: `1` · Admins: `0` · Users: `2` |
 | **Grupos de Usuários (`User groups`)** | **6** | Habilitados: `5` · Desabilitados: `1` |
 | **Funções (`Roles`)** | **4** | Regras de RBAC do Zabbix 8.0 |
 
@@ -22,4 +22,5 @@ Documentação determinística e 100% sanitizada de contas de usuários, grupos 
 | Username | Nome Completo | Role | Tipo | Grupos Vinculados |
 | :--- | :--- | :--- | :---: | :--- |
 | `Admin` | Zabbix Administrator | `Super admin role` | Super Admin | Internal, Zabbix administrators |
+| `Teste` | - | `User role` | User | - |
 | `guest` | - | `Guest role` | User | Disabled, Guests, Internal |

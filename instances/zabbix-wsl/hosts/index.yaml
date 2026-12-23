@@ -1,9 +1,4 @@
-# Índice de Hosts (2)
-- hostid: '10818'
-  host: TESTE ALESSANDRO
-  name: TESTE ALESSANDRO
-  status: enabled
-  file: hosts/zabbix_servers/teste_alessandro.yaml
+# Índice de Hosts (1)
 - hostid: '10084'
   host: Zabbix server
   name: Zabbix server

@@ -3,7 +3,7 @@ instance_name: Zabbix WSL
 instance_slug: zabbix-wsl
 zabbix_version: 8.0.0
 counts:
-  hosts: 2
+  hosts: 1
   templates: 390
   items: 10289
   triggers: 3664

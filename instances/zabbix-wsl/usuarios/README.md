@@ -7,7 +7,7 @@ Documentação determinística e 100% sanitizada de contas de usuários, grupos 
 | Recurso | Quantidade | Detalhamento |
 | :--- | ---: | :--- |
 | **Usuários Cadastrados** | **3** | Super Admins: `1` · Admins: `0` · Users: `2` |
-| **Grupos de Usuários (`User groups`)** | **6** | Habilitados: `5` · Desabilitados: `1` |
+| **Grupos de Usuários (`User groups`)** | **7** | Habilitados: `6` · Desabilitados: `1` |
 | **Funções (`Roles`)** | **4** | Regras de RBAC do Zabbix 8.0 |
 
 ## 2. Arquivos Versionados

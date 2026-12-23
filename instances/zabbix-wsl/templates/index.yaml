@@ -1,0 +1,1951 @@
+# Índice de Templates (390)
+- templateid: '10076'
+  name: AIX by Zabbix agent
+  host: AIX by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/aix_by_zabbix_agent.yaml
+- templateid: '10401'
+  name: APC Smart-UPS 2200 RM by SNMP
+  host: APC Smart-UPS 2200 RM by SNMP
+  group: Templates/Power
+  file: templates/power/apc_smart-ups_2200_rm_by_snmp.yaml
+- templateid: '10402'
+  name: APC Smart-UPS 3000 XLM by SNMP
+  host: APC Smart-UPS 3000 XLM by SNMP
+  group: Templates/Power
+  file: templates/power/apc_smart-ups_3000_xlm_by_snmp.yaml
+- templateid: '10403'
+  name: APC Smart-UPS RT 1000 RM XL by SNMP
+  host: APC Smart-UPS RT 1000 RM XL by SNMP
+  group: Templates/Power
+  file: templates/power/apc_smart-ups_rt_1000_rm_xl_by_snmp.yaml
+- templateid: '10404'
+  name: APC Smart-UPS RT 1000 XL by SNMP
+  host: APC Smart-UPS RT 1000 XL by SNMP
+  group: Templates/Power
+  file: templates/power/apc_smart-ups_rt_1000_xl_by_snmp.yaml
+- templateid: '10412'
+  name: APC Smart-UPS SRT 5000 by SNMP
+  host: APC Smart-UPS SRT 5000 by SNMP
+  group: Templates/Power
+  file: templates/power/apc_smart-ups_srt_5000_by_snmp.yaml
+- templateid: '10406'
+  name: APC Smart-UPS SRT 8000 by SNMP
+  host: APC Smart-UPS SRT 8000 by SNMP
+  group: Templates/Power
+  file: templates/power/apc_smart-ups_srt_8000_by_snmp.yaml
+- templateid: '10400'
+  name: APC UPS Galaxy 3500 by SNMP
+  host: APC UPS Galaxy 3500 by SNMP
+  group: Templates/Power
+  file: templates/power/apc_ups_galaxy_3500_by_snmp.yaml
+- templateid: '10407'
+  name: APC UPS Symmetra LX by SNMP
+  host: APC UPS Symmetra LX by SNMP
+  group: Templates/Power
+  file: templates/power/apc_ups_symmetra_lx_by_snmp.yaml
+- templateid: '10408'
+  name: APC UPS Symmetra RM by SNMP
+  host: APC UPS Symmetra RM by SNMP
+  group: Templates/Power
+  file: templates/power/apc_ups_symmetra_rm_by_snmp.yaml
+- templateid: '10409'
+  name: APC UPS Symmetra RX by SNMP
+  host: APC UPS Symmetra RX by SNMP
+  group: Templates/Power
+  file: templates/power/apc_ups_symmetra_rx_by_snmp.yaml
+- templateid: '10395'
+  name: APC UPS by SNMP
+  host: APC UPS by SNMP
+  group: Templates/Power
+  file: templates/power/apc_ups_by_snmp.yaml
+- templateid: '10764'
+  name: AWS Backup Vault by HTTP
+  host: AWS Backup Vault by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_backup_vault_by_http.yaml
+- templateid: '10582'
+  name: AWS Cost Explorer by HTTP
+  host: AWS Cost Explorer by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_cost_explorer_by_http.yaml
+- templateid: '10527'
+  name: AWS EC2 by HTTP
+  host: AWS EC2 by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_ec2_by_http.yaml
+- templateid: '10583'
+  name: AWS ECS Cluster by HTTP
+  host: AWS ECS Cluster by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_ecs_cluster_by_http.yaml
+- templateid: '10584'
+  name: AWS ECS Serverless Cluster by HTTP
+  host: AWS ECS Serverless Cluster by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_ecs_serverless_cluster_by_http.yaml
+- templateid: '10607'
+  name: AWS ELB Application Load Balancer by HTTP
+  host: AWS ELB Application Load Balancer by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_elb_application_load_balancer_by_http.yaml
+- templateid: '10627'
+  name: AWS ELB Network Load Balancer by HTTP
+  host: AWS ELB Network Load Balancer by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_elb_network_load_balancer_by_http.yaml
+- templateid: '10632'
+  name: AWS Lambda by HTTP
+  host: AWS Lambda by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_lambda_by_http.yaml
+- templateid: '10529'
+  name: AWS RDS instance by HTTP
+  host: AWS RDS instance by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_rds_instance_by_http.yaml
+- templateid: '10530'
+  name: AWS S3 bucket by HTTP
+  host: AWS S3 bucket by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_s3_bucket_by_http.yaml
+- templateid: '10535'
+  name: AWS by HTTP
+  host: AWS by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/aws_by_http.yaml
+- templateid: '10600'
+  name: Acronis Cyber Protect Cloud MSP by HTTP
+  host: Acronis Cyber Protect Cloud MSP by HTTP
+  group: Templates/Applications
+  file: templates/applications/acronis_cyber_protect_cloud_msp_by_http.yaml
+- templateid: '10599'
+  name: Acronis Cyber Protect Cloud by HTTP
+  host: Acronis Cyber Protect Cloud by HTTP
+  group: Templates/Applications
+  file: templates/applications/acronis_cyber_protect_cloud_by_http.yaml
+- templateid: '10207'
+  name: Alcatel Timetra TiMOS by SNMP
+  host: Alcatel Timetra TiMOS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/alcatel_timetra_timos_by_snmp.yaml
+- templateid: '10358'
+  name: Apache ActiveMQ by JMX
+  host: Apache ActiveMQ by JMX
+  group: Templates/Applications
+  file: templates/applications/apache_activemq_by_jmx.yaml
+- templateid: '10370'
+  name: Apache Cassandra by JMX
+  host: Apache Cassandra by JMX
+  group: Templates/Databases
+  file: templates/databases/apache_cassandra_by_jmx.yaml
+- templateid: '10364'
+  name: Apache Kafka by JMX
+  host: Apache Kafka by JMX
+  group: Templates/Applications
+  file: templates/applications/apache_kafka_by_jmx.yaml
+- templateid: '10260'
+  name: Apache Tomcat by JMX
+  host: Apache Tomcat by JMX
+  group: Templates/Applications
+  file: templates/applications/apache_tomcat_by_jmx.yaml
+- templateid: '10265'
+  name: Apache by HTTP
+  host: Apache by HTTP
+  group: Templates/Applications
+  file: templates/applications/apache_by_http.yaml
+- templateid: '10264'
+  name: Apache by Zabbix agent
+  host: Apache by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/apache_by_zabbix_agent.yaml
+- templateid: '10637'
+  name: Apache by Zabbix agent active
+  host: Apache by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/apache_by_zabbix_agent_active.yaml
+- templateid: '10359'
+  name: Aranet Cloud
+  host: Aranet Cloud
+  group: Templates/Applications
+  file: templates/applications/aranet_cloud.yaml
+- templateid: '10254'
+  name: Arista by SNMP
+  host: Arista by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/arista_by_snmp.yaml
+- templateid: '10766'
+  name: Aruba CX 8300s by SNMP
+  host: Aruba CX 8300s by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/aruba_cx_8300s_by_snmp.yaml
+- templateid: '10336'
+  name: Asterisk by HTTP
+  host: Asterisk by HTTP
+  group: Templates/Telephony
+  file: templates/telephony/asterisk_by_http.yaml
+- templateid: '10690'
+  name: Azure Backup Jobs by HTTP
+  host: Azure Backup Jobs by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_backup_jobs_by_http.yaml
+- templateid: '10794'
+  name: Azure Container Apps by HTTP
+  host: Azure Container Apps by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_container_apps_by_http.yaml
+- templateid: '10568'
+  name: Azure Cosmos DB for MongoDB by HTTP
+  host: Azure Cosmos DB for MongoDB by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_cosmos_db_for_mongodb_by_http.yaml
+- templateid: '10606'
+  name: Azure Cost Management by HTTP
+  host: Azure Cost Management by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_cost_management_by_http.yaml
+- templateid: '10664'
+  name: Azure Microsoft SQL DTU Database by HTTP
+  host: Azure Microsoft SQL DTU Database by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_microsoft_sql_dtu_database_by_http.yaml
+- templateid: '10557'
+  name: Azure Microsoft SQL Database by HTTP
+  host: Azure Microsoft SQL Database by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_microsoft_sql_database_by_http.yaml
+- templateid: '10558'
+  name: Azure Microsoft SQL Serverless Database by HTTP
+  host: Azure Microsoft SQL Serverless Database by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_microsoft_sql_serverless_database_by_http.yaml
+- templateid: '10539'
+  name: Azure MySQL Flexible Server by HTTP
+  host: Azure MySQL Flexible Server by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_mysql_flexible_server_by_http.yaml
+- templateid: '10540'
+  name: Azure MySQL Single Server by HTTP
+  host: Azure MySQL Single Server by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_mysql_single_server_by_http.yaml
+- templateid: '10543'
+  name: Azure PostgreSQL Flexible Server by HTTP
+  host: Azure PostgreSQL Flexible Server by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_postgresql_flexible_server_by_http.yaml
+- templateid: '10544'
+  name: Azure PostgreSQL Single Server by HTTP
+  host: Azure PostgreSQL Single Server by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_postgresql_single_server_by_http.yaml
+- templateid: '10652'
+  name: Azure SQL Managed Instance by HTTP
+  host: Azure SQL Managed Instance by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_sql_managed_instance_by_http.yaml
+- templateid: '10774'
+  name: Azure Sentinel by HTTP
+  host: Azure Sentinel by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_sentinel_by_http.yaml
+- templateid: '10634'
+  name: Azure VM Scale Set by HTTP
+  host: Azure VM Scale Set by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_vm_scale_set_by_http.yaml
+- templateid: '10532'
+  name: Azure Virtual Machine by HTTP
+  host: Azure Virtual Machine by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_virtual_machine_by_http.yaml
+- templateid: '10531'
+  name: Azure by HTTP
+  host: Azure by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/azure_by_http.yaml
+- templateid: '10208'
+  name: Brocade FC by SNMP
+  host: Brocade FC by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/brocade_fc_by_snmp.yaml
+- templateid: '10210'
+  name: Brocade_Foundry Nonstackable by SNMP
+  host: Brocade_Foundry Nonstackable by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/brocade_foundry_nonstackable_by_snmp.yaml
+- templateid: '10211'
+  name: Brocade_Foundry Stackable by SNMP
+  host: Brocade_Foundry Stackable by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/brocade_foundry_stackable_by_snmp.yaml
+- templateid: '10353'
+  name: Ceph by Zabbix agent 2
+  host: Ceph by Zabbix agent 2
+  group: Templates/Applications
+  file: templates/applications/ceph_by_zabbix_agent_2.yaml
+- templateid: '10321'
+  name: Chassis by IPMI
+  host: Chassis by IPMI
+  group: Templates/Server hardware
+  file: templates/server-hardware/chassis_by_ipmi.yaml
+- templateid: '10613'
+  name: Check Point Next Generation Firewall by SNMP
+  host: Check Point Next Generation Firewall by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/check_point_next_generation_firewall_by_snmp.yaml
+- templateid: '10767'
+  name: Ciena 3906 by SNMP
+  host: Ciena 3906 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/ciena_3906_by_snmp.yaml
+- templateid: '10418'
+  name: Cisco ASAv by SNMP
+  host: Cisco ASAv by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_asav_by_snmp.yaml
+- templateid: '10390'
+  name: Cisco Catalyst 3750V2-24FS by SNMP
+  host: Cisco Catalyst 3750V2-24FS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_catalyst_3750v2-24fs_by_snmp.yaml
+- templateid: '10391'
+  name: Cisco Catalyst 3750V2-24PS by SNMP
+  host: Cisco Catalyst 3750V2-24PS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_catalyst_3750v2-24ps_by_snmp.yaml
+- templateid: '10392'
+  name: Cisco Catalyst 3750V2-24TS by SNMP
+  host: Cisco Catalyst 3750V2-24TS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_catalyst_3750v2-24ts_by_snmp.yaml
+- templateid: '10393'
+  name: Cisco Catalyst 3750V2-48PS by SNMP
+  host: Cisco Catalyst 3750V2-48PS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_catalyst_3750v2-48ps_by_snmp.yaml
+- templateid: '10394'
+  name: Cisco Catalyst 3750V2-48TS by SNMP
+  host: Cisco Catalyst 3750V2-48TS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_catalyst_3750v2-48ts_by_snmp.yaml
+- templateid: '10218'
+  name: Cisco IOS by SNMP
+  host: Cisco IOS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_ios_by_snmp.yaml
+- templateid: '10220'
+  name: Cisco IOS prior to 12.0_3_T by SNMP
+  host: Cisco IOS prior to 12.0_3_T by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_ios_prior_to_12.0_3_t_by_snmp.yaml
+- templateid: '10253'
+  name: Cisco IOS versions 12.0_3_T-12.2_3.5 by SNMP
+  host: Cisco IOS versions 12.0_3_T-12.2_3.5 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_ios_versions_12.0_3_t-12.2_3.5_by_snmp.yaml
+- templateid: '10546'
+  name: Cisco Meraki dashboard by HTTP
+  host: Cisco Meraki dashboard by HTTP
+  group: Templates/Applications
+  file: templates/applications/cisco_meraki_dashboard_by_http.yaml
+- templateid: '10547'
+  name: Cisco Meraki device by HTTP
+  host: Cisco Meraki device by HTTP
+  group: Templates/Applications
+  file: templates/applications/cisco_meraki_device_by_http.yaml
+- templateid: '10548'
+  name: Cisco Meraki organization by HTTP
+  host: Cisco Meraki organization by HTTP
+  group: Templates/Applications
+  file: templates/applications/cisco_meraki_organization_by_http.yaml
+- templateid: '10551'
+  name: Cisco Nexus 9000 Series by SNMP
+  host: Cisco Nexus 9000 Series by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_nexus_9000_series_by_snmp.yaml
+- templateid: '10590'
+  name: Cisco SD-WAN by HTTP
+  host: Cisco SD-WAN by HTTP
+  group: Templates/Applications
+  file: templates/applications/cisco_sd-wan_by_http.yaml
+- templateid: '10591'
+  name: Cisco SD-WAN device by HTTP
+  host: Cisco SD-WAN device by HTTP
+  group: Templates/Applications
+  file: templates/applications/cisco_sd-wan_device_by_http.yaml
+- templateid: '10768'
+  name: Cisco Secure Firewall Threat Defense by HTTP
+  host: Cisco Secure Firewall Threat Defense by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/cisco_secure_firewall_threat_defense_by_http.yaml
+- templateid: '10434'
+  name: Cisco UCS Manager by SNMP
+  host: Cisco UCS Manager by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/cisco_ucs_manager_by_snmp.yaml
+- templateid: '10304'
+  name: Cisco UCS by SNMP
+  host: Cisco UCS by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/cisco_ucs_by_snmp.yaml
+- templateid: '10805'
+  name: Claude API by HTTP
+  host: Claude API by HTTP
+  group: Templates/Applications
+  file: templates/applications/claude_api_by_http.yaml
+- templateid: '10323'
+  name: ClickHouse by HTTP
+  host: ClickHouse by HTTP
+  group: Templates/Databases
+  file: templates/databases/clickhouse_by_http.yaml
+- templateid: '10414'
+  name: Cloudflare by HTTP
+  host: Cloudflare by HTTP
+  group: Templates/Applications
+  file: templates/applications/cloudflare_by_http.yaml
+- templateid: '10519'
+  name: CockroachDB by HTTP
+  host: CockroachDB by HTTP
+  group: Templates/Databases
+  file: templates/databases/cockroachdb_by_http.yaml
+- templateid: '10552'
+  name: Control-M enterprise manager by HTTP
+  host: Control-M enterprise manager by HTTP
+  group: Templates/Applications
+  file: templates/applications/control-m_enterprise_manager_by_http.yaml
+- templateid: '10553'
+  name: Control-M server by HTTP
+  host: Control-M server by HTTP
+  group: Templates/Applications
+  file: templates/applications/control-m_server_by_http.yaml
+- templateid: '10801'
+  name: Cradlepoint NCM v2 by HTTP
+  host: Cradlepoint NCM v2 by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/cradlepoint_ncm_v2_by_http.yaml
+- templateid: '10802'
+  name: Cradlepoint NCM v2 device by HTTP
+  host: Cradlepoint NCM v2 device by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/cradlepoint_ncm_v2_device_by_http.yaml
+- templateid: '10222'
+  name: D-Link DES 7200 by SNMP
+  host: D-Link DES 7200 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/d-link_des_7200_by_snmp.yaml
+- templateid: '10223'
+  name: D-Link DES_DGS Switch by SNMP
+  host: D-Link DES_DGS Switch by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/d-link_des_dgs_switch_by_snmp.yaml
+- templateid: '10656'
+  name: DELL PowerEdge R660 by HTTP
+  host: DELL PowerEdge R660 by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r660_by_http.yaml
+- templateid: '10657'
+  name: DELL PowerEdge R660 by SNMP
+  host: DELL PowerEdge R660 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r660_by_snmp.yaml
+- templateid: '10435'
+  name: DELL PowerEdge R720 by HTTP
+  host: DELL PowerEdge R720 by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r720_by_http.yaml
+- templateid: '10436'
+  name: DELL PowerEdge R720 by SNMP
+  host: DELL PowerEdge R720 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r720_by_snmp.yaml
+- templateid: '10437'
+  name: DELL PowerEdge R740 by HTTP
+  host: DELL PowerEdge R740 by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r740_by_http.yaml
+- templateid: '10438'
+  name: DELL PowerEdge R740 by SNMP
+  host: DELL PowerEdge R740 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r740_by_snmp.yaml
+- templateid: '10658'
+  name: DELL PowerEdge R750 by HTTP
+  host: DELL PowerEdge R750 by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r750_by_http.yaml
+- templateid: '10659'
+  name: DELL PowerEdge R750 by SNMP
+  host: DELL PowerEdge R750 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r750_by_snmp.yaml
+- templateid: '10439'
+  name: DELL PowerEdge R820 by HTTP
+  host: DELL PowerEdge R820 by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r820_by_http.yaml
+- templateid: '10440'
+  name: DELL PowerEdge R820 by SNMP
+  host: DELL PowerEdge R820 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r820_by_snmp.yaml
+- templateid: '10441'
+  name: DELL PowerEdge R840 by HTTP
+  host: DELL PowerEdge R840 by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r840_by_http.yaml
+- templateid: '10442'
+  name: DELL PowerEdge R840 by SNMP
+  host: DELL PowerEdge R840 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_poweredge_r840_by_snmp.yaml
+- templateid: '10221'
+  name: Dell Force S-Series by SNMP
+  host: Dell Force S-Series by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/dell_force_s-series_by_snmp.yaml
+- templateid: '10255'
+  name: Dell iDRAC by SNMP
+  host: Dell iDRAC by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/dell_idrac_by_snmp.yaml
+- templateid: '10318'
+  name: Docker by Zabbix agent 2
+  host: Docker by Zabbix agent 2
+  group: Templates/Applications
+  file: templates/applications/docker_by_zabbix_agent_2.yaml
+- templateid: '10773'
+  name: Domain RDAP by HTTP
+  host: Domain RDAP by HTTP
+  group: Templates/Applications
+  file: templates/applications/domain_rdap_by_http.yaml
+- templateid: '10322'
+  name: Elasticsearch Cluster by HTTP
+  host: Elasticsearch Cluster by HTTP
+  group: Templates/Applications
+  file: templates/applications/elasticsearch_cluster_by_http.yaml
+- templateid: '10520'
+  name: Envoy Proxy by HTTP
+  host: Envoy Proxy by HTTP
+  group: Templates/Applications
+  file: templates/applications/envoy_proxy_by_http.yaml
+- templateid: '10808'
+  name: Envoy Proxy by OTLP
+  host: Envoy Proxy by OTLP
+  group: Templates/Applications
+  file: templates/applications/envoy_proxy_by_otlp.yaml
+- templateid: '10324'
+  name: Etcd by HTTP
+  host: Etcd by HTTP
+  group: Templates/Applications
+  file: templates/applications/etcd_by_http.yaml
+- templateid: '10224'
+  name: Extreme EXOS by SNMP
+  host: Extreme EXOS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/extreme_exos_by_snmp.yaml
+- templateid: '10419'
+  name: F5 Big-IP by SNMP
+  host: F5 Big-IP by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/f5_big-ip_by_snmp.yaml
+- templateid: '10603'
+  name: FortiGate by HTTP
+  host: FortiGate by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/fortigate_by_http.yaml
+- templateid: '10604'
+  name: FortiGate by SNMP
+  host: FortiGate by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/fortigate_by_snmp.yaml
+- templateid: '10075'
+  name: FreeBSD by Zabbix agent
+  host: FreeBSD by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/freebsd_by_zabbix_agent.yaml
+- templateid: '10806'
+  name: GCP Application Load Balancer by HTTP
+  host: GCP Application Load Balancer by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_application_load_balancer_by_http.yaml
+- templateid: '10776'
+  name: GCP Cloud Run Service by HTTP
+  host: GCP Cloud Run Service by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_run_service_by_http.yaml
+- templateid: '10572'
+  name: GCP Cloud SQL MSSQL Replica by HTTP
+  host: GCP Cloud SQL MSSQL Replica by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_sql_mssql_replica_by_http.yaml
+- templateid: '10571'
+  name: GCP Cloud SQL MSSQL by HTTP
+  host: GCP Cloud SQL MSSQL by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_sql_mssql_by_http.yaml
+- templateid: '10574'
+  name: GCP Cloud SQL MySQL Replica by HTTP
+  host: GCP Cloud SQL MySQL Replica by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_sql_mysql_replica_by_http.yaml
+- templateid: '10573'
+  name: GCP Cloud SQL MySQL by HTTP
+  host: GCP Cloud SQL MySQL by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_sql_mysql_by_http.yaml
+- templateid: '10576'
+  name: GCP Cloud SQL PostgreSQL Replica by HTTP
+  host: GCP Cloud SQL PostgreSQL Replica by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_sql_postgresql_replica_by_http.yaml
+- templateid: '10575'
+  name: GCP Cloud SQL PostgreSQL by HTTP
+  host: GCP Cloud SQL PostgreSQL by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_sql_postgresql_by_http.yaml
+- templateid: '10796'
+  name: GCP Cloud Storage Bucket by HTTP
+  host: GCP Cloud Storage Bucket by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cloud_storage_bucket_by_http.yaml
+- templateid: '10577'
+  name: GCP Compute Engine Instance by HTTP
+  host: GCP Compute Engine Instance by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_compute_engine_instance_by_http.yaml
+- templateid: '10812'
+  name: GCP Cost Monitoring by HTTP
+  host: GCP Cost Monitoring by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_cost_monitoring_by_http.yaml
+- templateid: '10570'
+  name: GCP by HTTP
+  host: GCP by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/gcp_by_http.yaml
+- templateid: '10785'
+  name: GLPI by HTTP
+  host: GLPI by HTTP
+  group: Templates/Applications
+  file: templates/applications/glpi_by_http.yaml
+- templateid: '10169'
+  name: Generic Java JMX
+  host: Generic Java JMX
+  group: Templates/Applications
+  file: templates/applications/generic_java_jmx.yaml
+- templateid: '10810'
+  name: Generic OpenTelemetry by OTLP
+  host: Generic OpenTelemetry by OTLP
+  group: Templates/Applications
+  file: templates/applications/generic_opentelemetry_by_otlp.yaml
+- templateid: '10563'
+  name: Generic by SNMP
+  host: Generic by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/generic_by_snmp.yaml
+- templateid: '10771'
+  name: GitHub organization by HTTP
+  host: GitHub organization by HTTP
+  group: Templates/Applications
+  file: templates/applications/github_organization_by_http.yaml
+- templateid: '10629'
+  name: GitHub repository by HTTP
+  host: GitHub repository by HTTP
+  group: Templates/Applications
+  file: templates/applications/github_repository_by_http.yaml
+- templateid: '10362'
+  name: GitLab by HTTP
+  host: GitLab by HTTP
+  group: Templates/Applications
+  file: templates/applications/gitlab_by_http.yaml
+- templateid: '10417'
+  name: GridGain by JMX
+  host: GridGain by JMX
+  group: Templates/Databases
+  file: templates/databases/gridgain_by_jmx.yaml
+- templateid: '10309'
+  name: HAProxy by HTTP
+  host: HAProxy by HTTP
+  group: Templates/Applications
+  file: templates/applications/haproxy_by_http.yaml
+- templateid: '10308'
+  name: HAProxy by Zabbix agent
+  host: HAProxy by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/haproxy_by_zabbix_agent.yaml
+- templateid: '10227'
+  name: HP Comware HH3C by SNMP
+  host: HP Comware HH3C by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/hp_comware_hh3c_by_snmp.yaml
+- templateid: '10250'
+  name: HP Enterprise Switch by SNMP
+  host: HP Enterprise Switch by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/hp_enterprise_switch_by_snmp.yaml
+- templateid: '10256'
+  name: HP iLO by SNMP
+  host: HP iLO by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hp_ilo_by_snmp.yaml
+- templateid: '10077'
+  name: HP-UX by Zabbix agent
+  host: HP-UX by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/hp-ux_by_zabbix_agent.yaml
+- templateid: '10524'
+  name: HPE MSA 2040 Storage by HTTP
+  host: HPE MSA 2040 Storage by HTTP
+  group: Templates/SAN
+  file: templates/san/hpe_msa_2040_storage_by_http.yaml
+- templateid: '10525'
+  name: HPE MSA 2060 Storage by HTTP
+  host: HPE MSA 2060 Storage by HTTP
+  group: Templates/SAN
+  file: templates/san/hpe_msa_2060_storage_by_http.yaml
+- templateid: '10526'
+  name: HPE Primera by HTTP
+  host: HPE Primera by HTTP
+  group: Templates/SAN
+  file: templates/san/hpe_primera_by_http.yaml
+- templateid: '10443'
+  name: HPE ProLiant BL460 by SNMP
+  host: HPE ProLiant BL460 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hpe_proliant_bl460_by_snmp.yaml
+- templateid: '10444'
+  name: HPE ProLiant BL920 by SNMP
+  host: HPE ProLiant BL920 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hpe_proliant_bl920_by_snmp.yaml
+- templateid: '10445'
+  name: HPE ProLiant DL360 by SNMP
+  host: HPE ProLiant DL360 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hpe_proliant_dl360_by_snmp.yaml
+- templateid: '10446'
+  name: HPE ProLiant DL380 by SNMP
+  host: HPE ProLiant DL380 by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hpe_proliant_dl380_by_snmp.yaml
+- templateid: '10534'
+  name: HPE Synergy by HTTP
+  host: HPE Synergy by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hpe_synergy_by_http.yaml
+- templateid: '10605'
+  name: HPE iLO by HTTP
+  host: HPE iLO by HTTP
+  group: Templates/Server hardware
+  file: templates/server-hardware/hpe_ilo_by_http.yaml
+- templateid: '10363'
+  name: Hadoop by HTTP
+  host: Hadoop by HTTP
+  group: Templates/Applications
+  file: templates/applications/hadoop_by_http.yaml
+- templateid: '10522'
+  name: HashiCorp Consul Cluster by HTTP
+  host: HashiCorp Consul Cluster by HTTP
+  group: Templates/Applications
+  file: templates/applications/hashicorp_consul_cluster_by_http.yaml
+- templateid: '10521'
+  name: HashiCorp Consul Node by HTTP
+  host: HashiCorp Consul Node by HTTP
+  group: Templates/Applications
+  file: templates/applications/hashicorp_consul_node_by_http.yaml
+- templateid: '10595'
+  name: HashiCorp Nomad Client by HTTP
+  host: HashiCorp Nomad Client by HTTP
+  group: Templates/Applications
+  file: templates/applications/hashicorp_nomad_client_by_http.yaml
+- templateid: '10596'
+  name: HashiCorp Nomad Server by HTTP
+  host: HashiCorp Nomad Server by HTTP
+  group: Templates/Applications
+  file: templates/applications/hashicorp_nomad_server_by_http.yaml
+- templateid: '10594'
+  name: HashiCorp Nomad by HTTP
+  host: HashiCorp Nomad by HTTP
+  group: Templates/Applications
+  file: templates/applications/hashicorp_nomad_by_http.yaml
+- templateid: '10365'
+  name: HashiCorp Vault by HTTP
+  host: HashiCorp Vault by HTTP
+  group: Templates/Applications
+  file: templates/applications/hashicorp_vault_by_http.yaml
+- templateid: '10380'
+  name: Hikvision camera by HTTP
+  host: Hikvision camera by HTTP
+  group: Templates/Video surveillance
+  file: templates/video-surveillance/hikvision_camera_by_http.yaml
+- templateid: '10804'
+  name: Huawei AR600 by SNMP
+  host: Huawei AR600 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/huawei_ar600_by_snmp.yaml
+- templateid: '10385'
+  name: Huawei OceanStor 5300 V5 by SNMP
+  host: Huawei OceanStor 5300 V5 by SNMP
+  group: Templates/SAN
+  file: templates/san/huawei_oceanstor_5300_v5_by_snmp.yaml
+- templateid: '10636'
+  name: Huawei OceanStor Dorado by SNMP
+  host: Huawei OceanStor Dorado by SNMP
+  group: Templates/SAN
+  file: templates/san/huawei_oceanstor_dorado_by_snmp.yaml
+- templateid: '10229'
+  name: Huawei VRP by SNMP
+  host: Huawei VRP by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/huawei_vrp_by_snmp.yaml
+- templateid: '10258'
+  name: IBM IMM by SNMP
+  host: IBM IMM by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/ibm_imm_by_snmp.yaml
+- templateid: '10564'
+  name: ICMP Ping
+  host: ICMP Ping
+  group: Templates/Network devices
+  file: templates/network-devices/icmp_ping.yaml
+- templateid: '10325'
+  name: IIS by Zabbix agent
+  host: IIS by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/iis_by_zabbix_agent.yaml
+- templateid: '10326'
+  name: IIS by Zabbix agent active
+  host: IIS by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/iis_by_zabbix_agent_active.yaml
+- templateid: '10381'
+  name: Ignite by JMX
+  host: Ignite by JMX
+  group: Templates/Databases
+  file: templates/databases/ignite_by_jmx.yaml
+- templateid: '10448'
+  name: InfluxDB by HTTP
+  host: InfluxDB by HTTP
+  group: Templates/Applications
+  file: templates/applications/influxdb_by_http.yaml
+- templateid: '10171'
+  name: Intel SR1530 IPMI
+  host: Intel SR1530 IPMI
+  group: Templates/Server hardware
+  file: templates/server-hardware/intel_sr1530_ipmi.yaml
+- templateid: '10172'
+  name: Intel SR1630 IPMI
+  host: Intel SR1630 IPMI
+  group: Templates/Server hardware
+  file: templates/server-hardware/intel_sr1630_ipmi.yaml
+- templateid: '10230'
+  name: Intel_Qlogic Infiniband by SNMP
+  host: Intel_Qlogic Infiniband by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/intel_qlogic_infiniband_by_snmp.yaml
+- templateid: '10379'
+  name: Jenkins by HTTP
+  host: Jenkins by HTTP
+  group: Templates/Applications
+  file: templates/applications/jenkins_by_http.yaml
+- templateid: '10630'
+  name: Jira Data Center by JMX
+  host: Jira Data Center by JMX
+  group: Templates/Applications
+  file: templates/applications/jira_data_center_by_jmx.yaml
+- templateid: '10667'
+  name: Juniper MX by NETCONF
+  host: Juniper MX by NETCONF
+  group: Templates/Network devices
+  file: templates/network-devices/juniper_mx_by_netconf.yaml
+- templateid: '10654'
+  name: Juniper MX by SNMP
+  host: Juniper MX by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/juniper_mx_by_snmp.yaml
+- templateid: '10231'
+  name: Juniper by SNMP
+  host: Juniper by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/juniper_by_snmp.yaml
+- templateid: '10504'
+  name: Kubernetes API server by HTTP
+  host: Kubernetes API server by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_api_server_by_http.yaml
+- templateid: '10788'
+  name: Kubernetes Cluster by HTTP
+  host: Kubernetes Cluster by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_cluster_by_http.yaml
+- templateid: '10505'
+  name: Kubernetes Controller manager by HTTP
+  host: Kubernetes Controller manager by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_controller_manager_by_http.yaml
+- templateid: '10506'
+  name: Kubernetes Kubelet by HTTP
+  host: Kubernetes Kubelet by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_kubelet_by_http.yaml
+- templateid: '10789'
+  name: Kubernetes Node by HTTP
+  host: Kubernetes Node by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_node_by_http.yaml
+- templateid: '10509'
+  name: Kubernetes Scheduler by HTTP
+  host: Kubernetes Scheduler by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_scheduler_by_http.yaml
+- templateid: '10510'
+  name: Kubernetes cluster state by HTTP
+  host: Kubernetes cluster state by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_cluster_state_by_http.yaml
+- templateid: '10507'
+  name: Kubernetes nodes by HTTP
+  host: Kubernetes nodes by HTTP
+  group: Templates/Applications
+  file: templates/applications/kubernetes_nodes_by_http.yaml
+- templateid: '10285'
+  name: Linux by Prom
+  host: Linux by Prom
+  group: Templates/Operating systems
+  file: templates/operating-systems/linux_by_prom.yaml
+- templateid: '10248'
+  name: Linux by SNMP
+  host: Linux by SNMP
+  group: Templates/Operating systems
+  file: templates/operating-systems/linux_by_snmp.yaml
+- templateid: '10001'
+  name: Linux by Zabbix agent
+  host: Linux by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/linux_by_zabbix_agent.yaml
+- templateid: '10343'
+  name: Linux by Zabbix agent active
+  host: Linux by Zabbix agent active
+  group: Templates/Operating systems
+  file: templates/operating-systems/linux_by_zabbix_agent_active.yaml
+- templateid: '10327'
+  name: MSSQL by ODBC
+  host: MSSQL by ODBC
+  group: Templates/Databases
+  file: templates/databases/mssql_by_odbc.yaml
+- templateid: '10609'
+  name: MSSQL by Zabbix agent 2
+  host: MSSQL by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/mssql_by_zabbix_agent_2.yaml
+- templateid: '10593'
+  name: Mantis BT by HTTP
+  host: Mantis BT by HTTP
+  group: Templates/Applications
+  file: templates/applications/mantis_bt_by_http.yaml
+- templateid: '10784'
+  name: MariaDB by ODBC
+  host: MariaDB by ODBC
+  group: Templates/Databases
+  file: templates/databases/mariadb_by_odbc.yaml
+- templateid: '10814'
+  name: MariaDB by Zabbix agent
+  host: MariaDB by Zabbix agent
+  group: Templates/Databases
+  file: templates/databases/mariadb_by_zabbix_agent.yaml
+- templateid: '10815'
+  name: MariaDB by Zabbix agent active
+  host: MariaDB by Zabbix agent active
+  group: Templates/Databases
+  file: templates/databases/mariadb_by_zabbix_agent_active.yaml
+- templateid: '10251'
+  name: Mellanox by SNMP
+  host: Mellanox by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mellanox_by_snmp.yaml
+- templateid: '10319'
+  name: Memcached by Zabbix agent 2
+  host: Memcached by Zabbix agent 2
+  group: Templates/Applications
+  file: templates/applications/memcached_by_zabbix_agent_2.yaml
+- templateid: '10631'
+  name: Microsoft 365 reports by HTTP
+  host: Microsoft 365 reports by HTTP
+  group: Templates/Applications
+  file: templates/applications/microsoft_365_reports_by_http.yaml
+- templateid: '10360'
+  name: Microsoft Exchange Server 2016 by Zabbix agent
+  host: Microsoft Exchange Server 2016 by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/microsoft_exchange_server_2016_by_zabbix_agent.yaml
+- templateid: '10361'
+  name: Microsoft Exchange Server 2016 by Zabbix agent active
+  host: Microsoft Exchange Server 2016 by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/microsoft_exchange_server_2016_by_zabbix_agent_active.yaml
+- templateid: '10786'
+  name: Microsoft Hyper-V Failover Cluster by SSH
+  host: Microsoft Hyper-V Failover Cluster by SSH
+  group: Templates/Applications
+  file: templates/applications/microsoft_hyper-v_failover_cluster_by_ssh.yaml
+- templateid: '10787'
+  name: Microsoft Hyper-V Standalone by SSH
+  host: Microsoft Hyper-V Standalone by SSH
+  group: Templates/Applications
+  file: templates/applications/microsoft_hyper-v_standalone_by_ssh.yaml
+- templateid: '10382'
+  name: Microsoft SharePoint by HTTP
+  host: Microsoft SharePoint by HTTP
+  group: Templates/Applications
+  file: templates/applications/microsoft_sharepoint_by_http.yaml
+- templateid: '10450'
+  name: MikroTik CCR1009-7G-1C-1S+ by SNMP
+  host: MikroTik CCR1009-7G-1C-1S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1009-7g-1c-1s_by_snmp.yaml
+- templateid: '10449'
+  name: MikroTik CCR1009-7G-1C-1S+PC by SNMP
+  host: MikroTik CCR1009-7G-1C-1SPC by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1009-7g-1c-1s_pc_by_snmp.yaml
+- templateid: '10451'
+  name: MikroTik CCR1009-7G-1C-PC by SNMP
+  host: MikroTik CCR1009-7G-1C-PC by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1009-7g-1c-pc_by_snmp.yaml
+- templateid: '10452'
+  name: MikroTik CCR1016-12G by SNMP
+  host: MikroTik CCR1016-12G by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1016-12g_by_snmp.yaml
+- templateid: '10453'
+  name: MikroTik CCR1016-12S-1S+ by SNMP
+  host: MikroTik CCR1016-12S-1S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1016-12s-1s_by_snmp.yaml
+- templateid: '10455'
+  name: MikroTik CCR1036-12G-4S by SNMP
+  host: MikroTik CCR1036-12G-4S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1036-12g-4s_by_snmp.yaml
+- templateid: '10454'
+  name: MikroTik CCR1036-12G-4S-EM by SNMP
+  host: MikroTik CCR1036-12G-4S-EM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1036-12g-4s-em_by_snmp.yaml
+- templateid: '10457'
+  name: MikroTik CCR1036-8G-2S+ by SNMP
+  host: MikroTik CCR1036-8G-2S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1036-8g-2s_by_snmp.yaml
+- templateid: '10456'
+  name: MikroTik CCR1036-8G-2S+EM by SNMP
+  host: MikroTik CCR1036-8G-2SEM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1036-8g-2s_em_by_snmp.yaml
+- templateid: '10458'
+  name: MikroTik CCR1072-1G-8S+ by SNMP
+  host: MikroTik CCR1072-1G-8S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr1072-1g-8s_by_snmp.yaml
+- templateid: '10459'
+  name: MikroTik CCR2004-16G-2S+ by SNMP
+  host: MikroTik CCR2004-16G-2S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr2004-16g-2s_by_snmp.yaml
+- templateid: '10460'
+  name: MikroTik CCR2004-1G-12S+2XS by SNMP
+  host: MikroTik CCR2004-1G-12S2XS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_ccr2004-1g-12s_2xs_by_snmp.yaml
+- templateid: '10461'
+  name: MikroTik CRS106-1C-5S by SNMP
+  host: MikroTik CRS106-1C-5S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs106-1c-5s_by_snmp.yaml
+- templateid: '10462'
+  name: MikroTik CRS109-8G-1S-2HnD-IN by SNMP
+  host: MikroTik CRS109-8G-1S-2HnD-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs109-8g-1s-2hnd-in_by_snmp.yaml
+- templateid: '10463'
+  name: MikroTik CRS112-8G-4S-IN by SNMP
+  host: MikroTik CRS112-8G-4S-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs112-8g-4s-in_by_snmp.yaml
+- templateid: '10464'
+  name: MikroTik CRS112-8P-4S-IN by SNMP
+  host: MikroTik CRS112-8P-4S-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs112-8p-4s-in_by_snmp.yaml
+- templateid: '10465'
+  name: MikroTik CRS125-24G-1S-2HnD-IN by SNMP
+  host: MikroTik CRS125-24G-1S-2HnD-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs125-24g-1s-2hnd-in_by_snmp.yaml
+- templateid: '10466'
+  name: MikroTik CRS212-1G-10S-1S+IN by SNMP
+  host: MikroTik CRS212-1G-10S-1SIN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs212-1g-10s-1s_in_by_snmp.yaml
+- templateid: '10467'
+  name: MikroTik CRS305-1G-4S+IN by SNMP
+  host: MikroTik CRS305-1G-4SIN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs305-1g-4s_in_by_snmp.yaml
+- templateid: '10468'
+  name: MikroTik CRS309-1G-8S+IN by SNMP
+  host: MikroTik CRS309-1G-8SIN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs309-1g-8s_in_by_snmp.yaml
+- templateid: '10469'
+  name: MikroTik CRS312-4C+8XG-RM by SNMP
+  host: MikroTik CRS312-4C8XG-RM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs312-4c_8xg-rm_by_snmp.yaml
+- templateid: '10470'
+  name: MikroTik CRS317-1G-16S+RM by SNMP
+  host: MikroTik CRS317-1G-16SRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs317-1g-16s_rm_by_snmp.yaml
+- templateid: '10471'
+  name: MikroTik CRS326-24G-2S+IN by SNMP
+  host: MikroTik CRS326-24G-2SIN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs326-24g-2s_in_by_snmp.yaml
+- templateid: '10472'
+  name: MikroTik CRS326-24G-2S+RM by SNMP
+  host: MikroTik CRS326-24G-2SRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs326-24g-2s_rm_by_snmp.yaml
+- templateid: '10473'
+  name: MikroTik CRS326-24S+2Q+RM by SNMP
+  host: MikroTik CRS326-24S2QRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs326-24s_2q_rm_by_snmp.yaml
+- templateid: '10474'
+  name: MikroTik CRS328-24P-4S+RM by SNMP
+  host: MikroTik CRS328-24P-4SRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs328-24p-4s_rm_by_snmp.yaml
+- templateid: '10475'
+  name: MikroTik CRS328-4C-20S-4S+RM by SNMP
+  host: MikroTik CRS328-4C-20S-4SRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs328-4c-20s-4s_rm_by_snmp.yaml
+- templateid: '10476'
+  name: MikroTik CRS354-48G-4S+2Q+RM by SNMP
+  host: MikroTik CRS354-48G-4S2QRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs354-48g-4s_2q_rm_by_snmp.yaml
+- templateid: '10477'
+  name: MikroTik CRS354-48P-4S+2Q+RM by SNMP
+  host: MikroTik CRS354-48P-4S2QRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_crs354-48p-4s_2q_rm_by_snmp.yaml
+- templateid: '10478'
+  name: MikroTik CSS326-24G-2S+RM by SNMP
+  host: MikroTik CSS326-24G-2SRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_css326-24g-2s_rm_by_snmp.yaml
+- templateid: '10479'
+  name: MikroTik CSS610-8G-2S+IN by SNMP
+  host: MikroTik CSS610-8G-2SIN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_css610-8g-2s_in_by_snmp.yaml
+- templateid: '10480'
+  name: MikroTik FiberBox by SNMP
+  host: MikroTik FiberBox by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_fiberbox_by_snmp.yaml
+- templateid: '10481'
+  name: MikroTik PowerBox Pro by SNMP
+  host: MikroTik PowerBox Pro by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_powerbox_pro_by_snmp.yaml
+- templateid: '10482'
+  name: MikroTik PowerBox by SNMP
+  host: MikroTik PowerBox by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_powerbox_by_snmp.yaml
+- templateid: '10483'
+  name: MikroTik RB1100AHx4 Dude Edition by SNMP
+  host: MikroTik RB1100AHx4 Dude Edition by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb1100ahx4_dude_edition_by_snmp.yaml
+- templateid: '10484'
+  name: MikroTik RB1100AHx4 by SNMP
+  host: MikroTik RB1100AHx4 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb1100ahx4_by_snmp.yaml
+- templateid: '10485'
+  name: MikroTik RB2011UiAS-IN by SNMP
+  host: MikroTik RB2011UiAS-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb2011uias-in_by_snmp.yaml
+- templateid: '10486'
+  name: MikroTik RB2011UiAS-RM by SNMP
+  host: MikroTik RB2011UiAS-RM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb2011uias-rm_by_snmp.yaml
+- templateid: '10487'
+  name: MikroTik RB2011iL-IN by SNMP
+  host: MikroTik RB2011iL-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb2011il-in_by_snmp.yaml
+- templateid: '10488'
+  name: MikroTik RB2011iL-RM by SNMP
+  host: MikroTik RB2011iL-RM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb2011il-rm_by_snmp.yaml
+- templateid: '10489'
+  name: MikroTik RB2011iLS-IN by SNMP
+  host: MikroTik RB2011iLS-IN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb2011ils-in_by_snmp.yaml
+- templateid: '10491'
+  name: MikroTik RB260GS by SNMP
+  host: MikroTik RB260GS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb260gs_by_snmp.yaml
+- templateid: '10490'
+  name: MikroTik RB260GSP by SNMP
+  host: MikroTik RB260GSP by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb260gsp_by_snmp.yaml
+- templateid: '10492'
+  name: MikroTik RB3011UiAS-RM by SNMP
+  host: MikroTik RB3011UiAS-RM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb3011uias-rm_by_snmp.yaml
+- templateid: '10493'
+  name: MikroTik RB4011iGS+RM by SNMP
+  host: MikroTik RB4011iGSRM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb4011igs_rm_by_snmp.yaml
+- templateid: '10494'
+  name: MikroTik RB5009UG+S+IN by SNMP
+  host: MikroTik RB5009UGSIN by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_rb5009ug_s_in_by_snmp.yaml
+- templateid: '10496'
+  name: MikroTik hEX PoE by SNMP
+  host: MikroTik hEX PoE by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_hex_poe_by_snmp.yaml
+- templateid: '10495'
+  name: MikroTik hEX PoE lite by SNMP
+  host: MikroTik hEX PoE lite by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_hex_poe_lite_by_snmp.yaml
+- templateid: '10497'
+  name: MikroTik hEX S by SNMP
+  host: MikroTik hEX S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_hex_s_by_snmp.yaml
+- templateid: '10499'
+  name: MikroTik hEX by SNMP
+  host: MikroTik hEX by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_hex_by_snmp.yaml
+- templateid: '10498'
+  name: MikroTik hEX lite by SNMP
+  host: MikroTik hEX lite by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_hex_lite_by_snmp.yaml
+- templateid: '10500'
+  name: MikroTik netPower 15FR by SNMP
+  host: MikroTik netPower 15FR by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_netpower_15fr_by_snmp.yaml
+- templateid: '10501'
+  name: MikroTik netPower 16P by SNMP
+  host: MikroTik netPower 16P by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_netpower_16p_by_snmp.yaml
+- templateid: '10502'
+  name: MikroTik netPower Lite 7R by SNMP
+  host: MikroTik netPower Lite 7R by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_netpower_lite_7r_by_snmp.yaml
+- templateid: '10233'
+  name: Mikrotik by SNMP
+  host: Mikrotik by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/mikrotik_by_snmp.yaml
+- templateid: '10387'
+  name: MongoDB cluster by Zabbix agent 2
+  host: MongoDB cluster by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/mongodb_cluster_by_zabbix_agent_2.yaml
+- templateid: '10386'
+  name: MongoDB node by Zabbix agent 2
+  host: MongoDB node by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/mongodb_node_by_zabbix_agent_2.yaml
+- templateid: '10371'
+  name: Morningstar ProStar MPPT by SNMP
+  host: Morningstar ProStar MPPT by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_prostar_mppt_by_snmp.yaml
+- templateid: '10372'
+  name: Morningstar ProStar PWM by SNMP
+  host: Morningstar ProStar PWM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_prostar_pwm_by_snmp.yaml
+- templateid: '10373'
+  name: Morningstar SunSaver MPPT by SNMP
+  host: Morningstar SunSaver MPPT by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_sunsaver_mppt_by_snmp.yaml
+- templateid: '10374'
+  name: Morningstar SureSine by SNMP
+  host: Morningstar SureSine by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_suresine_by_snmp.yaml
+- templateid: '10375'
+  name: Morningstar TriStar MPPT 600V by SNMP
+  host: Morningstar TriStar MPPT 600V by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_tristar_mppt_600v_by_snmp.yaml
+- templateid: '10376'
+  name: Morningstar TriStar MPPT by SNMP
+  host: Morningstar TriStar MPPT by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_tristar_mppt_by_snmp.yaml
+- templateid: '10377'
+  name: Morningstar TriStar PWM by SNMP
+  host: Morningstar TriStar PWM by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/morningstar_tristar_pwm_by_snmp.yaml
+- templateid: '10317'
+  name: MySQL by ODBC
+  host: MySQL by ODBC
+  group: Templates/Databases
+  file: templates/databases/mysql_by_odbc.yaml
+- templateid: '10316'
+  name: MySQL by Zabbix agent
+  host: MySQL by Zabbix agent
+  group: Templates/Databases
+  file: templates/databases/mysql_by_zabbix_agent.yaml
+- templateid: '10320'
+  name: MySQL by Zabbix agent 2
+  host: MySQL by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/mysql_by_zabbix_agent_2.yaml
+- templateid: '10646'
+  name: MySQL by Zabbix agent 2 active
+  host: MySQL by Zabbix agent 2 active
+  group: Templates/Databases
+  file: templates/databases/mysql_by_zabbix_agent_2_active.yaml
+- templateid: '10647'
+  name: MySQL by Zabbix agent active
+  host: MySQL by Zabbix agent active
+  group: Templates/Databases
+  file: templates/databases/mysql_by_zabbix_agent_active.yaml
+- templateid: '10415'
+  name: NGINX Plus by HTTP
+  host: NGINX Plus by HTTP
+  group: Templates/Applications
+  file: templates/applications/nginx_plus_by_http.yaml
+- templateid: '10396'
+  name: NetApp AFF A700 by HTTP
+  host: NetApp AFF A700 by HTTP
+  group: Templates/SAN
+  file: templates/san/netapp_aff_a700_by_http.yaml
+- templateid: '10378'
+  name: NetApp FAS3220 by SNMP
+  host: NetApp FAS3220 by SNMP
+  group: Templates/SAN
+  file: templates/san/netapp_fas3220_by_snmp.yaml
+- templateid: '10234'
+  name: Netgear Fastpath by SNMP
+  host: Netgear Fastpath by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/netgear_fastpath_by_snmp.yaml
+- templateid: '10226'
+  name: Network Generic Device by SNMP
+  host: Network Generic Device by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/network_generic_device_by_snmp.yaml
+- templateid: '10602'
+  name: Nextcloud by HTTP
+  host: Nextcloud by HTTP
+  group: Templates/Applications
+  file: templates/applications/nextcloud_by_http.yaml
+- templateid: '10267'
+  name: Nginx by HTTP
+  host: Nginx by HTTP
+  group: Templates/Applications
+  file: templates/applications/nginx_by_http.yaml
+- templateid: '10266'
+  name: Nginx by Zabbix agent
+  host: Nginx by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/nginx_by_zabbix_agent.yaml
+- templateid: '10639'
+  name: Nginx by Zabbix agent active
+  host: Nginx by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/nginx_by_zabbix_agent_active.yaml
+- templateid: '10640'
+  name: Nutanix Cluster Prism Element by HTTP
+  host: Nutanix Cluster Prism Element by HTTP
+  group: Templates/Applications
+  file: templates/applications/nutanix_cluster_prism_element_by_http.yaml
+- templateid: '10641'
+  name: Nutanix Host Prism Element by HTTP
+  host: Nutanix Host Prism Element by HTTP
+  group: Templates/Applications
+  file: templates/applications/nutanix_host_prism_element_by_http.yaml
+- templateid: '10642'
+  name: Nutanix Prism Element by HTTP
+  host: Nutanix Prism Element by HTTP
+  group: Templates/Applications
+  file: templates/applications/nutanix_prism_element_by_http.yaml
+- templateid: '10651'
+  name: Nvidia by Zabbix agent 2
+  host: Nvidia by Zabbix agent 2
+  group: Templates/Applications
+  file: templates/applications/nvidia_by_zabbix_agent_2.yaml
+- templateid: '10650'
+  name: Nvidia by Zabbix agent 2 active
+  host: Nvidia by Zabbix agent 2 active
+  group: Templates/Applications
+  file: templates/applications/nvidia_by_zabbix_agent_2_active.yaml
+- templateid: '10528'
+  name: OPNsense by SNMP
+  host: OPNsense by SNMP
+  group: Templates/Applications
+  file: templates/applications/opnsense_by_snmp.yaml
+- templateid: '10560'
+  name: OS processes by Zabbix agent
+  host: OS processes by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/os_processes_by_zabbix_agent.yaml
+- templateid: '10763'
+  name: OpenAI Platform by HTTP
+  host: OpenAI Platform by HTTP
+  group: Templates/Applications
+  file: templates/applications/openai_platform_by_http.yaml
+- templateid: '10074'
+  name: OpenBSD by Zabbix agent
+  host: OpenBSD by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/openbsd_by_zabbix_agent.yaml
+- templateid: '10809'
+  name: OpenRouter traces by OTLP
+  host: OpenRouter traces by OTLP
+  group: Templates/Applications
+  file: templates/applications/openrouter_traces_by_otlp.yaml
+- templateid: '10587'
+  name: OpenStack Nova by HTTP
+  host: OpenStack Nova by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/openstack_nova_by_http.yaml
+- templateid: '10586'
+  name: OpenStack by HTTP
+  host: OpenStack by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/openstack_by_http.yaml
+- templateid: '10516'
+  name: OpenWeatherMap by HTTP
+  host: OpenWeatherMap by HTTP
+  group: Templates/Applications
+  file: templates/applications/openweathermap_by_http.yaml
+- templateid: '10614'
+  name: Oracle Cloud Autonomous Database by HTTP
+  host: Oracle Cloud Autonomous Database by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_autonomous_database_by_http.yaml
+- templateid: '10615'
+  name: Oracle Cloud Block Volume by HTTP
+  host: Oracle Cloud Block Volume by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_block_volume_by_http.yaml
+- templateid: '10616'
+  name: Oracle Cloud Boot Volume by HTTP
+  host: Oracle Cloud Boot Volume by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_boot_volume_by_http.yaml
+- templateid: '10618'
+  name: Oracle Cloud Compute by HTTP
+  host: Oracle Cloud Compute by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_compute_by_http.yaml
+- templateid: '10813'
+  name: Oracle Cloud Costs by HTTP
+  host: Oracle Cloud Costs by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_costs_by_http.yaml
+- templateid: '10798'
+  name: Oracle Cloud Load Balancer by HTTP
+  host: Oracle Cloud Load Balancer by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_load_balancer_by_http.yaml
+- templateid: '10619'
+  name: Oracle Cloud Networking by HTTP
+  host: Oracle Cloud Networking by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_networking_by_http.yaml
+- templateid: '10620'
+  name: Oracle Cloud Object Storage by HTTP
+  host: Oracle Cloud Object Storage by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_object_storage_by_http.yaml
+- templateid: '10617'
+  name: Oracle Cloud by HTTP
+  host: Oracle Cloud by HTTP
+  group: Templates/Cloud
+  file: templates/cloud/oracle_cloud_by_http.yaml
+- templateid: '10328'
+  name: Oracle by ODBC
+  host: Oracle by ODBC
+  group: Templates/Databases
+  file: templates/databases/oracle_by_odbc.yaml
+- templateid: '10335'
+  name: Oracle by Zabbix agent 2
+  host: Oracle by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/oracle_by_zabbix_agent_2.yaml
+- templateid: '10515'
+  name: PFSense by SNMP
+  host: PFSense by SNMP
+  group: Templates/Applications
+  file: templates/applications/pfsense_by_snmp.yaml
+- templateid: '10331'
+  name: PHP-FPM by HTTP
+  host: PHP-FPM by HTTP
+  group: Templates/Applications
+  file: templates/applications/php-fpm_by_http.yaml
+- templateid: '10330'
+  name: PHP-FPM by Zabbix agent
+  host: PHP-FPM by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/php-fpm_by_zabbix_agent.yaml
+- templateid: '10645'
+  name: PHP-FPM by Zabbix agent active
+  host: PHP-FPM by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/php-fpm_by_zabbix_agent_active.yaml
+- templateid: '10655'
+  name: Palo Alto PA-440 by HTTP
+  host: Palo Alto PA-440 by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/palo_alto_pa-440_by_http.yaml
+- templateid: '10800'
+  name: Percona by ODBC
+  host: Percona by ODBC
+  group: Templates/Databases
+  file: templates/databases/percona_by_odbc.yaml
+- templateid: '10816'
+  name: Percona by Zabbix agent
+  host: Percona by Zabbix agent
+  group: Templates/Databases
+  file: templates/databases/percona_by_zabbix_agent.yaml
+- templateid: '10817'
+  name: Percona by Zabbix agent active
+  host: Percona by Zabbix agent active
+  group: Templates/Databases
+  file: templates/databases/percona_by_zabbix_agent_active.yaml
+- templateid: '10793'
+  name: Podman by HTTP
+  host: Podman by HTTP
+  group: Templates/Applications
+  file: templates/applications/podman_by_http.yaml
+- templateid: '10791'
+  name: Podman by Zabbix agent
+  host: Podman by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/podman_by_zabbix_agent.yaml
+- templateid: '10792'
+  name: Podman by Zabbix agent active
+  host: Podman by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/podman_by_zabbix_agent_active.yaml
+- templateid: '10589'
+  name: PostgreSQL by ODBC
+  host: PostgreSQL by ODBC
+  group: Templates/Databases
+  file: templates/databases/postgresql_by_odbc.yaml
+- templateid: '10357'
+  name: PostgreSQL by Zabbix agent
+  host: PostgreSQL by Zabbix agent
+  group: Templates/Databases
+  file: templates/databases/postgresql_by_zabbix_agent.yaml
+- templateid: '10329'
+  name: PostgreSQL by Zabbix agent 2
+  host: PostgreSQL by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/postgresql_by_zabbix_agent_2.yaml
+- templateid: '10648'
+  name: PostgreSQL by Zabbix agent 2 active
+  host: PostgreSQL by Zabbix agent 2 active
+  group: Templates/Databases
+  file: templates/databases/postgresql_by_zabbix_agent_2_active.yaml
+- templateid: '10649'
+  name: PostgreSQL by Zabbix agent active
+  host: PostgreSQL by Zabbix agent active
+  group: Templates/Databases
+  file: templates/databases/postgresql_by_zabbix_agent_active.yaml
+- templateid: '10517'
+  name: Proxmox VE by HTTP
+  host: Proxmox VE by HTTP
+  group: Templates/Applications
+  file: templates/applications/proxmox_ve_by_http.yaml
+- templateid: '10811'
+  name: Proxmox VE by OTLP
+  host: Proxmox VE by OTLP
+  group: Templates/Applications
+  file: templates/applications/proxmox_ve_by_otlp.yaml
+- templateid: '10665'
+  name: Pure Storage FlashArray v1 by HTTP
+  host: Pure Storage FlashArray v1 by HTTP
+  group: Templates/SAN
+  file: templates/san/pure_storage_flasharray_v1_by_http.yaml
+- templateid: '10666'
+  name: Pure Storage FlashArray v2 by HTTP
+  host: Pure Storage FlashArray v2 by HTTP
+  group: Templates/SAN
+  file: templates/san/pure_storage_flasharray_v2_by_http.yaml
+- templateid: '10235'
+  name: QTech QSW by SNMP
+  host: QTech QSW by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/qtech_qsw_by_snmp.yaml
+- templateid: '10302'
+  name: RabbitMQ cluster by HTTP
+  host: RabbitMQ cluster by HTTP
+  group: Templates/Applications
+  file: templates/applications/rabbitmq_cluster_by_http.yaml
+- templateid: '10300'
+  name: RabbitMQ cluster by Zabbix agent
+  host: RabbitMQ cluster by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/rabbitmq_cluster_by_zabbix_agent.yaml
+- templateid: '10303'
+  name: RabbitMQ node by HTTP
+  host: RabbitMQ node by HTTP
+  group: Templates/Applications
+  file: templates/applications/rabbitmq_node_by_http.yaml
+- templateid: '10301'
+  name: RabbitMQ node by Zabbix agent
+  host: RabbitMQ node by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/rabbitmq_node_by_zabbix_agent.yaml
+- templateid: '10310'
+  name: Redis by Zabbix agent 2
+  host: Redis by Zabbix agent 2
+  group: Templates/Databases
+  file: templates/databases/redis_by_zabbix_agent_2.yaml
+- templateid: '10262'
+  name: Remote Zabbix proxy health
+  host: Remote Zabbix proxy health
+  group: Templates/Applications
+  file: templates/applications/remote_zabbix_proxy_health.yaml
+- templateid: '10261'
+  name: Remote Zabbix server health
+  host: Remote Zabbix server health
+  group: Templates/Applications
+  file: templates/applications/remote_zabbix_server_health.yaml
+- templateid: '10778'
+  name: Ribbon SBC Edge by HTTP
+  host: Ribbon SBC Edge by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/ribbon_sbc_edge_by_http.yaml
+- templateid: '10779'
+  name: Ribbon SBC SWe CE by HTTP
+  host: Ribbon SBC SWe CE by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/ribbon_sbc_swe_ce_by_http.yaml
+- templateid: '10780'
+  name: Ribbon SBC SWe Core by HTTP
+  host: Ribbon SBC SWe Core by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/ribbon_sbc_swe_core_by_http.yaml
+- templateid: '10565'
+  name: SMART by Zabbix agent 2
+  host: SMART by Zabbix agent 2
+  group: Templates/Server hardware
+  file: templates/server-hardware/smart_by_zabbix_agent_2.yaml
+- templateid: '10566'
+  name: SMART by Zabbix agent 2 active
+  host: SMART by Zabbix agent 2 active
+  group: Templates/Server hardware
+  file: templates/server-hardware/smart_by_zabbix_agent_2_active.yaml
+- templateid: '10078'
+  name: Solaris by Zabbix agent
+  host: Solaris by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/solaris_by_zabbix_agent.yaml
+- templateid: '10355'
+  name: Squid by SNMP
+  host: Squid by SNMP
+  group: Templates/Applications
+  file: templates/applications/squid_by_snmp.yaml
+- templateid: '10769'
+  name: Stormshield SNS by SNMP
+  host: Stormshield SNS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/stormshield_sns_by_snmp.yaml
+- templateid: '10259'
+  name: Supermicro Aten by SNMP
+  host: Supermicro Aten by SNMP
+  group: Templates/Server hardware
+  file: templates/server-hardware/supermicro_aten_by_snmp.yaml
+- templateid: '10416'
+  name: Systemd by Zabbix agent 2
+  host: Systemd by Zabbix agent 2
+  group: Templates/Applications
+  file: templates/applications/systemd_by_zabbix_agent_2.yaml
+- templateid: '10236'
+  name: TP-LINK by SNMP
+  host: TP-LINK by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/tp-link_by_snmp.yaml
+- templateid: '10397'
+  name: TiDB PD by HTTP
+  host: TiDB PD by HTTP
+  group: Templates/Databases
+  file: templates/databases/tidb_pd_by_http.yaml
+- templateid: '10399'
+  name: TiDB TiKV by HTTP
+  host: TiDB TiKV by HTTP
+  group: Templates/Databases
+  file: templates/databases/tidb_tikv_by_http.yaml
+- templateid: '10398'
+  name: TiDB by HTTP
+  host: TiDB by HTTP
+  group: Templates/Databases
+  file: templates/databases/tidb_by_http.yaml
+- templateid: '10447'
+  name: Travis CI by HTTP
+  host: Travis CI by HTTP
+  group: Templates/Applications
+  file: templates/applications/travis_ci_by_http.yaml
+- templateid: '10518'
+  name: TrueNAS CORE by SNMP
+  host: TrueNAS CORE by SNMP
+  group: Templates/Applications
+  file: templates/applications/truenas_core_by_snmp.yaml
+- templateid: '10237'
+  name: Ubiquiti AirOS by SNMP
+  host: Ubiquiti AirOS by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/ubiquiti_airos_by_snmp.yaml
+- templateid: '10173'
+  name: VMware
+  host: VMware
+  group: Templates/Applications
+  file: templates/applications/vmware.yaml
+- templateid: '10366'
+  name: VMware FQDN
+  host: VMware FQDN
+  group: Templates/Applications
+  file: templates/applications/vmware_fqdn.yaml
+- templateid: '10174'
+  name: VMware Guest
+  host: VMware Guest
+  group: Templates/Applications
+  file: templates/applications/vmware_guest.yaml
+- templateid: '10175'
+  name: VMware Hypervisor
+  host: VMware Hypervisor
+  group: Templates/Applications
+  file: templates/applications/vmware_hypervisor.yaml
+- templateid: '10555'
+  name: Veeam Backup & Replication by HTTP
+  host: Veeam Backup and Replication by HTTP
+  group: Templates/Applications
+  file: templates/applications/veeam_backup_replication_by_http.yaml
+- templateid: '10556'
+  name: Veeam Backup Enterprise Manager by HTTP
+  host: Veeam Backup Enterprise Manager by HTTP
+  group: Templates/Applications
+  file: templates/applications/veeam_backup_enterprise_manager_by_http.yaml
+- templateid: '10782'
+  name: VeloCloud SD-WAN Edge by HTTP
+  host: VeloCloud SD-WAN Edge by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/velocloud_sd-wan_edge_by_http.yaml
+- templateid: '10503'
+  name: VeloCloud SD-WAN by HTTP
+  host: VeloCloud SD-WAN by HTTP
+  group: Templates/Network devices
+  file: templates/network-devices/velocloud_sd-wan_by_http.yaml
+- templateid: '10770'
+  name: Vyatta Virtual Router by SNMP
+  host: Vyatta Virtual Router by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/vyatta_virtual_router_by_snmp.yaml
+- templateid: '10628'
+  name: Website by Browser
+  host: Website by Browser
+  group: Templates/Applications
+  file: templates/applications/website_by_browser.yaml
+- templateid: '10413'
+  name: Website certificate by Zabbix agent 2
+  host: Website certificate by Zabbix agent 2
+  group: Templates/Applications
+  file: templates/applications/website_certificate_by_zabbix_agent_2.yaml
+- templateid: '10638'
+  name: Website certificate by Zabbix agent 2 active
+  host: Website certificate by Zabbix agent 2 active
+  group: Templates/Applications
+  file: templates/applications/website_certificate_by_zabbix_agent_2_active.yaml
+- templateid: '10410'
+  name: WildFly Domain by JMX
+  host: WildFly Domain by JMX
+  group: Templates/Applications
+  file: templates/applications/wildfly_domain_by_jmx.yaml
+- templateid: '10411'
+  name: WildFly Server by JMX
+  host: WildFly Server by JMX
+  group: Templates/Applications
+  file: templates/applications/wildfly_server_by_jmx.yaml
+- templateid: '10249'
+  name: Windows by SNMP
+  host: Windows by SNMP
+  group: Templates/Operating systems
+  file: templates/operating-systems/windows_by_snmp.yaml
+- templateid: '10081'
+  name: Windows by Zabbix agent
+  host: Windows by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/windows_by_zabbix_agent.yaml
+- templateid: '10351'
+  name: Windows by Zabbix agent active
+  host: Windows by Zabbix agent active
+  group: Templates/Operating systems
+  file: templates/operating-systems/windows_by_zabbix_agent_active.yaml
+- templateid: '10611'
+  name: YugabyteDB Cluster by HTTP
+  host: YugabyteDB Cluster by HTTP
+  group: Templates/Databases
+  file: templates/databases/yugabytedb_cluster_by_http.yaml
+- templateid: '10610'
+  name: YugabyteDB by HTTP
+  host: YugabyteDB by HTTP
+  group: Templates/Databases
+  file: templates/databases/yugabytedb_by_http.yaml
+- templateid: '10420'
+  name: ZYXEL AAM1212-51 IES-612 by SNMP
+  host: ZYXEL AAM1212-51 IES-612 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_aam1212-51_ies-612_by_snmp.yaml
+- templateid: '10421'
+  name: ZYXEL ES3500-8PD by SNMP
+  host: ZYXEL ES3500-8PD by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_es3500-8pd_by_snmp.yaml
+- templateid: '10422'
+  name: ZYXEL GS-4012F by SNMP
+  host: ZYXEL GS-4012F by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_gs-4012f_by_snmp.yaml
+- templateid: '10423'
+  name: ZYXEL IES-500x by SNMP
+  host: ZYXEL IES-500x by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_ies-500x_by_snmp.yaml
+- templateid: '10424'
+  name: ZYXEL IES-6000 by SNMP
+  host: ZYXEL IES-6000 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_ies-6000_by_snmp.yaml
+- templateid: '10425'
+  name: ZYXEL IES1248-51 by SNMP
+  host: ZYXEL IES1248-51 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_ies1248-51_by_snmp.yaml
+- templateid: '10426'
+  name: ZYXEL MES-3528 by SNMP
+  host: ZYXEL MES-3528 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mes-3528_by_snmp.yaml
+- templateid: '10427'
+  name: ZYXEL MES3500-10 by SNMP
+  host: ZYXEL MES3500-10 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mes3500-10_by_snmp.yaml
+- templateid: '10428'
+  name: ZYXEL MES3500-24 by SNMP
+  host: ZYXEL MES3500-24 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mes3500-24_by_snmp.yaml
+- templateid: '10431'
+  name: ZYXEL MES3500-24S by SNMP
+  host: ZYXEL MES3500-24S by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mes3500-24s_by_snmp.yaml
+- templateid: '10429'
+  name: ZYXEL MGS-3712 by SNMP
+  host: ZYXEL MGS-3712 by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mgs-3712_by_snmp.yaml
+- templateid: '10430'
+  name: ZYXEL MGS-3712F by SNMP
+  host: ZYXEL MGS-3712F by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mgs-3712f_by_snmp.yaml
+- templateid: '10432'
+  name: ZYXEL MGS3520-28x by SNMP
+  host: ZYXEL MGS3520-28x by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_mgs3520-28x_by_snmp.yaml
+- templateid: '10433'
+  name: ZYXEL XGS-4728F by SNMP
+  host: ZYXEL XGS-4728F by SNMP
+  group: Templates/Network devices
+  file: templates/network-devices/zyxel_xgs-4728f_by_snmp.yaml
+- templateid: '10561'
+  name: Zabbix agent
+  host: Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/zabbix_agent.yaml
+- templateid: '10562'
+  name: Zabbix agent active
+  host: Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/zabbix_agent_active.yaml
+- templateid: '10048'
+  name: Zabbix proxy health
+  host: Zabbix proxy health
+  group: Templates/Applications
+  file: templates/applications/zabbix_proxy_health.yaml
+- templateid: '10660'
+  name: Zabbix proxy health by Zabbix agent
+  host: Zabbix proxy health by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/zabbix_proxy_health_by_zabbix_agent.yaml
+- templateid: '10661'
+  name: Zabbix proxy health by Zabbix agent active
+  host: Zabbix proxy health by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/zabbix_proxy_health_by_zabbix_agent_active.yaml
+- templateid: '10047'
+  name: Zabbix server health
+  host: Zabbix server health
+  group: Templates/Applications
+  file: templates/applications/zabbix_server_health.yaml
+- templateid: '10662'
+  name: Zabbix server health by Zabbix agent
+  host: Zabbix server health by Zabbix agent
+  group: Templates/Applications
+  file: templates/applications/zabbix_server_health_by_zabbix_agent.yaml
+- templateid: '10663'
+  name: Zabbix server health by Zabbix agent active
+  host: Zabbix server health by Zabbix agent active
+  group: Templates/Applications
+  file: templates/applications/zabbix_server_health_by_zabbix_agent_active.yaml
+- templateid: '10369'
+  name: Zookeeper by HTTP
+  host: Zookeeper by HTTP
+  group: Templates/Applications
+  file: templates/applications/zookeeper_by_http.yaml
+- templateid: '10079'
+  name: macOS by Zabbix agent
+  host: macOS by Zabbix agent
+  group: Templates/Operating systems
+  file: templates/operating-systems/macos_by_zabbix_agent.yaml

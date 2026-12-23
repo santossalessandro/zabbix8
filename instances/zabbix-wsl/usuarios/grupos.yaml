@@ -59,6 +59,18 @@
   proxy_group_mode: '1'
   hostgroup_rights: []
   templategroup_rights: []
+- usrgrpid: '14'
+  name: Teste
+  gui_access: '0'
+  users_status: '0'
+  debug_mode: '0'
+  userdirectoryid: '0'
+  mfa_status: '0'
+  mfaid: '0'
+  proxy_mode: '1'
+  proxy_group_mode: '1'
+  hostgroup_rights: []
+  templategroup_rights: []
 - usrgrpid: '7'
   name: Zabbix administrators
   gui_access: '0'

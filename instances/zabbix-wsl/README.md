@@ -46,14 +46,14 @@ flowchart LR
 
 | Indicador de Templates | Total | Detalhamento |
 | :--- | ---: | :--- |
-| **Templates Sincronizados** | **0** | Organizados em **0** pasta(s) de grupo em cascata |
-| **Itens de Template (`items`)** | **0** | Coletas definidas nos templates |
-| **Triggers de Template (`triggers`)** | **0** | Regras de detecção de problemas nos templates |
-| **Gráficos de Template (`graphs`)** | **0** | Gráficos definidos nos templates |
-| **Regras de Descoberta (`discovery / LLD`)** | **0** | Low-Level Discovery Rules nos templates |
-| **Tags de Template (`tags`)** | **0** | **0** chave(s) distinta(s) de tag nos templates |
-| **Macros de Template (`macros`)** | **0** | `Texto: 0 · Secret: 0 · Vault: 0` |
-| **Dashboards & Web Scenarios** | **0** / **0** | Dashboards: `0` · Web Scenarios (`httpTests`): `0` |
+| **Templates Sincronizados** | **390** | Organizados em **10** pasta(s) de grupo em cascata |
+| **Itens de Template (`items`)** | **10163** | Coletas definidas nos templates |
+| **Triggers de Template (`triggers`)** | **3594** | Regras de detecção de problemas nos templates |
+| **Gráficos de Template (`graphs`)** | **941** | Gráficos definidos nos templates |
+| **Regras de Descoberta (`discovery / LLD`)** | **1862** | Low-Level Discovery Rules nos templates |
+| **Tags de Template (`tags`)** | **1489** | **3** chave(s) distinta(s) de tag nos templates |
+| **Macros de Template (`macros`)** | **7688** | `Texto: 7524 · Secret: 164 · Vault: 0` |
+| **Dashboards & Web Scenarios** | **379** / **0** | Dashboards: `379` · Web Scenarios (`httpTests`): `0` |
 
 ### 3. Demais Categorias Versionadas na Instância
 
@@ -117,10 +117,20 @@ instances/zabbix-wsl/
 ├── services-sla/
 │   ├── README.md
 │   └── *.yaml
-├── templates/                       # 0 template(s) em cascata (0 itens, 0 triggers, 0 graphs, 0 LLD)
+├── templates/                       # 390 template(s) em cascata (10163 itens, 3594 triggers, 941 graphs, 1862 LLD)
 │   ├── README.md                    # Somatórios globais, tabela por grupo e catálogo completo por template
 │   ├── catalog.json                 # Catálogo programático determinístico (UUID, contadores, SHA-256)
 │   ├── index.yaml                   # Índice rápido de templates
+│   ├── applications/                # 115 template(s) (Templates/Applications)
+│   ├── cloud/                       # 50 template(s) (Templates/Cloud)
+│   ├── databases/                   # 33 template(s) (Templates/Databases)
+│   ├── network-devices/             # 128 template(s) (Templates/Network devices)
+│   ├── operating-systems/           # 13 template(s) (Templates/Operating systems)
+│   ├── power/                       # 11 template(s) (Templates/Power)
+│   ├── san/                         # 9 template(s) (Templates/SAN)
+│   ├── server-hardware/             # 29 template(s) (Templates/Server hardware)
+│   ├── telephony/                   # 1 template(s) (Templates/Telephony)
+│   ├── video-surveillance/          # 1 template(s) (Templates/Video surveillance)
 └── usuarios/
     ├── README.md                    # Somatórios de usuários, grupos e roles RBAC
     └── *.yaml

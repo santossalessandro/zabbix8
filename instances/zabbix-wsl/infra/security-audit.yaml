@@ -77,7 +77,7 @@ findings:
     severity: medio
     status: warn
     title: Hosts monitorados sem criptografia Agent TLS/PSK
-    finding: '1 de 1 host(s) ativo(s) comunicam em texto claro (tls_connect=1): Zabbix server.'
+    finding: '2 de 2 host(s) ativo(s) comunicam em texto claro (tls_connect=1): TESTE ALESSANDRO, Zabbix server.'
     remediation: Configure TLSConnect=psk e TLSAccept=psk (ou certificados) nos Zabbix Agents e nos hosts.
   - id: P2-03
     phase: P2

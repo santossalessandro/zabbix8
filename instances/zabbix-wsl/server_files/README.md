@@ -2,7 +2,7 @@
 
 Coleta exclusiva do módulo nativo rodando dentro do servidor Zabbix 8.0 em modo **somente leitura** e com **sanitização determinística (`***REDACTED:sha256:<hash10>***`)** de qualquer senha, chave privada ou token.
 
-- **Total de artefatos locais monitorados:** **113**
+- **Total de artefatos locais monitorados:** **114**
 
 | Arquivo Capturado (`server_files/...`) | Escopo |
 | :--- | :--- |
@@ -118,4 +118,5 @@ Coleta exclusiva do módulo nativo rodando dentro do servidor Zabbix 8.0 em modo
 | [`modules/_ModuloBase_Zabbix7.x/README.md`](./modules/_ModuloBase_Zabbix7.x/README.md) | `modules` |
 | [`modules/_ModuloBase_Zabbix8.x/README.md`](./modules/_ModuloBase_Zabbix8.x/README.md) | `modules` |
 | [`modules/inventory.yaml`](./modules/inventory.yaml) | `modules` |
+| [`scripts/README.md`](./scripts/README.md) | `scripts` |
 | [`scripts/manifest.yaml`](./scripts/manifest.yaml) | `scripts` |

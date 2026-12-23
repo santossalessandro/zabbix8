@@ -6,9 +6,17 @@ use APP;
 use CMenu;
 use CMenuItem;
 use Modules\GitOpsVersionamento\Actions\AccessControlHelper;
+use Modules\GitOpsVersionamento\Actions\GitOpsDb;
 use Zabbix\Core\CModule;
 
 class Module extends CModule {
+
+    public function __construct(array $manifest, string $moduleid, string $relative_path) {
+        parent::__construct($manifest, $moduleid, $relative_path);
+        // Carrega o contexto bootstrap (moduleid + config) já hidratado pelo núcleo do Zabbix 8.0,
+        // evitando chamadas a \API::Module()->get() (restrita a Super Admin) em sessões User/Admin.
+        GitOpsDb::primeRuntimeModuleContext($moduleid, $this->getConfig());
+    }
 
     public function init(): void {
         if (!APP::Component()->has('menu.main')) {

@@ -284,6 +284,11 @@ class Module extends CModule {
         if (empty($submoduleKeys) || !class_exists('\API', false)) {
             return $timestamps;
         }
+        // Em Zabbix 8.0, CAuditLog::get exige USER_TYPE_SUPER_ADMIN; evita banner de erro para User/Admin
+        if (!class_exists('\CWebUser', false) || !defined('USER_TYPE_SUPER_ADMIN')
+                || (int) (\CWebUser::$data['type'] ?? 0) !== USER_TYPE_SUPER_ADMIN) {
+            return $timestamps;
+        }
         $idToKey = [];
         foreach ($submoduleKeys as $key) {
             if (!empty(self::SUBMODULES[$key]['id'])) {

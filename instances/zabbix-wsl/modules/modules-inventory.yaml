@@ -79,3 +79,103 @@ custom_modules:
     - id: salacontrole
       relative_path: modules/SalaControle
       status: disabled
+native_widgets:
+  - id: actionlog
+    relative_path: widgets/actionlog
+    status: enabled
+  - id: clock
+    relative_path: widgets/clock
+    status: enabled
+  - id: discovery
+    relative_path: widgets/discovery
+    status: enabled
+  - id: favgraphs
+    relative_path: widgets/favgraphs
+    status: enabled
+  - id: favmaps
+    relative_path: widgets/favmaps
+    status: enabled
+  - id: gauge
+    relative_path: widgets/gauge
+    status: enabled
+  - id: geomap
+    relative_path: widgets/geomap
+    status: enabled
+  - id: graph
+    relative_path: widgets/graph
+    status: enabled
+  - id: graphprototype
+    relative_path: widgets/graphprototype
+    status: enabled
+  - id: honeycomb
+    relative_path: widgets/honeycomb
+    status: enabled
+  - id: hostavail
+    relative_path: widgets/hostavail
+    status: enabled
+  - id: hostcard
+    relative_path: widgets/hostcard
+    status: enabled
+  - id: hostnavigator
+    relative_path: widgets/hostnavigator
+    status: enabled
+  - id: item
+    relative_path: widgets/item
+    status: enabled
+  - id: itemcard
+    relative_path: widgets/itemcard
+    status: enabled
+  - id: itemhistory
+    relative_path: widgets/itemhistory
+    status: enabled
+  - id: itemnavigator
+    relative_path: widgets/itemnavigator
+    status: enabled
+  - id: map
+    relative_path: widgets/map
+    status: enabled
+  - id: navtree
+    relative_path: widgets/navtree
+    status: enabled
+  - id: piechart
+    relative_path: widgets/piechart
+    status: enabled
+  - id: problemhosts
+    relative_path: widgets/problemhosts
+    status: enabled
+  - id: problems
+    relative_path: widgets/problems
+    status: enabled
+  - id: problemsbysv
+    relative_path: widgets/problemsbysv
+    status: enabled
+  - id: scatterplot
+    relative_path: widgets/scatterplot
+    status: enabled
+  - id: slareport
+    relative_path: widgets/slareport
+    status: enabled
+  - id: svggraph
+    relative_path: widgets/svggraph
+    status: enabled
+  - id: systeminfo
+    relative_path: widgets/systeminfo
+    status: enabled
+  - id: tophosts
+    relative_path: widgets/tophosts
+    status: enabled
+  - id: topitems
+    relative_path: widgets/topitems
+    status: enabled
+  - id: toptriggers
+    relative_path: widgets/toptriggers
+    status: enabled
+  - id: trigover
+    relative_path: widgets/trigover
+    status: enabled
+  - id: url
+    relative_path: widgets/url
+    status: enabled
+  - id: web
+    relative_path: widgets/web
+    status: enabled

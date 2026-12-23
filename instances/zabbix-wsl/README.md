@@ -60,6 +60,7 @@ flowchart LR
 | Diretório | Escopo | Resumo Atual | Documentação |
 | :--- | :--- | :--- | :--- |
 | [`modules/`](./modules/) | Módulos Frontend & Widgets (`:ro`) | **22** customizados (**11** ativos) + **33** widgets nativos | [`modules/README.md`](./modules/README.md) |
+| [`scripts/`](./scripts/) | Scripts Globais, AlertScripts & ExternalScripts | Catálogo quantitativo e lista completa de scripts | [`scripts/README.md`](./scripts/README.md) |
 | [`usuarios/`](./usuarios/) | Usuários, Grupos, Roles & Auditoria | **3** usuário(s) versionado(s) sem senhas | [`usuarios/README.md`](./usuarios/README.md) |
 | [`config/`](./config/) | Settings, Auth, Housekeeping, Macros & Proxies | Configurações globais sanitizadas | [`config/README.md`](./config/README.md) |
 | [`discovery/`](./discovery/) | Network Discovery & Actions | **6** regra(s)/ação(ões) | [`discovery/README.md`](./discovery/README.md) |
@@ -105,9 +106,11 @@ instances/zabbix-wsl/
 │   ├── README.md
 │   └── mediatypes.yaml
 ├── modules/                         # 22 módulo(s) customizado(s) (:ro) + 33 widgets nativos
-│   ├── README.md                    # Política de segurança (:ro, Nginx 403, AES-256-GCM) e catálogo
-│   ├── modules-inventory.yaml       # Inventário estruturado (custom enabled/disabled vs widgets)
+│   ├── README.md                    # Política de segurança (:ro, Nginx 403, AES-256-GCM) e lista completa
+│   ├── modules-inventory.yaml       # Inventário estruturado (custom enabled/disabled + widgets)
 │   └── modules.yaml
+├── scripts/
+│   └── README.md                    # Resumo quantitativo e listagem completa de todos os scripts
 ├── server_files/
 │   ├── README.md                    # Inventário de arquivos locais do servidor sanitizados
 │   └── ...

@@ -18,13 +18,22 @@
 | :--- | ---: |
 | Hosts Monitorados | 2 |
 | Templates | 390 |
-| Itens Coletados | 10289 |
-| Triggers | 3664 |
+| Itens Coletados (Global) | 10289 |
+| Triggers (Global) | 3664 |
 | Usuários | 2 |
 | Media Types | 40 |
-| Regras de Discovery | 1 |
+| Regras de Network Discovery | 1 |
 | Mapas de Rede | 1 |
 | Módulos Registrados | 55 |
+
+### 2.1 Somatórios Detalhados de Características (Hosts & Templates)
+
+| Escopo | Indicador | Total |
+| :--- | :--- | ---: |
+| **Hosts** | Tags de Host (`tags`) | 0 (0 chaves distintas) |
+| **Hosts** | Macros de Host (`macros`) | 0 (Texto: 0 · Secret: 0 · Vault: 0) |
+| **Hosts** | Interfaces (`Agent / SNMP / IPMI / JMX`) | 2 (2 / 0 / 0 / 0) |
+| **Hosts** | Templates Vinculados em Hosts | 2 |
 
 ## 3. Topologia de Proxies & Cluster HA
 

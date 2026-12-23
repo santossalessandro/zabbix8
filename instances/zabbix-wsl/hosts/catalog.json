@@ -1,0 +1,124 @@
+{
+    "schema_version": 2,
+    "instance_name": "Zabbix WSL",
+    "instance_slug": "zabbix-wsl",
+    "totals": {
+        "hosts": 2,
+        "enabled": 2,
+        "disabled": 0,
+        "groups": 1,
+        "interfaces": 2,
+        "interfaces_agent": 2,
+        "interfaces_snmp": 0,
+        "interfaces_ipmi": 0,
+        "interfaces_jmx": 0,
+        "tags": 0,
+        "distinct_tag_keys": 0,
+        "macros": 0,
+        "macros_text": 0,
+        "macros_secret": 0,
+        "macros_vault": 0,
+        "template_links": 2,
+        "distinct_linked_templates": 2,
+        "items": 126,
+        "triggers": 70,
+        "graphs": 8,
+        "discoveries": 6,
+        "dashboards": 2,
+        "httptests": 0
+    },
+    "groups_summary": [
+        {
+            "folder": "zabbix_servers",
+            "group_name": "Zabbix servers",
+            "hosts": 2,
+            "enabled": 2,
+            "disabled": 0,
+            "interfaces": 2,
+            "tags": 0,
+            "macros": 0,
+            "template_links": 2,
+            "items": 126,
+            "triggers": 70,
+            "graphs": 8,
+            "discoveries": 6
+        }
+    ],
+    "hosts": [
+        {
+            "hostid": "10819",
+            "host": "TESTE ALESSANDRO",
+            "name": "TESTE ALESSANDRO",
+            "status": "enabled",
+            "group_folder": "zabbix_servers",
+            "groups": [
+                "Zabbix servers"
+            ],
+            "templates": [],
+            "characteristics": {
+                "interfaces_total": 1,
+                "interfaces_agent": 1,
+                "interfaces_snmp": 0,
+                "interfaces_ipmi": 0,
+                "interfaces_jmx": 0,
+                "endpoints": [
+                    "Agent 127.0.0.1:10050"
+                ],
+                "tags_count": 0,
+                "tags": [],
+                "macros_count": 0,
+                "macros_text": 0,
+                "macros_secret": 0,
+                "macros_vault": 0,
+                "macros_names": [],
+                "items": 0,
+                "triggers": 0,
+                "graphs": 0,
+                "discoveries": 0,
+                "dashboards": 0,
+                "httptests": 0
+            },
+            "path": "hosts/zabbix_servers/teste_alessandro.yaml",
+            "sha256": "8f48bdb45b4ae483864e1ade5ff93d74eb1a107a5f2d25ee777afb600c91da48"
+        },
+        {
+            "hostid": "10084",
+            "host": "Zabbix server",
+            "name": "Zabbix server",
+            "status": "enabled",
+            "group_folder": "zabbix_servers",
+            "groups": [
+                "Zabbix servers"
+            ],
+            "templates": [
+                "Linux by Zabbix agent",
+                "Zabbix server health"
+            ],
+            "characteristics": {
+                "interfaces_total": 1,
+                "interfaces_agent": 1,
+                "interfaces_snmp": 0,
+                "interfaces_ipmi": 0,
+                "interfaces_jmx": 0,
+                "endpoints": [
+                    "Agent 127.0.0.1:10050"
+                ],
+                "tags_count": 0,
+                "tags": [],
+                "macros_count": 0,
+                "macros_text": 0,
+                "macros_secret": 0,
+                "macros_vault": 0,
+                "macros_names": [],
+                "items": 126,
+                "triggers": 70,
+                "graphs": 8,
+                "discoveries": 6,
+                "dashboards": 2,
+                "httptests": 0
+            },
+            "path": "hosts/zabbix_servers/zabbix_server.yaml",
+            "sha256": "bd47c3185ba0ec80d419995dec2f76c86c4d11973616c205405850909466e304"
+        }
+    ]
+}

@@ -16,6 +16,7 @@ GitOpsVersionamento/
 │   ├── BaseJsonAction.php
 │   ├── GitConnector.php
 │   ├── GitOpsDb.php
+│   ├── ReadmeBuilder.php          # Geração determinística dos README.md e catalog.json em cascata
 │   ├── SshKeyAction.php
 │   ├── SshGitConnector.php
 │   ├── SshKeyManager.php
@@ -110,6 +111,9 @@ Consulte [`DATABASE_SECURITY.md`](./DATABASE_SECURITY.md) para os controles de b
 - **Formato de Commit padronizado**:
   - `DD.MM.AAAA-NNNNN - <instance_slug>: atualizar <categorias> (~N arquivo(s)) [por <usuário>]`
   - Atribuição automática do autor real detectado no **Zabbix Audit Log**.
+- **Estrutura em Cascata de `README.md` & `catalog.json` dentro de `instances/<slug>/` (Padrão `zabbix8`)**:
+  - Espelha dentro da pasta sincronizada da instância (ex.: `instances/zabbix-wsl/`) a mesma organização documental da raiz do repositório `zabbix8`: `README.md` na raiz da instância (com diagrama Mermaid, somatórios consolidados e árvore clicável), `docs/GITOPS-SCENARIOS.md`, `templates/` organizado em subpastas em cascata por grupo (`applications/`, `network-devices/`, `operating-systems/`, etc.) + `templates/README.md` + `templates/catalog.json`, `hosts/README.md` + `hosts/catalog.json`, `modules/README.md` + `modules/modules-inventory.yaml`, além de `README.md` dedicados em `usuarios/`, `config/`, `discovery/`, `maps/`, `mediatypes/`, `services-sla/`, `server_files/`, `infra/` e `auditoria/`.
+  - **Recálculo determinístico automático:** sempre que houver inclusão, exclusão ou modificação em características ou somatórios de **Hosts** (`tags`, `macros`, `interfaces` Agent/SNMP/IPMI/JMX, templates vinculados, itens/triggers/graphs/LLD) ou de **Templates** (`items`, `graphs`, `discovery / LLD`, `triggers`, `tags`, `macros`, `dashboards`, `httpTests`), os `README.md` e `catalog.json` correspondentes são atualizados automaticamente no mesmo commit (sem timestamps voláteis, mantendo zero commits vazios).
 - **15 Categorias Monitoradas (selecionáveis via checkboxes)**:
   - **9 via API Nativa do Zabbix:**
     1. `config` — Configurações Globais, Autenticação (LDAP/SAML/MFA/Políticas de Senha), Housekeeping, Macros Globais, Proxies e Scripts Globais.

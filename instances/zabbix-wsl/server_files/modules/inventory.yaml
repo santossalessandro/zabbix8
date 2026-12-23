@@ -1,4 +1,4 @@
-# Inventário SHA-256 de Módulos no Disco (24 módulo(s), 772 arquivo(s) monitorados)
+# Inventário SHA-256 de Módulos no Disco (24 módulo(s), 773 arquivo(s) monitorados)
 - directory: AdminTools
   manifest:
     id: admin.tools
@@ -2054,7 +2054,7 @@
     name: GITOps & Versionamento
     version: 1.2.0
     namespace: GitOpsVersionamento
-  files_count: 40
+  files_count: 41
   files:
     - file: DATABASE_SECURITY.md
       size: 10701
@@ -2063,8 +2063,8 @@
       size: 1535
       sha256: 0d76de30ebcd90085bf5ed7be6bb8ab5f6c069c553ac3deced55905fdbd64fe5
     - file: README.md
-      size: 20286
-      sha256: 3d65b01eb56f8d7ead26132b11d2723f5ffe9c8c785aa167d39e299ea8d8be3e
+      size: 21748
+      sha256: 9d6da2247eea2153079ce59378a17a93285c81279a2c82b22d6d2397f27b1b95
     - file: actions/AccessControlHelper.php
       size: 19439
       sha256: 45233cacc7401b54cab6a36d14d69d145e4dfd55022ce946d4266e1a47db04a7
@@ -2090,8 +2090,8 @@
       size: 7113
       sha256: aa62ab8a1b001ae9a0da8e7550da6228aaeeba9748739487a335ee1d3faaf704
     - file: actions/GitConnector.php
-      size: 92900
-      sha256: 76b2204777fd3ad872d31894bf9a3ddb50afb3b809f6606b82ed8cadccaf48fe
+      size: 93072
+      sha256: 3179d176a4d1d0dbbb5f43111fe40133245d332b1dc029cb796d9885131611cd
     - file: actions/GitOpsDb.php
       size: 98740
       sha256: 669f4aaabfd069f20e2ff5ab208f7e483116c5173007d927e0c68f09992ad9d2
@@ -2102,14 +2102,17 @@
       size: 1513
       sha256: 2a600ff51ea9c69e1387537f2ec5cf2bebe16da2e869e210345f527250246efa
     - file: actions/InfraSecurityMapper.php
-      size: 58447
-      sha256: 26c7478d8129ad599e49d484ba2cff0f6359eaf8a39ae319132e6a78e0e2dc47
+      size: 60972
+      sha256: d384ba8dcac0508471283bf85438f041d92d8b279dd5d757eb99884d5332ef31
     - file: actions/LocalFsCollector.php
       size: 32769
       sha256: c07694c7279c40ab7d5001ea3f26a3dd67db0fb64a122db4a8a9ae4729a664e0
     - file: actions/OverviewApiAction.php
       size: 1609
       sha256: f42aa814b184af123ba3c8afebe128715d96667e8752eb54dc53f010a99773e6
+    - file: actions/ReadmeBuilder.php
+      size: 74930
+      sha256: 83607c10b7bfa25194d3e4283913f3ea6dfb5536385639756ec3e2bdc1ccbde6
     - file: actions/RepoDeleteAction.php
       size: 934
       sha256: 475c7bdad81e31ce29985083e09b0cc9922fe1bcdceaedb8cd0b18a383030a19
@@ -2120,8 +2123,8 @@
       size: 2356
       sha256: 7b17cad5471e9392438bbf365b363e4fd4ace1b5e2ff721c190853c360972353
     - file: actions/RollbackAction.php
-      size: 23999
-      sha256: bad9c521d7a033166907c6682f38338049e4104724dc001ad24125bffd1dbab1
+      size: 24351
+      sha256: cb473460d48653e0dac3a55449a9c0b9d9a9fa03a22e7348a7d245ae292760a0
     - file: actions/SettingsAction.php
       size: 2697
       sha256: 5542f58d5bfa36963f7175bd6fd3e146eb7ea294632efbcbc7171118617f0732
@@ -2129,8 +2132,8 @@
       size: 7188
       sha256: 6e22d3f5a4dca22bdbbe667f8dea03540907f65d6eeff339a037d5e380b79d65
     - file: actions/SshGitConnector.php
-      size: 30032
-      sha256: 5a1bc31599eabec0047ae95aef6e372ffdf1164a679d9a0eeddf78a16d378b6e
+      size: 30330
+      sha256: 86256e948046ec9687720fe9faec112ed43c99a087b1f65af03696dfb3ef7cab
     - file: actions/SshKeyAction.php
       size: 2175
       sha256: b2b4a46955f794b7744d83dfb5d4f088e7dbbea770ae7cb42438fd795418357a
@@ -2141,8 +2144,8 @@
       size: 2206
       sha256: 1089107718afab782e0f74c7b3e06048e112ee3317e3a4182c76110190a0bd72
     - file: actions/ZabbixExporter.php
-      size: 50163
-      sha256: decb5492df2117e1722cbb795c7905533ced02bef16a27b6e0537af3021d9805
+      size: 63822
+      sha256: 6094873521807d8f892a39d3e79aa79bf107cef98329eb731db0d188c84a5c97
     - file: assets/css/gitops.css
       size: 18373
       sha256: ffc02cc6e39c9dc7b37505e95e5d9325220a50ff79fbd1d9631dd57038a105b1
@@ -2171,8 +2174,8 @@
       size: 22345
       sha256: e99b06fb40b6c83ca2df5d2caa9aa9eaa701333051f36799252792a92d4b49a7
     - file: views/gitops.help.php
-      size: 62150
-      sha256: 499cc26cec233e003f0a244b432fe221eb296dd8ee90195271026878fb47c0cb
+      size: 64477
+      sha256: 5984a6e91156520cc46854e985f109bb4e80335664830bf22f1cd2071ec4cd7d
     - file: views/gitops.settings.php
       size: 109069
       sha256: e8bf7da3f7d458c4d4d9e67ed9252738371091211036b7855c2dc6e93bb951b5

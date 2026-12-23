@@ -1,0 +1,81 @@
+# Inventário sanitizado de módulos do Frontend (Zabbix WSL)
+zabbix_version: 8.0.0
+instance_slug: zabbix-wsl
+mount_mode: read-only (:ro)
+container_path: /usr/share/zabbix/modules
+summary:
+  total_registered: 55
+  custom_modules_total: 22
+  custom_modules_enabled: 11
+  custom_modules_disabled: 11
+  native_widgets_total: 33
+  native_widgets_enabled: 33
+custom_modules:
+  enabled:
+    - id: admin.tools
+      relative_path: modules/AdminTools
+      status: enabled
+    - id: admin.tools.audit
+      relative_path: modules/AdminToolsAudit
+      status: enabled
+    - id: admin.tools.discovery
+      relative_path: modules/AdminToolsDiscovery
+      status: enabled
+    - id: admin.tools.homologacao
+      relative_path: modules/AdminToolsHomologacao
+      status: enabled
+    - id: admin.tools.hosts
+      relative_path: modules/AdminToolsHosts
+      status: enabled
+    - id: admin.tools.maps
+      relative_path: modules/AdminToolsMaps
+      status: enabled
+    - id: admin.tools.notifications
+      relative_path: modules/AdminToolsNotifications
+      status: enabled
+    - id: admin.tools.server.admin
+      relative_path: modules/AdminToolsServerAdmin
+      status: enabled
+    - id: admin.tools.ssh.terminal
+      relative_path: modules/AdminToolsSshTerminal
+      status: enabled
+    - id: ai.assistant
+      relative_path: modules/AiAssistant
+      status: enabled
+    - id: gitops.versionamento
+      relative_path: modules/GitOpsVersionamento
+      status: enabled
+  disabled:
+    - id: admin.tools.requests
+      relative_path: modules/AdminToolsRequests
+      status: disabled
+    - id: admin.tools.templates
+      relative_path: modules/AdminToolsTemplates
+      status: disabled
+    - id: admin.tools.trigger.review
+      relative_path: modules/AdminToolsTriggerReview
+      status: disabled
+    - id: admin.tools.user.control
+      relative_path: modules/AdminToolsUserControl
+      status: disabled
+    - id: auditplus
+      relative_path: modules/AuditPlus
+      status: disabled
+    - id: centrooperacoes
+      relative_path: modules/CentroOperacoes
+      status: disabled
+    - id: explorer
+      relative_path: modules/Explorer
+      status: disabled
+    - id: geomap2
+      relative_path: modules/GeoMap2
+      status: disabled
+    - id: multiitemvalues
+      relative_path: modules/MultiItemValues
+      status: disabled
+    - id: sla
+      relative_path: modules/SLA
+      status: disabled
+    - id: salacontrole
+      relative_path: modules/SalaControle
+      status: disabled

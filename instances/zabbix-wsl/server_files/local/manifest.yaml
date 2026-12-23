@@ -1,4 +1,4 @@
-# Customizações Locais & Caminhos Extras Monitorados (7 arquivo(s))
+# Customizações Locais Padrão do Zabbix (7 arquivo(s))
 - path: /usr/share/zabbix/local/.htaccess
   owner: root(uid=0):root
   size: 163

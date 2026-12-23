@@ -2093,8 +2093,8 @@
       size: 93072
       sha256: 3179d176a4d1d0dbbb5f43111fe40133245d332b1dc029cb796d9885131611cd
     - file: actions/GitOpsDb.php
-      size: 100475
-      sha256: c3bd2bb846cea835761d4b7eb6aec5ef3921d42440e9673cd8a21e7a8ae73141
+      size: 100883
+      sha256: c8d4aa337fe8d1a456949170915d43ca58647aa764dbc1ef86dd9a6cc0425c6f
     - file: actions/HelpAction.php
       size: 1340
       sha256: 3cf1f08eaa4a20a5bcbd4bbd5759537b2f161c1fc1816cf63fb8444c0fefd92b
@@ -2105,14 +2105,14 @@
       size: 69863
       sha256: 6e7546307527fa325f78c4e32b2e7ac1dd3d5731a7f63ff14d6901505df24b1c
     - file: actions/LocalFsCollector.php
-      size: 32849
-      sha256: d7efba941d42c71eaec3a77dddf916edb0efdd596651cec1cae8d236a5d2c0d1
+      size: 43043
+      sha256: cfa23e38899c7e3ce10062b39106b8d1ab7d6c8f1b410cdb6fb358a673c35c40
     - file: actions/OverviewApiAction.php
       size: 1609
       sha256: f42aa814b184af123ba3c8afebe128715d96667e8752eb54dc53f010a99773e6
     - file: actions/ReadmeBuilder.php
-      size: 89733
-      sha256: bbc9bd17c436dc97f6223052e42e4cdb46e1d3aef833a618e9b0e0594c910a5c
+      size: 96398
+      sha256: 284ef6b7d57c61ad0dba02c1a14cceedae1e351871fe48c86b3a75a9ec914ef6
     - file: actions/RepoDeleteAction.php
       size: 934
       sha256: 475c7bdad81e31ce29985083e09b0cc9922fe1bcdceaedb8cd0b18a383030a19
@@ -2129,8 +2129,8 @@
       size: 2697
       sha256: 5542f58d5bfa36963f7175bd6fd3e146eb7ea294632efbcbc7171118617f0732
     - file: actions/SettingsSaveAction.php
-      size: 7188
-      sha256: 6e22d3f5a4dca22bdbbe667f8dea03540907f65d6eeff339a037d5e380b79d65
+      size: 10086
+      sha256: 1dc23205ab31311bc7caa3409ea2989191a7de27f170fed9db5526087d3f7677
     - file: actions/SshGitConnector.php
       size: 31236
       sha256: 98ca840eb9b8b7516a526b0544a542b4b53e39131ff98281c8e7373485abb544
@@ -2144,8 +2144,8 @@
       size: 2206
       sha256: 1089107718afab782e0f74c7b3e06048e112ee3317e3a4182c76110190a0bd72
     - file: actions/ZabbixExporter.php
-      size: 66193
-      sha256: 9101bcd84cfc5beeda392010495183409d9acc00459d132b9d5222fcf3c872e0
+      size: 66843
+      sha256: 18bab22e973c86ded0606c639968a11a47c65039edeba5a3a266d5f386222a5b
     - file: assets/css/gitops.css
       size: 18373
       sha256: ffc02cc6e39c9dc7b37505e95e5d9325220a50ff79fbd1d9631dd57038a105b1

@@ -2105,8 +2105,8 @@
       size: 69863
       sha256: 6e7546307527fa325f78c4e32b2e7ac1dd3d5731a7f63ff14d6901505df24b1c
     - file: actions/LocalFsCollector.php
-      size: 43043
-      sha256: cfa23e38899c7e3ce10062b39106b8d1ab7d6c8f1b410cdb6fb358a673c35c40
+      size: 43073
+      sha256: e561a60d06f3081a424578ef5d7b1107e9ef906a198e32929e211fb81b01088d
     - file: actions/OverviewApiAction.php
       size: 1609
       sha256: f42aa814b184af123ba3c8afebe128715d96667e8752eb54dc53f010a99773e6
@@ -2174,11 +2174,11 @@
       size: 22345
       sha256: e99b06fb40b6c83ca2df5d2caa9aa9eaa701333051f36799252792a92d4b49a7
     - file: views/gitops.help.php
-      size: 64477
-      sha256: 5984a6e91156520cc46854e985f109bb4e80335664830bf22f1cd2071ec4cd7d
+      size: 66698
+      sha256: 24c823f509710b4e1dd90c2e281b606340b84735bf7998773b0de7570f9bae77
     - file: views/gitops.settings.php
-      size: 109069
-      sha256: e8bf7da3f7d458c4d4d9e67ed9252738371091211036b7855c2dc6e93bb951b5
+      size: 120274
+      sha256: 58056a11b4a4a455fd530c8fa54fdb075d8478ae35a532baadd464a410aa77aa
 - directory: MultiItemValues
   manifest:
     id: multiitemvalues
